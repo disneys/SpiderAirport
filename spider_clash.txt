@@ -1,10 +1,10 @@
-# generated_at: 2026-11-29T15:40:56+08:00
+# generated_at: 2026-11-29T15:50:59+08:00
 # source_file: embedded_sources
 # reference_date: 2026-11-29
 # effective_date: 2026-11-29
 # rules_source: https://raw.githubusercontent.com/disneys/Mihomo-Dynamic-Overseer/refs/heads/main/main.js
 # rules_mode: remote-main-js-executed
-# success_sources: clashnodev2ray.github.io 156/197 200, clashmetagithub.github.io -/- -, freev2rayclash.github.io -/- -, stashgithub.github.io -/- -, windowsclashnode.github.io -/- -, clashnode.github.io -/- -, clashvergerev.github.io -/- -, clash-verge.github.io -/- -, vlessgithub.github.io -/- -, node.freeclashnode.com 2025/2276 200, yoyapai.com 0/0 404, mibei77.com 0/0 404, chengaopan/AutoMergePublicNodes 277/295 200, peasoft/NoMoreWalls 271/293 200
+# success_sources: clashnodev2ray.github.io 157/197 200, clashmetagithub.github.io -/- -, freev2rayclash.github.io -/- -, stashgithub.github.io -/- -, windowsclashnode.github.io -/- -, clashnode.github.io -/- -, clashvergerev.github.io -/- -, clash-verge.github.io -/- -, vlessgithub.github.io -/- -, node.freeclashnode.com 2008/2276 200, yoyapai.com 0/0 404, mibei77.com 0/0 404, chengaopan/AutoMergePublicNodes 279/295 200, peasoft/NoMoreWalls 274/293 200
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -19,6 +19,13 @@ proxies:
 - type: ss
   name: 日本(购买账号:shop.tgaaaa.com)_1 {src=clashnodev2ray.github.io}
   server: 8.209.236.2
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- type: ss
+  name: 日本(购买账号:shop.tgaaaa.com)_2 {src=clashnodev2ray.github.io}
+  server: 8.216.18.170
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
@@ -542,13 +549,6 @@ proxies:
   password: '123456'
   udp: true
 - type: ss
-  name: 日本(购买账号:shop.tgaaaa.com)_79 {src=clashnodev2ray.github.io}
-  server: 8.216.0.168
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- type: ss
   name: 日本(购买账号:shop.tgaaaa.com)_80 {src=clashnodev2ray.github.io}
   server: 8.216.9.217
   port: 5555
@@ -687,6 +687,13 @@ proxies:
     path: /
     headers:
       host: senflarelink-node-m3bfbn.pages.dev
+- type: ss
+  name: 德国(购买账号:shop.tgaaaa.com)_2 {src=clashnodev2ray.github.io|peasoft/NoMoreWalls}
+  server: 47.254.167.157
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
 - type: vless
   name: 美国(购买账号:shop.tgaaaa.com)_5 {src=clashnodev2ray.github.io}
   server: 179.255.137.204
@@ -1408,6 +1415,16 @@ proxies:
   skip-cert-verify: true
   udp: true
 - type: anytls
+  name: 🇹🇼TW台湾丨yoyapai.com {src=node.freeclashnode.com}
+  server: rtifgjdr.df6h451rh.xin
+  port: 443
+  password: 2902c46c8493
+  udp: true
+  tls: true
+  servername: docs.microsoft.com
+  sni: docs.microsoft.com
+  skip-cert-verify: false
+- type: anytls
   name: 🇭🇰HK香港丨yoyapai.com {src=node.freeclashnode.com}
   server: ibsdsf.df6h451rh.xin
   port: 443
@@ -1422,6 +1439,17 @@ proxies:
   server: ibsdsf.df6h451rh.xin
   port: 443
   password: 2902c46c8493
+  udp: true
+  tls: true
+  servername: docs.microsoft.com
+  sni: docs.microsoft.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- type: anytls
+  name: 🇹🇼TW台湾丨yoyapai.com (2) {src=node.freeclashnode.com}
+  server: a54ge.df6h451rh.xin
+  port: 443
+  password: 0324fbc29561
   udp: true
   tls: true
   servername: docs.microsoft.com
@@ -2546,6 +2574,21 @@ proxies:
     path: /js/libs
     host: static.gcore.pro
     mode: auto
+- type: vmess
+  name: 🇰🇷KR韩国 {src=node.freeclashnode.com}
+  server: dp8yk.xiaoyan.io
+  port: 16616
+  uuid: 904f0569-8695-466f-97cf-0de2face1b46
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com
 - type: vless
   name: ❓未知丨yoyapai.com (51) {src=node.freeclashnode.com}
   server: 104.17.136.102
@@ -4970,21 +5013,6 @@ proxies:
     path: /
   xudp: true
   packet-encoding: xudp
-- name: 🇺🇸US_478|753KB/s|A004-260618 [100cc4612099] {src=node.freeclashnode.com}
-  alterId: 0
-  cipher: auto
-  network: tcp
-  port: 48111
-  server: 129.146.143.80
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: false
-  type: vmess
-  udp: true
-  uuid: d4603cc2-e0ee-4651-83f5-1db5b7168177
-  xudp: true
-  packet-encoding: xudp
-  servername: 129.146.143.80
 - name: 🇸🇬SG_101|507KB/s|M003-260806 [101a3ce350fc] {src=node.freeclashnode.com}
   client-fingerprint: chrome
   encryption: none
@@ -5322,6 +5350,25 @@ proxies:
   type: http
   udp: true
   sni: fan.240104.xyz
+- name: 🇯🇵JP_17|350KB/s|S004-260618 [134e79930b40] {src=node.freeclashnode.com}
+  alterId: 0
+  cipher: auto
+  network: ws
+  port: 80
+  server: 168.138.43.75
+  skip-cert-verify: false
+  sub_tag: S004-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+  ws-opts:
+    headers:
+      Host: None
+    path: /cctv13.m3u8
+  xudp: true
+  packet-encoding: xudp
+  servername: None
 - name: 🇵🇹PT_1|821KB/s|R002-260618 [1379b2c67a6d] {src=node.freeclashnode.com}
   port: 443
   server: 149.22.86.14
@@ -5519,26 +5566,6 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: 9qohadlkywguh.hlf9x1796lkopyju2kplt9c9smz1vyuv0u8azzk.workers.dev
-- name: 🇬🇧GB_70|624KB/s|M003-260806 [160234e19001] {src=node.freeclashnode.com}
-  client-fingerprint: chrome
-  encryption: none
-  network: ws
-  port: 52014
-  server: 57.129.130.34
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: b69ecf23-b268-41ea-970a-2d42f98c7315
-  ws-opts:
-    headers:
-      Host: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/55.0.2883.87 Safari/537.36
-    path: /@Marisa_kristi
-  xudp: true
-  packet-encoding: xudp
-  servername: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
 - name: 🇭🇷HR_2|1.1MB/s|R002-260618 [1616bd87aa96] {src=node.freeclashnode.com}
   port: 443
   server: 154.47.29.174
@@ -8697,6 +8724,17 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: nautica-cff.kloningstrife002.workers.dev
+- name: 🇩🇪DE_138|1.2MB/s|M003-260806 [37128866b6d2] {src=node.freeclashnode.com}
+  encryption: mlkem768x25519plus.native.0rtt.l4vL8o_tMDEuI19vLDJYXFJOvYodTEgF6uK6gqjsDVw
+  network: tcp
+  port: 1289
+  server: ALSU.Deev-Guard.ir
+  sub_tag: M003-260806
+  type: vless
+  udp: true
+  uuid: d1ec39e3-ad7b-4b65-9f65-813696f9a04e
+  xudp: true
+  packet-encoding: xudp
 - name: 🇦🇺AU_4|441KB/s|R002-260618 [3753e49bab80] {src=node.freeclashnode.com}
   port: 443
   server: 103.62.50.130
@@ -10503,26 +10541,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇬🇧GB_62|1.3MB/s|M003-260806 [4ac907e7cac7] {src=node.freeclashnode.com}
-  client-fingerprint: chrome
-  encryption: none
-  network: ws
-  port: 52014
-  server: 57.129.130.34
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 94711300-6fa3-489e-b54e-7135e95027d1
-  ws-opts:
-    headers:
-      Host: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
-      User-Agent: Mozilla/5.0 (Linux; Android 8.0.0; WAS-LX3 Build/HUAWEIWAS-LX3)
-        AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
-    path: /@Marisa_kristi
-  xudp: true
-  packet-encoding: xudp
-  servername: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
 - name: 🇫🇷FR_351|675KB/s|C002-260622 [4ada53905b95] {src=node.freeclashnode.com}
   client-fingerprint: firefox
   network: ws
@@ -12029,6 +12047,14 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: ex3r.qzz.io
+- name: 🇮🇹IT_10|2.1MB/s|A004-260618 [59c0745f7204] {src=node.freeclashnode.com}
+  cipher: aes-256-cfb
+  password: Sn5B7jTqr76aCJT8
+  port: 9097
+  server: 91.201.65.122
+  sub_tag: A004-260618
+  type: ss
+  udp: true
 - name: 🇯🇵JP_13|606KB/s|A001-260618 [59de9e59ba13] {src=node.freeclashnode.com}
   cipher: aes-128-gcm
   password: shadowsocks
@@ -12501,25 +12527,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇬🇧GB_57|719KB/s|M003-260806 [5f58a1b51a9a] {src=node.freeclashnode.com}
-  client-fingerprint: chrome
-  network: ws
-  port: 52014
-  server: 57.129.130.34
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 699ad8c7-ecdb-4897-a106-8533d2685be2
-  ws-opts:
-    headers:
-      Host: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/54.0.2840.99 Safari/537.36
-    path: /@Marisa_kristi
-  xudp: true
-  packet-encoding: xudp
-  servername: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
 - name: 🇺🇸US_359|217KB/s|R002-260618 [5f8596a8538f] {src=node.freeclashnode.com}
   password: 'null'
   port: 443
@@ -12722,20 +12729,6 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
-- name: 🇺🇸US_278|561KB/s|M002-260618 [61d455c00f0f] {src=node.freeclashnode.com}
-  alterId: 0
-  cipher: auto
-  port: 48111
-  server: 129.146.143.80
-  skip-cert-verify: false
-  sub_tag: M002-260618
-  tls: false
-  type: vmess
-  udp: true
-  uuid: d4603cc2-e0ee-4651-83f5-1db5b7168177
-  xudp: true
-  network: tcp
-  packet-encoding: xudp
 - name: 🇸🇬SG_28|689KB/s [61dec4b6ad88] {src=node.freeclashnode.com}
   port: 9443
   server: 149.88.99.209
@@ -12868,26 +12861,6 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: vp19.1145678.xyz
-- name: 🇬🇧GB_53|1.2MB/s|F003-260618 [62ec414c6ec4] {src=node.freeclashnode.com}
-  client-fingerprint: chrome
-  encryption: none
-  network: ws
-  port: 52014
-  server: 57.129.130.34
-  sub_tag: F003-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: bfbfeb23-2f8f-4ca2-9891-c1d708cffce2
-  ws-opts:
-    headers:
-      Host: 2-gys60wmzb6bqzd.qpsjn114hh3vlph9z60sesz0agjawpwroneg.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/41.0.2272.76 Safari/537.36
-    path: /@Marisa_kristi
-  xudp: true
-  packet-encoding: xudp
-  servername: 2-gys60wmzb6bqzd.qpsjn114hh3vlph9z60sesz0agjawpwroneg.workers.dev
 - name: 🇨🇦CA_11|1.6MB/s|M002-260618 [633645a129c2] {src=node.freeclashnode.com}
   alterId: '0'
   cipher: auto
@@ -15062,25 +15035,6 @@ proxies:
   type: http
   username: fQ67Dpe5dU
   udp: true
-- name: 🇬🇧GB_59|1.1MB/s|M003-260806 [793a3129c99f] {src=node.freeclashnode.com}
-  client-fingerprint: chrome
-  network: ws
-  port: 52014
-  server: 57.129.130.34
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: d0f925f1-4d4f-4d1f-86aa-a68940c0913f
-  ws-opts:
-    headers:
-      Host: ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/53.0.2785.143 Safari/537.36
-    path: /@Marisa_kristi
-  xudp: true
-  packet-encoding: xudp
-  servername: ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev
 - name: 🇮🇱IL_3|1.5MB/s [7954caa808ec] {src=node.freeclashnode.com}
   password: 'null'
   port: 443
@@ -15211,25 +15165,6 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: proxy-34l.pages.dev
-- name: 🇬🇧GB_42|1.1MB/s|M003-260806 [7a771e8841e5] {src=node.freeclashnode.com}
-  client-fingerprint: chrome
-  network: ws
-  port: 52014
-  server: 57.129.130.34
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: f5b055f4-ec96-4efb-8510-6934b255d63e
-  ws-opts:
-    headers:
-      Host: 3t1yvbyla-rj740g.28m7r63dttya6gazmhoo.workers.dev
-      User-Agent: Mozilla/5.0 (Unknown; Linux) AppleWebKit/538.1 (KHTML, like Gecko)
-        Chrome/v1.0.0 Safari/538.1
-    path: /@Marisa_kristi
-  xudp: true
-  packet-encoding: xudp
-  servername: 3t1yvbyla-rj740g.28m7r63dttya6gazmhoo.workers.dev
 - name: 🇸🇬SG_67|430KB/s|F003-260618 [7a8b18436b08] {src=node.freeclashnode.com}
   client-fingerprint: chrome
   encryption: none
@@ -15500,6 +15435,25 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: 🇸🇬SG_115|589KB/s|A001-260618 [7db89cfcf3b2] {src=node.freeclashnode.com}
+  client-fingerprint: chrome
+  network: ws
+  port: 8443
+  server: 43.159.41.66
+  sub_tag: A001-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
+  ws-opts:
+    headers:
+      Host: senflarelink-node-il65vh.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/57.0.2987.133 Safari/537.36
+    path: /flow=
+  xudp: true
+  packet-encoding: xudp
+  servername: senflarelink-node-il65vh.pages.dev
 - name: 🇺🇸US_267|1.4MB/s|A004-260618 [7dbbd240064f] {src=node.freeclashnode.com}
   cipher: aes-256-gcm
   password: pKEW8JPByTVTLtM
@@ -15534,6 +15488,12 @@ proxies:
   server: 82.38.31.195
   sub_tag: A004-260618
   type: ss
+  udp: true
+- name: 🇸🇬SG_33|171KB/s|R002-260618 [7e6a15927292] {src=node.freeclashnode.com}
+  port: 9090
+  server: 128.199.116.219
+  sub_tag: R002-260618
+  type: http
   udp: true
 - name: 🇭🇰HK_103|554KB/s [7e918c3248cf] {src=node.freeclashnode.com}
   port: 8443
@@ -15789,26 +15749,6 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: swo2.nexfile.net
-- name: 🇬🇧GB_66|1.1MB/s|M003-260806 [816cf6831c85] {src=node.freeclashnode.com}
-  client-fingerprint: chrome
-  encryption: none
-  network: ws
-  port: 52014
-  server: 57.129.130.34
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: f2bdcdd7-f6a8-4a9c-b685-743077915c5f
-  ws-opts:
-    headers:
-      Host: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/66.0.3359.117 Safari/537.36
-    path: /@Marisa_kristi
-  xudp: true
-  packet-encoding: xudp
-  servername: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
 - name: 🇱🇻LV_4|1.9MB/s|R002-260618 [818b03a8a270] {src=node.freeclashnode.com}
   port: 443
   server: 185.219.159.16
@@ -15897,31 +15837,6 @@ proxies:
     max-early-data: 2048
   xudp: true
   packet-encoding: xudp
-- name: 🇩🇪DE_171|1.2MB/s|M003-260806 [822de6d330e0] {src=node.freeclashnode.com}
-  client-fingerprint: chrome
-  encryption: none
-  network: xhttp
-  port: 443
-  server: 178.218.198.55
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7a42d986-f0b8-46e7-82cf-9516e168a613
-  xhttp-opts:
-    host: mama120.baklajann.ru
-    mode: auto
-    path: /
-    reuse-settings:
-      c-max-reuse-times: '0'
-      h-keep-alive-period: 0
-      h-max-request-times: 600-900
-      h-max-reusable-secs: 1800-3000
-      max-concurrency: '0'
-      max-connections: '4'
-  xudp: true
-  packet-encoding: xudp
-  servername: mama120.baklajann.ru
 - name: 🇳🇱NL_232|1.5MB/s|R002-260618 [8283f01b7654] {src=node.freeclashnode.com}
   port: 9443
   server: 149.36.51.161
@@ -16393,14 +16308,6 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: proxy-1cu.pages.dev
-- name: 🇹🇭TH_6|413KB/s|R002-260618 [875ea96a51cf] {src=node.freeclashnode.com}
-  password: Ks4Iab43
-  port: 42000
-  server: 82.47.152.151
-  sub_tag: R002-260618
-  type: socks5
-  username: userLjVB
-  udp: true
 - name: 🇪🇸ES_25|2.1MB/s|M003-260806 [8779fec6bd9c] {src=node.freeclashnode.com}
   cipher: aes-256-cfb
   password: a3GFYt36Sm82Vys9
@@ -16624,6 +16531,25 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev
+- name: 🇯🇵JP_9|95KB/s|S004-260618 [89b8b85c813f] {src=node.freeclashnode.com}
+  alterId: 0
+  cipher: auto
+  network: ws
+  port: 80
+  server: 168.138.43.75
+  skip-cert-verify: false
+  sub_tag: S004-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+  ws-opts:
+    headers:
+      Host: none
+    path: /cctv13.m3u8
+  xudp: true
+  packet-encoding: xudp
+  servername: none
 - name: 🇺🇸US_589|1.7MB/s|M003-260806 [89be5d56ad2d] {src=node.freeclashnode.com}
   cipher: aes-128-gcm
   password: f6Oh/aMf3QHAjTjqMBpcaDbmH8wL4nxz
@@ -17669,16 +17595,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇺🇸US_390|701KB/s|R002-260618 [94e0f1abefe1] {src=node.freeclashnode.com}
-  password: exaxgqkKkd0TAMrCxeonWg==
-  port: 443
-  server: usgp1-cdn-route.couldflare-cdn.com
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  udp: true
-  sni: usgp1-cdn-route.couldflare-cdn.com
 - name: 🇫🇷FR_96|919KB/s|C002-260622 [94f51bd4dd83] {src=node.freeclashnode.com}
   client-fingerprint: chrome
   network: ws
@@ -18041,6 +17957,14 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: kclx.eu.org
+- name: 🇺🇸US_411|222KB/s|R002-260618 [9862f21df803] {src=node.freeclashnode.com}
+  port: 443
+  server: 38.28.185.163
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
 - name: 🇫🇷FR_232|1.2MB/s|M003-260806 [98691a6901f0] {src=node.freeclashnode.com}
   client-fingerprint: chrome
   encryption: none
@@ -18418,25 +18342,6 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: eu02.123450908.xyz
-- name: 🇬🇧GB_60|584KB/s|M003-260806 [9c774a280395] {src=node.freeclashnode.com}
-  client-fingerprint: chrome
-  network: ws
-  port: 52014
-  server: 57.129.130.34
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: ed41b50f-9269-433b-821f-8c76b73602d7
-  ws-opts:
-    headers:
-      Host: ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/58.0.3029.110 Safari/537.36
-    path: /@Marisa_kristi
-  xudp: true
-  packet-encoding: xudp
-  servername: ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev
 - name: 🇨🇭CH_15|4.5MB/s|M003-260806 [9c9111fcd0b5] {src=node.freeclashnode.com}
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -18445,26 +18350,6 @@ proxies:
   sub_tag: M003-260806
   type: ss
   udp: true
-- name: 🇳🇱NL_297|379KB/s|F003-260618 [9c97b037b9db] {src=node.freeclashnode.com}
-  client-fingerprint: chrome
-  encryption: none
-  network: ws
-  port: 8443
-  server: xinnusvpn.duckdns.org
-  sub_tag: F003-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  ws-opts:
-    headers:
-      Host: xinnusvpn.duckdns.org
-      User-Agent: Mozilla/5.0 (Windows NT 5.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/57.0.2987.133 Safari/537.36
-    path: /wsnl
-  xudp: true
-  packet-encoding: xudp
-  servername: xinnusvpn.duckdns.org
 - name: 🇫🇷FR_121|892KB/s|M003-260806 [9c9eb11d04e3] {src=node.freeclashnode.com}
   client-fingerprint: chrome
   encryption: none
@@ -18864,26 +18749,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇬🇧GB_63|878KB/s|M003-260806 [9f5312c05cb3] {src=node.freeclashnode.com}
-  client-fingerprint: chrome
-  encryption: none
-  network: ws
-  port: 52014
-  server: 57.129.130.34
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: a1324b20-596e-4c9e-9538-97322bac22f0
-  ws-opts:
-    headers:
-      Host: sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/39.0.2171.95 Safari/537.36
-    path: /@Marisa_kristi
-  xudp: true
-  packet-encoding: xudp
-  servername: sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev
 - name: 🇸🇬SG_45|897KB/s|A004-260618 [9fe74a86c27a] {src=node.freeclashnode.com}
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
@@ -19218,17 +19083,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇺🇸US_426|670KB/s|R002-260618 [a3342904b8ad] {src=node.freeclashnode.com}
-  password: exaxgqkKkd0TAMrCxeonWg==
-  port: 443
-  server: usgp1-cdn-route.couldflare-cdn.com
-  sni: usgp1-cdn-route.couldflare-cdn.com
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  x-toolall-mihomo: true
 - name: 🇩🇰DK_2|1.8MB/s|A003-260618 [a34e323e0898] {src=node.freeclashnode.com}
   cipher: chacha20-ietf-poly1305
   password: c917b96e084ea67a0f21031f1284f9ee9e1d837321ce6362
@@ -20155,26 +20009,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇬🇧GB_52|1.3MB/s|F003-260618 [af339b19df98] {src=node.freeclashnode.com}
-  client-fingerprint: chrome
-  encryption: none
-  network: ws
-  port: 52014
-  server: 57.129.130.34
-  sub_tag: F003-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: d44da6cd-10d2-4189-a167-49e9f35c7143
-  ws-opts:
-    headers:
-      Host: 3t1yvbyla-rj740g.28m7r63dttya6gazmhoo.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/51.0.2704.63 Safari/537.36
-    path: /@Marisa_kristi
-  xudp: true
-  packet-encoding: xudp
-  servername: 3t1yvbyla-rj740g.28m7r63dttya6gazmhoo.workers.dev
 - name: 🇫🇷FR_52|780KB/s|K001-260618 [af44a4a293e5] {src=node.freeclashnode.com}
   password: None
   port: 8081
@@ -21322,40 +21156,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇺🇸US_473|865KB/s|C002-260622 [bbf0a2dd23b3] {src=node.freeclashnode.com}
-  alterId: '0'
-  cipher: auto
-  network: raw
-  port: 48111
-  server: 129.146.143.80
-  skip-cert-verify: false
-  sub_tag: C002-260622
-  tls: false
-  type: vmess
-  udp: true
-  uuid: d4603cc2-e0ee-4651-83f5-1db5b7168177
-  xudp: true
-  packet-encoding: xudp
-- name: 🇬🇧GB_72|543KB/s|M003-260806 [bbfea92e3fa3] {src=node.freeclashnode.com}
-  client-fingerprint: chrome
-  encryption: none
-  network: ws
-  port: 52014
-  server: 57.129.130.34
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: dbd6583b-cea2-4c81-8da7-d4a62108edbe
-  ws-opts:
-    headers:
-      Host: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.67 Safari/537.36
-    path: /@Marisa_kristi
-  xudp: true
-  packet-encoding: xudp
-  servername: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
 - name: 🇩🇪DE_109|1.4MB/s|B004-260618 [bbff64686847] {src=node.freeclashnode.com}
   client-fingerprint: chrome
   encryption: none
@@ -21431,26 +21231,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇬🇧GB_68|715KB/s|M003-260806 [bd09115e7b62] {src=node.freeclashnode.com}
-  client-fingerprint: chrome
-  encryption: none
-  network: ws
-  port: 52014
-  server: 57.129.130.34
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 27b4ca2c-209a-4b45-8489-53d76245b490
-  ws-opts:
-    headers:
-      Host: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/63.0.3239.132 Safari/537.36
-    path: /@Marisa_kristi
-  xudp: true
-  packet-encoding: xudp
-  servername: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
 - name: 🇺🇸US_199|1.9MB/s|A004-260618 [bd1e79add0e4] {src=node.freeclashnode.com}
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -21614,26 +21394,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇬🇧GB_71|715KB/s|M003-260806 [be5647238b8c] {src=node.freeclashnode.com}
-  client-fingerprint: chrome
-  encryption: none
-  network: ws
-  port: 52014
-  server: 57.129.130.34
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8a33714d-74c3-4499-99df-825dfe9f3198
-  ws-opts:
-    headers:
-      Host: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.77 Safari/537.36
-    path: /@Marisa_kristi
-  xudp: true
-  packet-encoding: xudp
-  servername: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
 - name: 🇫🇷FR_126|1.2MB/s|M003-260806 [beb03a09d4ed] {src=node.freeclashnode.com}
   encryption: none
   network: ws
@@ -23230,25 +22990,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇬🇧GB_54|1.0MB/s|M003-260806 [cf2238ac85fc] {src=node.freeclashnode.com}
-  client-fingerprint: chrome
-  network: ws
-  port: 52014
-  server: 57.129.130.34
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 33c621aa-f24c-406a-9e96-f60f528704a4
-  ws-opts:
-    headers:
-      Host: wjwkhoaftdgrt8qus.mp8pmwdgwf3sdapasouszjobjr57nrxxgtx9n.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.77 Safari/537.36
-    path: /@Marisa_kristi
-  xudp: true
-  packet-encoding: xudp
-  servername: wjwkhoaftdgrt8qus.mp8pmwdgwf3sdapasouszjobjr57nrxxgtx9n.workers.dev
 - name: 🇸🇬SG_129|533KB/s|A004-260618 [cf615d6d5631] {src=node.freeclashnode.com}
   client-fingerprint: chrome
   network: ws
@@ -23781,25 +23522,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇬🇧GB_58|879KB/s|M003-260806 [d63ca8511feb] {src=node.freeclashnode.com}
-  client-fingerprint: chrome
-  network: ws
-  port: 52014
-  server: 57.129.130.34
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 95c305fa-6ede-4eb5-b391-0869ddeb27f7
-  ws-opts:
-    headers:
-      Host: d-l28t5-65-b.pbe40wmcujaw726h7cpqernzmawz4stwtrnqve0n1s5reht.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/67.0.3396.99 Safari/537.36
-    path: /@Marisa_kristi
-  xudp: true
-  packet-encoding: xudp
-  servername: d-l28t5-65-b.pbe40wmcujaw726h7cpqernzmawz4stwtrnqve0n1s5reht.workers.dev
 - name: 🇰🇷KR_43|175KB/s|B007-260618 [d64b2f750514] {src=node.freeclashnode.com}
   cipher: chacha20-ietf-poly1305
   password: '12242'
@@ -24519,26 +24241,6 @@ proxies:
   sub_tag: T001-260618
   type: ss
   udp: true
-- name: 🇬🇧GB_67|739KB/s|M003-260806 [dbdfd37eabc5] {src=node.freeclashnode.com}
-  client-fingerprint: chrome
-  encryption: none
-  network: ws
-  port: 52014
-  server: 57.129.130.34
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: f93c8233-67ad-42d1-bcab-6e16fd9d4ae9
-  ws-opts:
-    headers:
-      Host: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/41.0.2228.0 Safari/537.36
-    path: /@Marisa_kristi
-  xudp: true
-  packet-encoding: xudp
-  servername: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
 - name: 🇺🇦UA_1|417KB/s|M003-260806 [dbe4277c5798] {src=node.freeclashnode.com}
   alpn:
   - http/1.1
@@ -25003,6 +24705,20 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+- name: 🇫🇮FI_5|1.3MB/s|P002-260618 [e05ffa996447] {src=node.freeclashnode.com}
+  network: ws
+  port: 14430
+  server: 193.188.21.253
+  sub_tag: P002-260618
+  tls: false
+  type: vless
+  udp: true
+  uuid: 57f7772d-f5d6-4d8f-992d-5fa5e0d6da55
+  ws-opts:
+    headers:
+      Host: 193.188.21.253
+    path: /vless
+  servername: 193.188.21.253
 - name: 🇳🇱NL_31|3.1MB/s|A004-260618 [e061c952eee0] {src=node.freeclashnode.com}
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
@@ -25242,6 +24958,23 @@ proxies:
   sub_tag: M003-260806
   type: ss
   udp: true
+- name: 🇫🇮FI_9|1.7MB/s|A004-260618 [e33c913c69d0] {src=node.freeclashnode.com}
+  network: ws
+  port: 14430
+  server: 193.188.21.253
+  sub_tag: A004-260618
+  type: vless
+  udp: true
+  uuid: 57f7772d-f5d6-4d8f-992d-5fa5e0d6da55
+  ws-opts:
+    headers:
+      Host: 193.188.21.253
+      User-Agent: Mozilla/5.0 (Linux; Android 7.1.2; Redmi Note 5A Build/N2G47H; wv)
+        AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/63.0.3239.111 Mobile
+        Safari/537.36
+    path: /vless
+  xudp: true
+  packet-encoding: xudp
 - name: 🇳🇱NL_78|4.3MB/s|K001-260618 [e33fb6223bc5] {src=node.freeclashnode.com}
   password: e4b72b531a2d10900519
   port: 443
@@ -25397,25 +25130,6 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: vless2-8vx.pages.dev
-- name: 🇬🇧GB_41|1.0MB/s|M003-260806 [e5c582a09cd4] {src=node.freeclashnode.com}
-  client-fingerprint: chrome
-  network: ws
-  port: 52014
-  server: 57.129.130.34
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6f33c3ef-ac0c-4138-8562-531d8d0eddb0
-  ws-opts:
-    headers:
-      Host: 5iv93opy8jus9z.bjo5si35c9i9ud4242fado49188obkoiermjuxj7zgxu.workers.dev
-      User-Agent: Mozilla/5.0 (Windows; U; Windows NT 6.1; de-DE) AppleWebKit/534.17
-        (KHTML, like Gecko) Chrome/10.0.649.0 Safari/534.17
-    path: /@Marisa_kristi
-  xudp: true
-  packet-encoding: xudp
-  servername: 5iv93opy8jus9z.bjo5si35c9i9ud4242fado49188obkoiermjuxj7zgxu.workers.dev
 - name: 🇺🇸US_55|1.7MB/s|A004-260618 [e5c8993d6cd9] {src=node.freeclashnode.com}
   alterId: 0
   cipher: auto
@@ -26588,31 +26302,6 @@ proxies:
   sub_tag: A003-260618
   type: ss
   udp: true
-- name: 🇵🇱PL_35|2.6MB/s|M003-260806 [f1d9e4bd8d44] {src=node.freeclashnode.com}
-  client-fingerprint: chrome
-  encryption: none
-  network: xhttp
-  port: 443
-  server: 178.218.198.55
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7a42d986-f0b8-46e7-82cf-9516e168a613
-  xhttp-opts:
-    host: mama511.baklajann.ru
-    mode: auto
-    path: /
-    reuse-settings:
-      c-max-reuse-times: '0'
-      h-keep-alive-period: 0
-      h-max-request-times: 600-900
-      h-max-reusable-secs: 1800-3000
-      max-concurrency: '0'
-      max-connections: '4'
-  xudp: true
-  packet-encoding: xudp
-  servername: mama511.baklajann.ru
 - name: 🇪🇸ES_6|2.0MB/s|M001-260618 [f1e39bb8869c] {src=node.freeclashnode.com}
   cipher: aes-256-cfb
   password: BwcAUZk8hUFAkDGN
@@ -27470,14 +27159,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇳🇱NL_137|739KB/s|R002-260618 [fa57876993ca] {src=node.freeclashnode.com}
-  port: 9090
-  server: 185.53.129.141
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
 - name: 🇳🇱NL_74|2.1MB/s [faaf59d2e35f] {src=chengaopan/AutoMergePublicNodes|node.freeclashnode.com|peasoft/NoMoreWalls}
   password: 'null'
   port: 9002
@@ -27883,26 +27564,6 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: xmfhlpy.com
-- name: 🇬🇧GB_65|606KB/s|M003-260806 [fdb8af4fe414] {src=node.freeclashnode.com}
-  client-fingerprint: chrome
-  encryption: none
-  network: ws
-  port: 52014
-  server: 57.129.130.34
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: cf0091de-cde9-4be7-9368-4dfc2870db59
-  ws-opts:
-    headers:
-      Host: 5iv93opy8jus9z.bjo5si35c9i9ud4242fado49188obkoiermjuxj7zgxu.workers.dev
-      User-Agent: Mozilla/5.0 (Linux; Android 6.0; vivo 1606 Build/MMB29M) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/53.0.2785.124 Mobile Safari/537.36
-    path: /@Marisa_kristi
-  xudp: true
-  packet-encoding: xudp
-  servername: 5iv93opy8jus9z.bjo5si35c9i9ud4242fado49188obkoiermjuxj7zgxu.workers.dev
 - name: 🇫🇷FR_192|2.7MB/s|M003-260806 [fde708e92903] {src=node.freeclashnode.com}
   client-fingerprint: chrome
   network: ws
@@ -28068,26 +27729,6 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: 14F7F5f0.mRBL69BlaCK.paGES.DeV
-- name: 🇬🇧GB_69|665KB/s|M003-260806 [fece940a9c53] {src=node.freeclashnode.com}
-  client-fingerprint: chrome
-  encryption: none
-  network: ws
-  port: 52014
-  server: 57.129.130.34
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 701458f5-9a35-453e-81e2-48bb6cb34d1d
-  ws-opts:
-    headers:
-      Host: 2-gys60wmzb6bqzd.qpsjn114hh3vlph9z60sesz0agjawpwroneg.workers.dev
-      User-Agent: Mozilla/5.0 (Linux; Android 6.0; CAM-L03 Build/HUAWEICAM-L03) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
-    path: /@Marisa_kristi
-  xudp: true
-  packet-encoding: xudp
-  servername: 2-gys60wmzb6bqzd.qpsjn114hh3vlph9z60sesz0agjawpwroneg.workers.dev
 - name: 🇳🇱NL_7|4.7MB/s|A003-260618 [fee053c08ec7] {src=node.freeclashnode.com}
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
@@ -29278,6 +28919,21 @@ proxies:
       Host: SC-TheNetherlands2.09vpn.com
     path: /vless/
   udp: true
+- alpn:
+  - h2
+  client-fingerprint: edge
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: api.v1.StreamService
+  name: 🇵🇱 波兰 | POL 2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
+  network: grpc
+  port: 443
+  server: 85.208.86.68
+  servername: river-3-317.rtbcdn.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5c9c01b2-91dd-44d9-90de-318e9c94308d
 - client-fingerprint: chrome
   name: '🇵🇱[www.v2nodes.com] vless-PL-1... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   port: 443
@@ -29773,13 +29429,6 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #6 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
-  password: itzvpn@321
-  port: 8388
-  server: 57.131.27.21
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: 🇮🇹[www.v2nodes.com] ss-IT-1597... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -30049,12 +29698,30 @@ proxies:
   tls: true
   type: anytls
   udp: true
+- client-fingerprint: chrome
+  name: 🇹🇼 台湾2|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
+  password: 0324fbc29561
+  port: 443
+  server: a54ge.df6h451rh.xin
+  skip-cert-verify: true
+  sni: docs.microsoft.com
+  type: anytls
+  udp: true
 - name: 🇹🇼 🇨🇳 台湾 | TWN {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   password: 2902c46c8493
   port: 443
   server: er8u54dh.df6h451rh.xin
   skip-cert-verify: true
   sni: px.ads.linkedin.com
+  type: anytls
+  udp: true
+- client-fingerprint: chrome
+  name: 🇹🇼 台湾|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
+  password: 2902c46c8493
+  port: 443
+  server: rtifgjdr.df6h451rh.xin
+  skip-cert-verify: true
+  sni: docs.microsoft.com
   type: anytls
   udp: true
 - client-fingerprint: chrome
@@ -30133,14 +29800,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: NN_speednode_0023 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  password: exaxgqkKkd0TAMrCxeonWg==
-  port: 443
-  server: usgp1-cdn-route.couldflare-cdn.com
-  tls: true
-  type: http
-  udp: true
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
 - name: 🇺🇸US_2|1.1MB/s {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   port: 9443
   server: 38.95.111.226
@@ -30847,6 +30506,18 @@ proxies:
   udp: true
 - alpn:
   - h2
+  client-fingerprint: edge
+  name: '🇵🇱 波兰 | POL #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
+  network: grpc
+  port: 443
+  server: 85.208.86.68
+  servername: river-3-317.rtbcdn.ru
+  tls: true
+  type: vless
+  uuid: 5c9c01b2-91dd-44d9-90de-318e9c94308d
+  udp: true
+- alpn:
+  - h2
   client-fingerprint: firefox
   name: '🇷🇺 俄罗斯 | RUS #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   network: grpc
@@ -31496,7 +31167,7 @@ dns:
     geosite:cn: https://dns.alidns.com/dns-query
     domain:sub.datapipe.top,suc-store.usuc.cc,sub-aylz.koyeb.app: 119.29.29.29
 proxy-groups:
-- name: 配置生成于：2026-11-29 15：40：56
+- name: 配置生成于：2026-11-29 15：50：59
   type: select
   proxies:
   - DIRECT
@@ -31528,6 +31199,7 @@ proxy-groups:
   type: url-test
   proxies:
   - 日本(购买账号:shop.tgaaaa.com)_1 {src=clashnodev2ray.github.io}
+  - 日本(购买账号:shop.tgaaaa.com)_2 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_3 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_4 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_5 {src=clashnodev2ray.github.io}
@@ -31602,7 +31274,6 @@ proxy-groups:
   - 日本(购买账号:shop.tgaaaa.com)_76 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_77 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_78 {src=clashnodev2ray.github.io}
-  - 日本(购买账号:shop.tgaaaa.com)_79 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_80 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_81 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_82 {src=clashnodev2ray.github.io}
@@ -31618,6 +31289,7 @@ proxy-groups:
   - 德国(购买账号:shop.tgaaaa.com)_1 {src=clashnodev2ray.github.io}
   - 美国(购买账号:shop.tgaaaa.com)_4 {src=clashnodev2ray.github.io}
   - 英国(购买账号:shop.tgaaaa.com)_1 {src=clashnodev2ray.github.io}
+  - 德国(购买账号:shop.tgaaaa.com)_2 {src=clashnodev2ray.github.io|peasoft/NoMoreWalls}
   - 美国(购买账号:shop.tgaaaa.com)_5 {src=clashnodev2ray.github.io}
   - 美国(购买账号:shop.tgaaaa.com)_6 {src=clashnodev2ray.github.io}
   - 意大利(购买账号:shop.tgaaaa.com)_1 {src=chengaopan/AutoMergePublicNodes|clashnodev2ray.github.io|peasoft/NoMoreWalls}
@@ -31683,8 +31355,10 @@ proxy-groups:
   - 南非(购买账号:shop.tgaaaa.com)_2 {src=clashnodev2ray.github.io}
   - 美国(购买账号:shop.tgaaaa.com)_46 {src=clashnodev2ray.github.io}
   - 西班牙(购买账号:shop.tgaaaa.com)_9 {src=clashnodev2ray.github.io}
+  - 🇹🇼TW台湾丨yoyapai.com {src=node.freeclashnode.com}
   - 🇭🇰HK香港丨yoyapai.com {src=node.freeclashnode.com}
   - 🇭🇰HK香港丨yoyapai.com (2) {src=node.freeclashnode.com}
+  - 🇹🇼TW台湾丨yoyapai.com (2) {src=node.freeclashnode.com}
   - ❓未知丨yoyapai.com {src=node.freeclashnode.com}
   - ❓未知丨yoyapai.com (2) {src=node.freeclashnode.com}
   - 🇮🇹IT意大利丨yoyapai.com {src=node.freeclashnode.com}
@@ -31765,6 +31439,7 @@ proxy-groups:
   - 🇨🇦CA加拿大丨yoyapai.com (3) {src=node.freeclashnode.com}
   - 🇦🇪AE阿联酋丨yoyapai.com {src=node.freeclashnode.com}
   - ❓未知丨yoyapai.com (49) {src=node.freeclashnode.com}
+  - 🇰🇷KR韩国 {src=node.freeclashnode.com}
   - ❓未知丨yoyapai.com (51) {src=node.freeclashnode.com}
   - ❓未知丨yoyapai.com (52) {src=node.freeclashnode.com}
   - 🇭🇰HK香港丨yoyapai.com (10) {src=node.freeclashnode.com}
@@ -31936,7 +31611,6 @@ proxy-groups:
   - 🇺🇸US_269|1.3MB/s|M003-260806 [0f851a6a1744] {src=node.freeclashnode.com}
   - 🇬🇧GB_76|455KB/s|M003-260806 [0fa66ce75511] {src=node.freeclashnode.com}
   - 🇫🇷FR_160|749KB/s|M003-260806 [0fce1ce2341d] {src=node.freeclashnode.com}
-  - 🇺🇸US_478|753KB/s|A004-260618 [100cc4612099] {src=node.freeclashnode.com}
   - 🇸🇬SG_101|507KB/s|M003-260806 [101a3ce350fc] {src=node.freeclashnode.com}
   - 🇮🇹IT_16|2.2MB/s|C001-260618 [104fab993820] {src=node.freeclashnode.com}
   - 🇨🇦CA_20|591KB/s|A004-260618 [10726e1af58a] {src=node.freeclashnode.com}
@@ -31963,6 +31637,7 @@ proxy-groups:
   - 🇦🇹AT_1|261KB/s|M003-260806 [12510f5c520a] {src=node.freeclashnode.com}
   - 🇺🇸US_488|139KB/s|A004-260618 [1296da4865bb] {src=node.freeclashnode.com}
   - 🇭🇰HK_54|88KB/s|R002-260618 [132af03e1e90] {src=node.freeclashnode.com}
+  - 🇯🇵JP_17|350KB/s|S004-260618 [134e79930b40] {src=node.freeclashnode.com}
   - 🇵🇹PT_1|821KB/s|R002-260618 [1379b2c67a6d] {src=node.freeclashnode.com}
   - 🇫🇷FR_129|1.0MB/s|F003-260618 [138575740067] {src=node.freeclashnode.com}
   - 🇮🇪IE_1|1.1MB/s|P002-260618 [13f549ce226d] {src=node.freeclashnode.com}
@@ -31978,7 +31653,6 @@ proxy-groups:
   - 🇯🇵JP_78|566KB/s|P002-260618 [157f64b4568e] {src=node.freeclashnode.com}
   - 🇧🇬BG_4|2.7MB/s|A004-260618 [158ce6b774cf] {src=node.freeclashnode.com}
   - 🇸🇬SG_71|380KB/s|F003-260618 [15c0569d710d] {src=node.freeclashnode.com}
-  - 🇬🇧GB_70|624KB/s|M003-260806 [160234e19001] {src=node.freeclashnode.com}
   - 🇭🇷HR_2|1.1MB/s|R002-260618 [1616bd87aa96] {src=node.freeclashnode.com}
   - 🇫🇷FR_212|742KB/s|M003-260806 [16204af4fa08] {src=node.freeclashnode.com}
   - 🇫🇷FR_118|476KB/s|M003-260806 [164ab767de0f] {src=node.freeclashnode.com}
@@ -32218,6 +31892,7 @@ proxy-groups:
   - 🇺🇸US_3|965KB/s|C002-260622 [36581dfe601e] {src=node.freeclashnode.com}
   - 🇫🇷FR_78|2.8MB/s|M003-260806 [36c755082643] {src=node.freeclashnode.com}
   - 🇫🇷FR_149|665KB/s|T001-260618 [3703e0419889] {src=node.freeclashnode.com}
+  - 🇩🇪DE_138|1.2MB/s|M003-260806 [37128866b6d2] {src=node.freeclashnode.com}
   - 🇦🇺AU_4|441KB/s|R002-260618 [3753e49bab80] {src=node.freeclashnode.com}
   - 🇨🇦CA_26|1.2MB/s|A004-260618 [3770023c3c83] {src=node.freeclashnode.com}
   - 🇳🇱NL_120|3.1MB/s|K001-260618 [378b1d5ed2ba] {src=node.freeclashnode.com}
@@ -32358,7 +32033,6 @@ proxy-groups:
   - 🇺🇸US_596|636KB/s|F003-260618 [4abcf940f085] {src=node.freeclashnode.com}
   - 🇷🇴RO_83|1.9MB/s|P002-260618 [4ac2e14c271d] {src=node.freeclashnode.com}
   - 🇺🇸US_143|801KB/s|R002-260618 [4ac5d05f7655] {src=node.freeclashnode.com}
-  - 🇬🇧GB_62|1.3MB/s|M003-260806 [4ac907e7cac7] {src=node.freeclashnode.com}
   - 🇫🇷FR_351|675KB/s|C002-260622 [4ada53905b95] {src=node.freeclashnode.com}
   - 🇸🇬SG_66|443KB/s|A004-260618 [4af08605dda7] {src=node.freeclashnode.com}
   - 🇫🇷FR_76|4.7MB/s|P002-260618 [4b14f18b47a8] {src=node.freeclashnode.com}
@@ -32469,6 +32143,7 @@ proxy-groups:
   - 🇫🇷FR_150|705KB/s|B007-260618 [5986e2ee48df] {src=node.freeclashnode.com}
   - 🇺🇸US_105|730KB/s|R002-260618 [598978da4bbc] {src=node.freeclashnode.com}
   - 🇫🇷FR_176|1.3MB/s|S001-260618 [598996a3b486] {src=node.freeclashnode.com}
+  - 🇮🇹IT_10|2.1MB/s|A004-260618 [59c0745f7204] {src=node.freeclashnode.com}
   - 🇯🇵JP_13|606KB/s|A001-260618 [59de9e59ba13] {src=node.freeclashnode.com}
   - 🇫🇷FR_162|1.1MB/s|M003-260806 [5a0095e09ee8] {src=node.freeclashnode.com}
   - 🇮🇪IE_8|1.3MB/s|R002-260618 [5a0dd59f90fc] {src=node.freeclashnode.com}
@@ -32506,7 +32181,6 @@ proxy-groups:
   - 🇨🇾CY_2|924KB/s [5ebe56d899e9] {src=node.freeclashnode.com}
   - 🇭🇰HK_92|554KB/s|M003-260806 [5f05ff82d7d2] {src=node.freeclashnode.com}
   - 🇳🇱NL_238|3.0MB/s|R002-260618 [5f1b580df16b] {src=node.freeclashnode.com}
-  - 🇬🇧GB_57|719KB/s|M003-260806 [5f58a1b51a9a] {src=node.freeclashnode.com}
   - 🇺🇸US_359|217KB/s|R002-260618 [5f8596a8538f] {src=node.freeclashnode.com}
   - 🇺🇸US_468|292KB/s|R002-260618 [5f9e954fe312] {src=node.freeclashnode.com}
   - 🇯🇵JP_51|348KB/s|M003-260806 [5fed27136f6e] {src=node.freeclashnode.com}
@@ -32523,7 +32197,6 @@ proxy-groups:
   - 🇷🇴RO_63|1.6MB/s|R002-260618 [61c144b57058] {src=node.freeclashnode.com}
   - 🇮🇹IT_24|537KB/s|P002-260618 [61c922c43804] {src=node.freeclashnode.com}
   - 🇺🇸US_515|263KB/s|M003-260806 [61d1fc0fd982] {src=node.freeclashnode.com}
-  - 🇺🇸US_278|561KB/s|M002-260618 [61d455c00f0f] {src=node.freeclashnode.com}
   - 🇸🇬SG_28|689KB/s [61dec4b6ad88] {src=node.freeclashnode.com}
   - 🇸🇬SG_58|489KB/s|M003-260806 [61e8f01e865b] {src=node.freeclashnode.com}
   - 🇺🇸US_456|1.1MB/s|C002-260622 [6239548b0627] {src=node.freeclashnode.com}
@@ -32534,7 +32207,6 @@ proxy-groups:
   - 🇰🇷KR_44|476KB/s|M002-260618 [62beea3b6fba] {src=node.freeclashnode.com}
   - 🇩🇪DE_43|627KB/s|R002-260618 [62cee87d127c] {src=node.freeclashnode.com}
   - 🇫🇷FR_58|654KB/s|M003-260806 [62e47451ba26] {src=node.freeclashnode.com}
-  - 🇬🇧GB_53|1.2MB/s|F003-260618 [62ec414c6ec4] {src=node.freeclashnode.com}
   - 🇨🇦CA_11|1.6MB/s|M002-260618 [633645a129c2] {src=node.freeclashnode.com}
   - 🇺🇸US_483|883KB/s|M003-260806 [6364b2c615d5] {src=node.freeclashnode.com}
   - 🇫🇷FR_154|1.4MB/s|M003-260806 [63666afeb1ba] {src=node.freeclashnode.com}
@@ -32709,7 +32381,6 @@ proxy-groups:
   - 🇵🇱PL_11|2.9MB/s|A004-260618 [78c3eb1ab288] {src=node.freeclashnode.com}
   - 🇷🇴RO_8|1.3MB/s [78cf50768e4f] {src=node.freeclashnode.com}
   - 🇺🇸US_474|87KB/s|R002-260618 [793850fdf18c] {src=node.freeclashnode.com}
-  - 🇬🇧GB_59|1.1MB/s|M003-260806 [793a3129c99f] {src=node.freeclashnode.com}
   - 🇮🇱IL_3|1.5MB/s [7954caa808ec] {src=node.freeclashnode.com}
   - 🇨🇦CA_10|1.6MB/s|C002-260622 [7978d21db4ff] {src=node.freeclashnode.com}
   - 🇩🇪DE_2|1.4MB/s|R002-260618 [797bb01a95ab] {src=node.freeclashnode.com}
@@ -32720,7 +32391,6 @@ proxy-groups:
   - 🇲🇽MX_7|614KB/s|R002-260618 [7a1e93a0ef85] {src=node.freeclashnode.com}
   - 🇫🇷FR_226|1.1MB/s|S004-260618 [7a5197100dab] {src=node.freeclashnode.com}
   - 🇫🇷FR_168|1.3MB/s|T001-260618 [7a71ef06725b] {src=node.freeclashnode.com}
-  - 🇬🇧GB_42|1.1MB/s|M003-260806 [7a771e8841e5] {src=node.freeclashnode.com}
   - 🇸🇬SG_67|430KB/s|F003-260618 [7a8b18436b08] {src=node.freeclashnode.com}
   - 🇯🇵JP_67|328KB/s|M003-260806 [7ab16982e039] {src=node.freeclashnode.com}
   - 🇹🇭TH_19|257KB/s|M003-260806 [7abe3bd68f42] {src=node.freeclashnode.com}
@@ -32742,9 +32412,11 @@ proxy-groups:
   - 🇨🇭CH_13|2.5MB/s|M003-260806 [7d69770a2148] {src=node.freeclashnode.com}
   - 🇺🇸US_430|817KB/s|M003-260806 [7d6eb581864e] {src=node.freeclashnode.com}
   - 🇺🇸US_431|243KB/s|R002-260618 [7d81f74f9a2f] {src=node.freeclashnode.com}
+  - 🇸🇬SG_115|589KB/s|A001-260618 [7db89cfcf3b2] {src=node.freeclashnode.com}
   - 🇺🇸US_267|1.4MB/s|A004-260618 [7dbbd240064f] {src=node.freeclashnode.com}
   - 🇯🇵JP_39|338KB/s|M003-260806 [7ded466b5471] {src=node.freeclashnode.com}
   - 🇳🇱NL_34|8.3MB/s|A004-260618 [7e64756eef68] {src=node.freeclashnode.com}
+  - 🇸🇬SG_33|171KB/s|R002-260618 [7e6a15927292] {src=node.freeclashnode.com}
   - 🇭🇰HK_103|554KB/s [7e918c3248cf] {src=node.freeclashnode.com}
   - 🇭🇰HK_94|208KB/s|C001-260618 [7ea9ee7c0302] {src=node.freeclashnode.com}
   - 🇬🇧GB_4|5.2MB/s|A004-260618 [7ec4db56ed2f] {src=node.freeclashnode.com}
@@ -32768,14 +32440,12 @@ proxy-groups:
   - 🇺🇸US_497|535KB/s|A004-260618 [811c215a4f53] {src=node.freeclashnode.com}
   - 🇷🇴RO_15|1.1MB/s|P002-260618 [8141b07637e3] {src=node.freeclashnode.com}
   - 🇩🇪DE_10|1.2MB/s|S004-260618 [8160cd5103b4] {src=node.freeclashnode.com}
-  - 🇬🇧GB_66|1.1MB/s|M003-260806 [816cf6831c85] {src=node.freeclashnode.com}
   - 🇱🇻LV_4|1.9MB/s|R002-260618 [818b03a8a270] {src=node.freeclashnode.com}
   - 🇫🇷FR_97|1.2MB/s|C002-260622 [81bf1f62f7bd] {src=node.freeclashnode.com}
   - 🇺🇸US_300|1.4MB/s|M003-260806 [81ce358bf8a5] {src=node.freeclashnode.com}
   - 🇫🇷FR_173|4.4MB/s|S004-260618 [81d4ee663566] {src=node.freeclashnode.com}
   - 🇺🇸US_320|1.1MB/s|K001-260618 [81f35f7cd366] {src=node.freeclashnode.com}
   - 🇫🇷FR_137|1.2MB/s|M003-260806 [820a1aacf69d] {src=node.freeclashnode.com}
-  - 🇩🇪DE_171|1.2MB/s|M003-260806 [822de6d330e0] {src=node.freeclashnode.com}
   - 🇳🇱NL_232|1.5MB/s|R002-260618 [8283f01b7654] {src=node.freeclashnode.com}
   - 🇫🇮FI_23|1.5MB/s|B007-260618 [82851b725edc] {src=node.freeclashnode.com}
   - 🇺🇸US_238|753KB/s|R002-260618 [82a1098fb882] {src=node.freeclashnode.com}
@@ -32813,7 +32483,6 @@ proxy-groups:
   - 🇺🇸US_328|230KB/s|R002-260618 [873df955e6ca] {src=node.freeclashnode.com}
   - 🇺🇸US_298|1009KB/s|M003-260806 [8741a1f6093f] {src=node.freeclashnode.com}
   - 🇫🇷FR_174|1.1MB/s|B007-260618 [8749c3b710fe] {src=node.freeclashnode.com}
-  - 🇹🇭TH_6|413KB/s|R002-260618 [875ea96a51cf] {src=node.freeclashnode.com}
   - 🇪🇸ES_25|2.1MB/s|M003-260806 [8779fec6bd9c] {src=node.freeclashnode.com}
   - 🇷🇴RO_32|1.7MB/s|R002-260618 [87903a17917b] {src=node.freeclashnode.com}
   - 🇸🇬SG_48|676KB/s|P002-260618 [87ccafdbad5e] {src=node.freeclashnode.com}
@@ -32832,6 +32501,7 @@ proxy-groups:
   - 🇸🇬SG_14|243KB/s|R002-260618 [89790aba7d69] {src=node.freeclashnode.com}
   - 🇱🇹LT_7|1.6MB/s|K001-260618 [897aab3ca454] {src=node.freeclashnode.com}
   - 🇯🇵JP_65|366KB/s|M003-260806 [898d067feb41] {src=node.freeclashnode.com}
+  - 🇯🇵JP_9|95KB/s|S004-260618 [89b8b85c813f] {src=node.freeclashnode.com}
   - 🇺🇸US_589|1.7MB/s|M003-260806 [89be5d56ad2d] {src=node.freeclashnode.com}
   - 🇷🇴RO_51|1011KB/s|R002-260618 [89c9a614ae47] {src=node.freeclashnode.com}
   - 🇩🇪DE_118|674KB/s|S004-260618 [89f62976421b] {src=node.freeclashnode.com}
@@ -32911,7 +32581,6 @@ proxy-groups:
   - 🇧🇾BY_5|828KB/s|P002-260618 [944f0e8251a7] {src=node.freeclashnode.com}
   - 🇧🇬BG_6|2.7MB/s|A004-260618 [947bcc18d420] {src=node.freeclashnode.com}
   - 🇮🇪IE_2|3.9MB/s|K001-260618 [9484e3e833d4] {src=node.freeclashnode.com}
-  - 🇺🇸US_390|701KB/s|R002-260618 [94e0f1abefe1] {src=node.freeclashnode.com}
   - 🇫🇷FR_96|919KB/s|C002-260622 [94f51bd4dd83] {src=node.freeclashnode.com}
   - 🇨🇭CH_26|1.5MB/s|M003-260806 [954dbeee79e5] {src=node.freeclashnode.com}
   - 🇷🇴RO_61|2.0MB/s|R002-260618 [955230628083] {src=node.freeclashnode.com}
@@ -32941,6 +32610,7 @@ proxy-groups:
   - 🇺🇸US_594|722KB/s|F003-260618 [97e75607fbf4] {src=node.freeclashnode.com}
   - 🇧🇷BR_8|515KB/s|F003-260618 [981216f8cd0d] {src=node.freeclashnode.com}
   - 🇫🇷FR_163|1.2MB/s|M003-260806 [981cad8ac81d] {src=node.freeclashnode.com}
+  - 🇺🇸US_411|222KB/s|R002-260618 [9862f21df803] {src=node.freeclashnode.com}
   - 🇫🇷FR_232|1.2MB/s|M003-260806 [98691a6901f0] {src=node.freeclashnode.com}
   - 🇸🇬SG_31|836KB/s|M003-260806 [986b598b5aeb] {src=node.freeclashnode.com}
   - 🇮🇩ID_5|562KB/s|R002-260618 [98ad7829bea3] {src=node.freeclashnode.com}
@@ -32967,9 +32637,7 @@ proxy-groups:
   - 🇫🇷FR_263|3.1MB/s|M003-260806 [9c631ddc5b8f] {src=node.freeclashnode.com}
   - 🇬🇧GB_47|911KB/s|F003-260618 [9c6338c88f11] {src=node.freeclashnode.com}
   - 🇩🇪DE_78|1.1MB/s|M002-260618 [9c715522ec68] {src=node.freeclashnode.com}
-  - 🇬🇧GB_60|584KB/s|M003-260806 [9c774a280395] {src=node.freeclashnode.com}
   - 🇨🇭CH_15|4.5MB/s|M003-260806 [9c9111fcd0b5] {src=node.freeclashnode.com}
-  - 🇳🇱NL_297|379KB/s|F003-260618 [9c97b037b9db] {src=node.freeclashnode.com}
   - 🇫🇷FR_121|892KB/s|M003-260806 [9c9eb11d04e3] {src=node.freeclashnode.com}
   - 🇫🇷FR_300|725KB/s|B007-260618 [9cf1f395592f] {src=node.freeclashnode.com}
   - 🇫🇷FR_89|668KB/s|M003-260806 [9d1a5a93f275] {src=node.freeclashnode.com}
@@ -32997,7 +32665,6 @@ proxy-groups:
   - 🇬🇧GB_64|1.4MB/s|M003-260806 [9f25a614f904] {src=node.freeclashnode.com}
   - 🇫🇷FR_278|614KB/s|M003-260806 [9f3bfb21d34a] {src=node.freeclashnode.com}
   - 🇨🇦CA_31|686KB/s|K001-260618 [9f45414d3346] {src=node.freeclashnode.com}
-  - 🇬🇧GB_63|878KB/s|M003-260806 [9f5312c05cb3] {src=node.freeclashnode.com}
   - 🇸🇬SG_45|897KB/s|A004-260618 [9fe74a86c27a] {src=node.freeclashnode.com}
   - 🇩🇪DE_30|3.7MB/s|P002-260618 [a01dd6dcc5e0] {src=node.freeclashnode.com}
   - 🇬🇧GB_20|1.1MB/s|R002-260618 [a03346f0f0a7] {src=node.freeclashnode.com}
@@ -33023,7 +32690,6 @@ proxy-groups:
   - 🇫🇷FR_345|3.7MB/s|M003-260806 [a26b01ae3d5a] {src=node.freeclashnode.com}
   - 🇺🇸US_563|1.6MB/s|S004-260618 [a2b50afe2a9e] {src=node.freeclashnode.com}
   - 🇷🇴RO_19|1.5MB/s|R002-260618 [a322bc46b8c1] {src=node.freeclashnode.com}
-  - 🇺🇸US_426|670KB/s|R002-260618 [a3342904b8ad] {src=node.freeclashnode.com}
   - 🇩🇰DK_2|1.8MB/s|A003-260618 [a34e323e0898] {src=node.freeclashnode.com}
   - 🇫🇷FR_123|576KB/s|C002-260622 [a37c3136b0ed] {src=node.freeclashnode.com}
   - 🇭🇰HK_75|305KB/s|P002-260618 [a3de63191023] {src=node.freeclashnode.com}
@@ -33092,7 +32758,6 @@ proxy-groups:
   - 🇺🇸US_520|319KB/s|M003-260806 [ae8cbf56707f] {src=node.freeclashnode.com}
   - 🇷🇴RO_81|1.3MB/s|R002-260618 [aeb681b279e6] {src=node.freeclashnode.com}
   - 🇳🇱NL_87|6.1MB/s|R002-260618 [aee8d229a5b3] {src=node.freeclashnode.com}
-  - 🇬🇧GB_52|1.3MB/s|F003-260618 [af339b19df98] {src=node.freeclashnode.com}
   - 🇫🇷FR_52|780KB/s|K001-260618 [af44a4a293e5] {src=node.freeclashnode.com}
   - 🇸🇪SE_13|111KB/s|P002-260618 [af4fade4493b] {src=node.freeclashnode.com}
   - 🇳🇱NL_245|744KB/s|M002-260618 [af6a45dd96d6] {src=node.freeclashnode.com}
@@ -33186,15 +32851,12 @@ proxy-groups:
   - 🇩🇪DE_76|1.2MB/s|R002-260618 [bb9e9c40f3de] {src=node.freeclashnode.com}
   - 🇩🇪DE_72|937KB/s|M003-260806 [bba4f0146373] {src=node.freeclashnode.com}
   - 🇺🇸US_475|199KB/s|R002-260618 [bbd4ccc22867] {src=node.freeclashnode.com}
-  - 🇺🇸US_473|865KB/s|C002-260622 [bbf0a2dd23b3] {src=node.freeclashnode.com}
-  - 🇬🇧GB_72|543KB/s|M003-260806 [bbfea92e3fa3] {src=node.freeclashnode.com}
   - 🇩🇪DE_109|1.4MB/s|B004-260618 [bbff64686847] {src=node.freeclashnode.com}
   - 🇷🇴RO_70|1.7MB/s|G001-260618 [bc0c44411289] {src=node.freeclashnode.com}
   - 🇰🇷KR_36|513KB/s|M003-260806 [bc22538aad4f] {src=node.freeclashnode.com}
   - 🇩🇪DE_114|1.3MB/s|M003-260806 [bc62cf071d60] {src=node.freeclashnode.com}
   - 🇳🇱NL_121|4.6MB/s|R002-260618 [bcf20a2004d6] {src=node.freeclashnode.com}
   - 🇳🇱NL_39|3.5MB/s|P002-260618 [bcf3caa2aded] {src=node.freeclashnode.com}
-  - 🇬🇧GB_68|715KB/s|M003-260806 [bd09115e7b62] {src=node.freeclashnode.com}
   - 🇺🇸US_199|1.9MB/s|A004-260618 [bd1e79add0e4] {src=node.freeclashnode.com}
   - 🇫🇷FR_331|1.3MB/s|M003-260806 [bd421d7ca81b] {src=node.freeclashnode.com}
   - 🇩🇪DE_62|1.1MB/s|R002-260618 [bd90fe996d42] {src=node.freeclashnode.com}
@@ -33208,7 +32870,6 @@ proxy-groups:
   - 🇫🇷FR_208|1.7MB/s|B007-260618 [be00fe481823] {src=node.freeclashnode.com}
   - ❓Other_1|278KB/s|R002-260618 [be32b39e85c7] {src=node.freeclashnode.com}
   - 🇫🇷FR_33|98KB/s|R002-260618 [be42dcdcad27] {src=node.freeclashnode.com}
-  - 🇬🇧GB_71|715KB/s|M003-260806 [be5647238b8c] {src=node.freeclashnode.com}
   - 🇫🇷FR_126|1.2MB/s|M003-260806 [beb03a09d4ed] {src=node.freeclashnode.com}
   - 🇫🇮FI_11|787KB/s|B007-260618 [bec781bc4192] {src=node.freeclashnode.com}
   - 🇫🇷FR_184|1.6MB/s|M003-260806 [bef49708e48e] {src=node.freeclashnode.com}
@@ -33327,7 +32988,6 @@ proxy-groups:
   - 🇸🇬SG_127|714KB/s|B007-260618 [cf07e718237a] {src=node.freeclashnode.com}
   - 🇳🇱NL_4|5.3MB/s|R002-260618 [cf19808e163e] {src=node.freeclashnode.com}
   - 🇧🇬BG_8|945KB/s|R002-260618 [cf1ef5ac5124] {src=node.freeclashnode.com}
-  - 🇬🇧GB_54|1.0MB/s|M003-260806 [cf2238ac85fc] {src=node.freeclashnode.com}
   - 🇸🇬SG_129|533KB/s|A004-260618 [cf615d6d5631] {src=node.freeclashnode.com}
   - 🇺🇸US_86|814KB/s [cf879bee4e97] {src=node.freeclashnode.com}
   - 🇺🇸US_146|729KB/s|R002-260618 [cfc8a4e1f4af] {src=node.freeclashnode.com}
@@ -33368,7 +33028,6 @@ proxy-groups:
   - 🇲🇽MX_6|720KB/s|R002-260618 [d602f1d4ef03] {src=node.freeclashnode.com}
   - 🇺🇸US_115|756KB/s|P002-260618 [d6053f38ebec] {src=node.freeclashnode.com}
   - 🇷🇴RO_28|1.5MB/s|R002-260618 [d639d2bb1dd5] {src=node.freeclashnode.com}
-  - 🇬🇧GB_58|879KB/s|M003-260806 [d63ca8511feb] {src=node.freeclashnode.com}
   - 🇰🇷KR_43|175KB/s|B007-260618 [d64b2f750514] {src=node.freeclashnode.com}
   - 🇫🇷FR_393|1.3MB/s|M003-260806 [d6519890557f] {src=node.freeclashnode.com}
   - 🇺🇸US_130|776KB/s|K001-260618 [d6728d75866d] {src=node.freeclashnode.com}
@@ -33421,7 +33080,6 @@ proxy-groups:
   - 🇷🇴RO_17|1.4MB/s|P002-260618 [db7fe7644734] {src=node.freeclashnode.com}
   - 🇫🇷FR_153|1.4MB/s|M003-260806 [db992a3db76e] {src=node.freeclashnode.com}
   - 🇳🇱NL_176|7.8MB/s|T001-260618 [dbae37599e55] {src=node.freeclashnode.com}
-  - 🇬🇧GB_67|739KB/s|M003-260806 [dbdfd37eabc5] {src=node.freeclashnode.com}
   - 🇺🇦UA_1|417KB/s|M003-260806 [dbe4277c5798] {src=node.freeclashnode.com}
   - 🇷🇴RO_74|1.8MB/s|R002-260618 [dbe7c75b0ed4] {src=node.freeclashnode.com}
   - 🇩🇪DE_124|473KB/s|S004-260618 [dc1085168ba7] {src=node.freeclashnode.com}
@@ -33457,6 +33115,7 @@ proxy-groups:
   - 🇺🇸US_56|1.3MB/s|B007-260618 [e01ed6886a32] {src=node.freeclashnode.com}
   - 🇺🇸US_306|476KB/s|B007-260618 [e0202ca673f2] {src=node.freeclashnode.com}
   - 🇯🇵JP_66|360KB/s|M003-260806 [e04e407767c0] {src=node.freeclashnode.com}
+  - 🇫🇮FI_5|1.3MB/s|P002-260618 [e05ffa996447] {src=node.freeclashnode.com}
   - 🇳🇱NL_31|3.1MB/s|A004-260618 [e061c952eee0] {src=node.freeclashnode.com}
   - 🇦🇪AE_2|130KB/s|T001-260618 [e07a1cf06dca] {src=node.freeclashnode.com}
   - 🇺🇸US_152|760KB/s|R002-260618 [e0f37ee6b8b8] {src=node.freeclashnode.com}
@@ -33476,6 +33135,7 @@ proxy-groups:
   - 🇷🇴RO_67|1.7MB/s|R002-260618 [e24efac8b6e9] {src=node.freeclashnode.com}
   - 🇫🇷FR_310|3.2MB/s|M003-260806 [e26d91b2834a] {src=node.freeclashnode.com}
   - 🇺🇸US_565|1012KB/s|M003-260806 [e2db2d0b3580] {src=node.freeclashnode.com}
+  - 🇫🇮FI_9|1.7MB/s|A004-260618 [e33c913c69d0] {src=node.freeclashnode.com}
   - 🇳🇱NL_78|4.3MB/s|K001-260618 [e33fb6223bc5] {src=node.freeclashnode.com}
   - 🇳🇱NL_42|520KB/s|K001-260618 [e3405c0a6209] {src=node.freeclashnode.com}
   - 🇱🇹LT_6|884KB/s|A004-260618 [e34defeaf364] {src=node.freeclashnode.com}
@@ -33489,7 +33149,6 @@ proxy-groups:
   - 🇺🇸US_120|767KB/s|R002-260618 [e54a58212ca7] {src=node.freeclashnode.com}
   - 🇲🇽MX_2|440KB/s|P002-260618 [e54cbc977cc8] {src=node.freeclashnode.com}
   - 🇫🇷FR_282|585KB/s|M003-260806 [e58467524037] {src=node.freeclashnode.com}
-  - 🇬🇧GB_41|1.0MB/s|M003-260806 [e5c582a09cd4] {src=node.freeclashnode.com}
   - 🇺🇸US_55|1.7MB/s|A004-260618 [e5c8993d6cd9] {src=node.freeclashnode.com}
   - 🇫🇷FR_50|1.6MB/s|R002-260618 [e5d47e171534] {src=node.freeclashnode.com}
   - 🇯🇵JP_10|498KB/s|P002-260618 [e5efa8f7a2fb] {src=node.freeclashnode.com}
@@ -33579,7 +33238,6 @@ proxy-groups:
   - 🇩🇪DE_81|1.2MB/s|B007-260618 [f178bdfef244] {src=node.freeclashnode.com}
   - 🇺🇸US_395|424KB/s|R002-260618 [f1932fd78ef6] {src=node.freeclashnode.com}
   - 🇳🇱NL_16|7.3MB/s|A003-260618 [f1a3aba91519] {src=node.freeclashnode.com}
-  - 🇵🇱PL_35|2.6MB/s|M003-260806 [f1d9e4bd8d44] {src=node.freeclashnode.com}
   - 🇪🇸ES_6|2.0MB/s|M001-260618 [f1e39bb8869c] {src=node.freeclashnode.com}
   - 🇧🇬BG_2|2.7MB/s|A004-260618 [f20277a33d0a] {src=node.freeclashnode.com}
   - 🇭🇰HK_98|650KB/s|A001-260618 [f202a695544a] {src=node.freeclashnode.com}
@@ -33648,7 +33306,6 @@ proxy-groups:
   - 🇫🇷FR_55|3.7MB/s|A004-260618 [f9a3d68fb084] {src=node.freeclashnode.com}
   - 🇺🇸US_465|110KB/s|R002-260618 [f9ebf4bb49d2] {src=node.freeclashnode.com}
   - 🇳🇱NL_244|3.8MB/s|R002-260618 [fa52015dee35] {src=node.freeclashnode.com}
-  - 🇳🇱NL_137|739KB/s|R002-260618 [fa57876993ca] {src=node.freeclashnode.com}
   - 🇳🇱NL_74|2.1MB/s [faaf59d2e35f] {src=chengaopan/AutoMergePublicNodes|node.freeclashnode.com|peasoft/NoMoreWalls}
   - 🇩🇪DE_95|1.3MB/s [fb134a6a24ea] {src=node.freeclashnode.com}
   - 🇫🇷FR_10|1.0MB/s|K001-260618 [fb2a86c79033] {src=node.freeclashnode.com}
@@ -33678,7 +33335,6 @@ proxy-groups:
   - 🇯🇵JP_37|491KB/s|T001-260618 [fd21367bf3d6] {src=node.freeclashnode.com}
   - 🇧🇾BY_2|955KB/s|A004-260618 [fd8792080bdf] {src=node.freeclashnode.com}
   - 🇫🇷FR_37|3.8MB/s|M003-260806 [fd8968347ef6] {src=node.freeclashnode.com}
-  - 🇬🇧GB_65|606KB/s|M003-260806 [fdb8af4fe414] {src=node.freeclashnode.com}
   - 🇫🇷FR_192|2.7MB/s|M003-260806 [fde708e92903] {src=node.freeclashnode.com}
   - 🇳🇱NL_193|600KB/s|P002-260618 [fdfaed0d529a] {src=node.freeclashnode.com}
   - 🇩🇪DE_53|5.9MB/s [fe00298482c1] {src=node.freeclashnode.com}
@@ -33690,7 +33346,6 @@ proxy-groups:
   - 🇫🇷FR_385|4.2MB/s|B007-260618 [fe82a167ca60] {src=node.freeclashnode.com}
   - 🇩🇪DE_91|1.2MB/s|F003-260618 [fe8fe33528ad] {src=node.freeclashnode.com}
   - 🇫🇷FR_255|1.2MB/s|M003-260806 [febb7a4cea1f] {src=node.freeclashnode.com}
-  - 🇬🇧GB_69|665KB/s|M003-260806 [fece940a9c53] {src=node.freeclashnode.com}
   - 🇳🇱NL_7|4.7MB/s|A003-260618 [fee053c08ec7] {src=node.freeclashnode.com}
   - 🇫🇷FR_70|2.6MB/s|M003-260806 [ff2cf2ef62e6] {src=node.freeclashnode.com}
   - 🇩🇪DE_47|1.6MB/s|R002-260618 [ff2fb2f0667e] {src=node.freeclashnode.com}
@@ -33796,6 +33451,7 @@ proxy-groups:
   - '🇱🇻[www.v2nodes.com] vless-LV-1... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇳🇱[www.v2nodes.com] vless-NL-1... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇳🇱[www.v2nodes.com] vless-NL-1... #4 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
+  - 🇵🇱 波兰 | POL 2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇵🇱[www.v2nodes.com] vless-PL-1... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇷🇺[www.v2nodes.com] vless-RU-1... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇷🇺[www.v2nodes.com] vless-RU-1... #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
@@ -33851,7 +33507,6 @@ proxy-groups:
   - 🇬🇧[www.v2nodes.com] ss-GB-8004... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇭🇰[www.v2nodes.com] ss-HK-1624... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇭🇰[www.v2nodes.com] ss-HK-1621... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  - '🏳[www.v2nodes.com] ss- #6 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇮🇹[www.v2nodes.com] ss-IT-1597... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇯🇵[www.v2nodes.com] ss-JP-5141... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇯🇵[www.v2nodes.com] ss-JP-1291... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
@@ -33891,7 +33546,9 @@ proxy-groups:
   - '🇳🇱[www.v2nodes.com] trojan-NL-... #3 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇳🇱[www.v2nodes.com] trojan-NL-... #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇭🇰HK_1|2.7MB/s {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
+  - 🇹🇼 台湾2|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇹🇼 🇨🇳 台湾 | TWN {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
+  - 🇹🇼 台湾|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇩🇪DE_4|1.7MB/s {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - BR_speednode_0002 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - US_speednode_0027 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
@@ -33901,7 +33558,6 @@ proxy-groups:
   - GB_speednode_0008 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - NL_speednode_0014 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - NL_speednode_0021 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  - NN_speednode_0023 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇺🇸US_2|1.1MB/s {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇺🇸US_3|2.0MB/s {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇺🇸US_4|3.2MB/s {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
@@ -33955,6 +33611,7 @@ proxy-groups:
   - '🇩🇪 德国 | DEU #4 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇩🇪 德国 | DEU #6 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇩🇪 德国 | DEU #11 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
+  - '🇵🇱 波兰 | POL #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇷🇺 俄罗斯 | RUS #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇷🇺 俄罗斯 | RUS #3 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇷🇺 俄罗斯 | RUS #5 {src=chengaopan/AutoMergePublicNodes}'
@@ -34015,6 +33672,7 @@ proxy-groups:
   type: select
   proxies:
   - 日本(购买账号:shop.tgaaaa.com)_1 {src=clashnodev2ray.github.io}
+  - 日本(购买账号:shop.tgaaaa.com)_2 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_3 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_4 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_5 {src=clashnodev2ray.github.io}
@@ -34089,7 +33747,6 @@ proxy-groups:
   - 日本(购买账号:shop.tgaaaa.com)_76 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_77 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_78 {src=clashnodev2ray.github.io}
-  - 日本(购买账号:shop.tgaaaa.com)_79 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_80 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_81 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_82 {src=clashnodev2ray.github.io}
@@ -34105,6 +33762,7 @@ proxy-groups:
   - 德国(购买账号:shop.tgaaaa.com)_1 {src=clashnodev2ray.github.io}
   - 美国(购买账号:shop.tgaaaa.com)_4 {src=clashnodev2ray.github.io}
   - 英国(购买账号:shop.tgaaaa.com)_1 {src=clashnodev2ray.github.io}
+  - 德国(购买账号:shop.tgaaaa.com)_2 {src=clashnodev2ray.github.io|peasoft/NoMoreWalls}
   - 美国(购买账号:shop.tgaaaa.com)_5 {src=clashnodev2ray.github.io}
   - 美国(购买账号:shop.tgaaaa.com)_6 {src=clashnodev2ray.github.io}
   - 意大利(购买账号:shop.tgaaaa.com)_1 {src=chengaopan/AutoMergePublicNodes|clashnodev2ray.github.io|peasoft/NoMoreWalls}
@@ -34170,8 +33828,10 @@ proxy-groups:
   - 南非(购买账号:shop.tgaaaa.com)_2 {src=clashnodev2ray.github.io}
   - 美国(购买账号:shop.tgaaaa.com)_46 {src=clashnodev2ray.github.io}
   - 西班牙(购买账号:shop.tgaaaa.com)_9 {src=clashnodev2ray.github.io}
+  - 🇹🇼TW台湾丨yoyapai.com {src=node.freeclashnode.com}
   - 🇭🇰HK香港丨yoyapai.com {src=node.freeclashnode.com}
   - 🇭🇰HK香港丨yoyapai.com (2) {src=node.freeclashnode.com}
+  - 🇹🇼TW台湾丨yoyapai.com (2) {src=node.freeclashnode.com}
   - ❓未知丨yoyapai.com {src=node.freeclashnode.com}
   - ❓未知丨yoyapai.com (2) {src=node.freeclashnode.com}
   - 🇮🇹IT意大利丨yoyapai.com {src=node.freeclashnode.com}
@@ -34252,6 +33912,7 @@ proxy-groups:
   - 🇨🇦CA加拿大丨yoyapai.com (3) {src=node.freeclashnode.com}
   - 🇦🇪AE阿联酋丨yoyapai.com {src=node.freeclashnode.com}
   - ❓未知丨yoyapai.com (49) {src=node.freeclashnode.com}
+  - 🇰🇷KR韩国 {src=node.freeclashnode.com}
   - ❓未知丨yoyapai.com (51) {src=node.freeclashnode.com}
   - ❓未知丨yoyapai.com (52) {src=node.freeclashnode.com}
   - 🇭🇰HK香港丨yoyapai.com (10) {src=node.freeclashnode.com}
@@ -34423,7 +34084,6 @@ proxy-groups:
   - 🇺🇸US_269|1.3MB/s|M003-260806 [0f851a6a1744] {src=node.freeclashnode.com}
   - 🇬🇧GB_76|455KB/s|M003-260806 [0fa66ce75511] {src=node.freeclashnode.com}
   - 🇫🇷FR_160|749KB/s|M003-260806 [0fce1ce2341d] {src=node.freeclashnode.com}
-  - 🇺🇸US_478|753KB/s|A004-260618 [100cc4612099] {src=node.freeclashnode.com}
   - 🇸🇬SG_101|507KB/s|M003-260806 [101a3ce350fc] {src=node.freeclashnode.com}
   - 🇮🇹IT_16|2.2MB/s|C001-260618 [104fab993820] {src=node.freeclashnode.com}
   - 🇨🇦CA_20|591KB/s|A004-260618 [10726e1af58a] {src=node.freeclashnode.com}
@@ -34450,6 +34110,7 @@ proxy-groups:
   - 🇦🇹AT_1|261KB/s|M003-260806 [12510f5c520a] {src=node.freeclashnode.com}
   - 🇺🇸US_488|139KB/s|A004-260618 [1296da4865bb] {src=node.freeclashnode.com}
   - 🇭🇰HK_54|88KB/s|R002-260618 [132af03e1e90] {src=node.freeclashnode.com}
+  - 🇯🇵JP_17|350KB/s|S004-260618 [134e79930b40] {src=node.freeclashnode.com}
   - 🇵🇹PT_1|821KB/s|R002-260618 [1379b2c67a6d] {src=node.freeclashnode.com}
   - 🇫🇷FR_129|1.0MB/s|F003-260618 [138575740067] {src=node.freeclashnode.com}
   - 🇮🇪IE_1|1.1MB/s|P002-260618 [13f549ce226d] {src=node.freeclashnode.com}
@@ -34465,7 +34126,6 @@ proxy-groups:
   - 🇯🇵JP_78|566KB/s|P002-260618 [157f64b4568e] {src=node.freeclashnode.com}
   - 🇧🇬BG_4|2.7MB/s|A004-260618 [158ce6b774cf] {src=node.freeclashnode.com}
   - 🇸🇬SG_71|380KB/s|F003-260618 [15c0569d710d] {src=node.freeclashnode.com}
-  - 🇬🇧GB_70|624KB/s|M003-260806 [160234e19001] {src=node.freeclashnode.com}
   - 🇭🇷HR_2|1.1MB/s|R002-260618 [1616bd87aa96] {src=node.freeclashnode.com}
   - 🇫🇷FR_212|742KB/s|M003-260806 [16204af4fa08] {src=node.freeclashnode.com}
   - 🇫🇷FR_118|476KB/s|M003-260806 [164ab767de0f] {src=node.freeclashnode.com}
@@ -34705,6 +34365,7 @@ proxy-groups:
   - 🇺🇸US_3|965KB/s|C002-260622 [36581dfe601e] {src=node.freeclashnode.com}
   - 🇫🇷FR_78|2.8MB/s|M003-260806 [36c755082643] {src=node.freeclashnode.com}
   - 🇫🇷FR_149|665KB/s|T001-260618 [3703e0419889] {src=node.freeclashnode.com}
+  - 🇩🇪DE_138|1.2MB/s|M003-260806 [37128866b6d2] {src=node.freeclashnode.com}
   - 🇦🇺AU_4|441KB/s|R002-260618 [3753e49bab80] {src=node.freeclashnode.com}
   - 🇨🇦CA_26|1.2MB/s|A004-260618 [3770023c3c83] {src=node.freeclashnode.com}
   - 🇳🇱NL_120|3.1MB/s|K001-260618 [378b1d5ed2ba] {src=node.freeclashnode.com}
@@ -34845,7 +34506,6 @@ proxy-groups:
   - 🇺🇸US_596|636KB/s|F003-260618 [4abcf940f085] {src=node.freeclashnode.com}
   - 🇷🇴RO_83|1.9MB/s|P002-260618 [4ac2e14c271d] {src=node.freeclashnode.com}
   - 🇺🇸US_143|801KB/s|R002-260618 [4ac5d05f7655] {src=node.freeclashnode.com}
-  - 🇬🇧GB_62|1.3MB/s|M003-260806 [4ac907e7cac7] {src=node.freeclashnode.com}
   - 🇫🇷FR_351|675KB/s|C002-260622 [4ada53905b95] {src=node.freeclashnode.com}
   - 🇸🇬SG_66|443KB/s|A004-260618 [4af08605dda7] {src=node.freeclashnode.com}
   - 🇫🇷FR_76|4.7MB/s|P002-260618 [4b14f18b47a8] {src=node.freeclashnode.com}
@@ -34956,6 +34616,7 @@ proxy-groups:
   - 🇫🇷FR_150|705KB/s|B007-260618 [5986e2ee48df] {src=node.freeclashnode.com}
   - 🇺🇸US_105|730KB/s|R002-260618 [598978da4bbc] {src=node.freeclashnode.com}
   - 🇫🇷FR_176|1.3MB/s|S001-260618 [598996a3b486] {src=node.freeclashnode.com}
+  - 🇮🇹IT_10|2.1MB/s|A004-260618 [59c0745f7204] {src=node.freeclashnode.com}
   - 🇯🇵JP_13|606KB/s|A001-260618 [59de9e59ba13] {src=node.freeclashnode.com}
   - 🇫🇷FR_162|1.1MB/s|M003-260806 [5a0095e09ee8] {src=node.freeclashnode.com}
   - 🇮🇪IE_8|1.3MB/s|R002-260618 [5a0dd59f90fc] {src=node.freeclashnode.com}
@@ -34993,7 +34654,6 @@ proxy-groups:
   - 🇨🇾CY_2|924KB/s [5ebe56d899e9] {src=node.freeclashnode.com}
   - 🇭🇰HK_92|554KB/s|M003-260806 [5f05ff82d7d2] {src=node.freeclashnode.com}
   - 🇳🇱NL_238|3.0MB/s|R002-260618 [5f1b580df16b] {src=node.freeclashnode.com}
-  - 🇬🇧GB_57|719KB/s|M003-260806 [5f58a1b51a9a] {src=node.freeclashnode.com}
   - 🇺🇸US_359|217KB/s|R002-260618 [5f8596a8538f] {src=node.freeclashnode.com}
   - 🇺🇸US_468|292KB/s|R002-260618 [5f9e954fe312] {src=node.freeclashnode.com}
   - 🇯🇵JP_51|348KB/s|M003-260806 [5fed27136f6e] {src=node.freeclashnode.com}
@@ -35010,7 +34670,6 @@ proxy-groups:
   - 🇷🇴RO_63|1.6MB/s|R002-260618 [61c144b57058] {src=node.freeclashnode.com}
   - 🇮🇹IT_24|537KB/s|P002-260618 [61c922c43804] {src=node.freeclashnode.com}
   - 🇺🇸US_515|263KB/s|M003-260806 [61d1fc0fd982] {src=node.freeclashnode.com}
-  - 🇺🇸US_278|561KB/s|M002-260618 [61d455c00f0f] {src=node.freeclashnode.com}
   - 🇸🇬SG_28|689KB/s [61dec4b6ad88] {src=node.freeclashnode.com}
   - 🇸🇬SG_58|489KB/s|M003-260806 [61e8f01e865b] {src=node.freeclashnode.com}
   - 🇺🇸US_456|1.1MB/s|C002-260622 [6239548b0627] {src=node.freeclashnode.com}
@@ -35021,7 +34680,6 @@ proxy-groups:
   - 🇰🇷KR_44|476KB/s|M002-260618 [62beea3b6fba] {src=node.freeclashnode.com}
   - 🇩🇪DE_43|627KB/s|R002-260618 [62cee87d127c] {src=node.freeclashnode.com}
   - 🇫🇷FR_58|654KB/s|M003-260806 [62e47451ba26] {src=node.freeclashnode.com}
-  - 🇬🇧GB_53|1.2MB/s|F003-260618 [62ec414c6ec4] {src=node.freeclashnode.com}
   - 🇨🇦CA_11|1.6MB/s|M002-260618 [633645a129c2] {src=node.freeclashnode.com}
   - 🇺🇸US_483|883KB/s|M003-260806 [6364b2c615d5] {src=node.freeclashnode.com}
   - 🇫🇷FR_154|1.4MB/s|M003-260806 [63666afeb1ba] {src=node.freeclashnode.com}
@@ -35196,7 +34854,6 @@ proxy-groups:
   - 🇵🇱PL_11|2.9MB/s|A004-260618 [78c3eb1ab288] {src=node.freeclashnode.com}
   - 🇷🇴RO_8|1.3MB/s [78cf50768e4f] {src=node.freeclashnode.com}
   - 🇺🇸US_474|87KB/s|R002-260618 [793850fdf18c] {src=node.freeclashnode.com}
-  - 🇬🇧GB_59|1.1MB/s|M003-260806 [793a3129c99f] {src=node.freeclashnode.com}
   - 🇮🇱IL_3|1.5MB/s [7954caa808ec] {src=node.freeclashnode.com}
   - 🇨🇦CA_10|1.6MB/s|C002-260622 [7978d21db4ff] {src=node.freeclashnode.com}
   - 🇩🇪DE_2|1.4MB/s|R002-260618 [797bb01a95ab] {src=node.freeclashnode.com}
@@ -35207,7 +34864,6 @@ proxy-groups:
   - 🇲🇽MX_7|614KB/s|R002-260618 [7a1e93a0ef85] {src=node.freeclashnode.com}
   - 🇫🇷FR_226|1.1MB/s|S004-260618 [7a5197100dab] {src=node.freeclashnode.com}
   - 🇫🇷FR_168|1.3MB/s|T001-260618 [7a71ef06725b] {src=node.freeclashnode.com}
-  - 🇬🇧GB_42|1.1MB/s|M003-260806 [7a771e8841e5] {src=node.freeclashnode.com}
   - 🇸🇬SG_67|430KB/s|F003-260618 [7a8b18436b08] {src=node.freeclashnode.com}
   - 🇯🇵JP_67|328KB/s|M003-260806 [7ab16982e039] {src=node.freeclashnode.com}
   - 🇹🇭TH_19|257KB/s|M003-260806 [7abe3bd68f42] {src=node.freeclashnode.com}
@@ -35229,9 +34885,11 @@ proxy-groups:
   - 🇨🇭CH_13|2.5MB/s|M003-260806 [7d69770a2148] {src=node.freeclashnode.com}
   - 🇺🇸US_430|817KB/s|M003-260806 [7d6eb581864e] {src=node.freeclashnode.com}
   - 🇺🇸US_431|243KB/s|R002-260618 [7d81f74f9a2f] {src=node.freeclashnode.com}
+  - 🇸🇬SG_115|589KB/s|A001-260618 [7db89cfcf3b2] {src=node.freeclashnode.com}
   - 🇺🇸US_267|1.4MB/s|A004-260618 [7dbbd240064f] {src=node.freeclashnode.com}
   - 🇯🇵JP_39|338KB/s|M003-260806 [7ded466b5471] {src=node.freeclashnode.com}
   - 🇳🇱NL_34|8.3MB/s|A004-260618 [7e64756eef68] {src=node.freeclashnode.com}
+  - 🇸🇬SG_33|171KB/s|R002-260618 [7e6a15927292] {src=node.freeclashnode.com}
   - 🇭🇰HK_103|554KB/s [7e918c3248cf] {src=node.freeclashnode.com}
   - 🇭🇰HK_94|208KB/s|C001-260618 [7ea9ee7c0302] {src=node.freeclashnode.com}
   - 🇬🇧GB_4|5.2MB/s|A004-260618 [7ec4db56ed2f] {src=node.freeclashnode.com}
@@ -35255,14 +34913,12 @@ proxy-groups:
   - 🇺🇸US_497|535KB/s|A004-260618 [811c215a4f53] {src=node.freeclashnode.com}
   - 🇷🇴RO_15|1.1MB/s|P002-260618 [8141b07637e3] {src=node.freeclashnode.com}
   - 🇩🇪DE_10|1.2MB/s|S004-260618 [8160cd5103b4] {src=node.freeclashnode.com}
-  - 🇬🇧GB_66|1.1MB/s|M003-260806 [816cf6831c85] {src=node.freeclashnode.com}
   - 🇱🇻LV_4|1.9MB/s|R002-260618 [818b03a8a270] {src=node.freeclashnode.com}
   - 🇫🇷FR_97|1.2MB/s|C002-260622 [81bf1f62f7bd] {src=node.freeclashnode.com}
   - 🇺🇸US_300|1.4MB/s|M003-260806 [81ce358bf8a5] {src=node.freeclashnode.com}
   - 🇫🇷FR_173|4.4MB/s|S004-260618 [81d4ee663566] {src=node.freeclashnode.com}
   - 🇺🇸US_320|1.1MB/s|K001-260618 [81f35f7cd366] {src=node.freeclashnode.com}
   - 🇫🇷FR_137|1.2MB/s|M003-260806 [820a1aacf69d] {src=node.freeclashnode.com}
-  - 🇩🇪DE_171|1.2MB/s|M003-260806 [822de6d330e0] {src=node.freeclashnode.com}
   - 🇳🇱NL_232|1.5MB/s|R002-260618 [8283f01b7654] {src=node.freeclashnode.com}
   - 🇫🇮FI_23|1.5MB/s|B007-260618 [82851b725edc] {src=node.freeclashnode.com}
   - 🇺🇸US_238|753KB/s|R002-260618 [82a1098fb882] {src=node.freeclashnode.com}
@@ -35300,7 +34956,6 @@ proxy-groups:
   - 🇺🇸US_328|230KB/s|R002-260618 [873df955e6ca] {src=node.freeclashnode.com}
   - 🇺🇸US_298|1009KB/s|M003-260806 [8741a1f6093f] {src=node.freeclashnode.com}
   - 🇫🇷FR_174|1.1MB/s|B007-260618 [8749c3b710fe] {src=node.freeclashnode.com}
-  - 🇹🇭TH_6|413KB/s|R002-260618 [875ea96a51cf] {src=node.freeclashnode.com}
   - 🇪🇸ES_25|2.1MB/s|M003-260806 [8779fec6bd9c] {src=node.freeclashnode.com}
   - 🇷🇴RO_32|1.7MB/s|R002-260618 [87903a17917b] {src=node.freeclashnode.com}
   - 🇸🇬SG_48|676KB/s|P002-260618 [87ccafdbad5e] {src=node.freeclashnode.com}
@@ -35319,6 +34974,7 @@ proxy-groups:
   - 🇸🇬SG_14|243KB/s|R002-260618 [89790aba7d69] {src=node.freeclashnode.com}
   - 🇱🇹LT_7|1.6MB/s|K001-260618 [897aab3ca454] {src=node.freeclashnode.com}
   - 🇯🇵JP_65|366KB/s|M003-260806 [898d067feb41] {src=node.freeclashnode.com}
+  - 🇯🇵JP_9|95KB/s|S004-260618 [89b8b85c813f] {src=node.freeclashnode.com}
   - 🇺🇸US_589|1.7MB/s|M003-260806 [89be5d56ad2d] {src=node.freeclashnode.com}
   - 🇷🇴RO_51|1011KB/s|R002-260618 [89c9a614ae47] {src=node.freeclashnode.com}
   - 🇩🇪DE_118|674KB/s|S004-260618 [89f62976421b] {src=node.freeclashnode.com}
@@ -35398,7 +35054,6 @@ proxy-groups:
   - 🇧🇾BY_5|828KB/s|P002-260618 [944f0e8251a7] {src=node.freeclashnode.com}
   - 🇧🇬BG_6|2.7MB/s|A004-260618 [947bcc18d420] {src=node.freeclashnode.com}
   - 🇮🇪IE_2|3.9MB/s|K001-260618 [9484e3e833d4] {src=node.freeclashnode.com}
-  - 🇺🇸US_390|701KB/s|R002-260618 [94e0f1abefe1] {src=node.freeclashnode.com}
   - 🇫🇷FR_96|919KB/s|C002-260622 [94f51bd4dd83] {src=node.freeclashnode.com}
   - 🇨🇭CH_26|1.5MB/s|M003-260806 [954dbeee79e5] {src=node.freeclashnode.com}
   - 🇷🇴RO_61|2.0MB/s|R002-260618 [955230628083] {src=node.freeclashnode.com}
@@ -35428,6 +35083,7 @@ proxy-groups:
   - 🇺🇸US_594|722KB/s|F003-260618 [97e75607fbf4] {src=node.freeclashnode.com}
   - 🇧🇷BR_8|515KB/s|F003-260618 [981216f8cd0d] {src=node.freeclashnode.com}
   - 🇫🇷FR_163|1.2MB/s|M003-260806 [981cad8ac81d] {src=node.freeclashnode.com}
+  - 🇺🇸US_411|222KB/s|R002-260618 [9862f21df803] {src=node.freeclashnode.com}
   - 🇫🇷FR_232|1.2MB/s|M003-260806 [98691a6901f0] {src=node.freeclashnode.com}
   - 🇸🇬SG_31|836KB/s|M003-260806 [986b598b5aeb] {src=node.freeclashnode.com}
   - 🇮🇩ID_5|562KB/s|R002-260618 [98ad7829bea3] {src=node.freeclashnode.com}
@@ -35454,9 +35110,7 @@ proxy-groups:
   - 🇫🇷FR_263|3.1MB/s|M003-260806 [9c631ddc5b8f] {src=node.freeclashnode.com}
   - 🇬🇧GB_47|911KB/s|F003-260618 [9c6338c88f11] {src=node.freeclashnode.com}
   - 🇩🇪DE_78|1.1MB/s|M002-260618 [9c715522ec68] {src=node.freeclashnode.com}
-  - 🇬🇧GB_60|584KB/s|M003-260806 [9c774a280395] {src=node.freeclashnode.com}
   - 🇨🇭CH_15|4.5MB/s|M003-260806 [9c9111fcd0b5] {src=node.freeclashnode.com}
-  - 🇳🇱NL_297|379KB/s|F003-260618 [9c97b037b9db] {src=node.freeclashnode.com}
   - 🇫🇷FR_121|892KB/s|M003-260806 [9c9eb11d04e3] {src=node.freeclashnode.com}
   - 🇫🇷FR_300|725KB/s|B007-260618 [9cf1f395592f] {src=node.freeclashnode.com}
   - 🇫🇷FR_89|668KB/s|M003-260806 [9d1a5a93f275] {src=node.freeclashnode.com}
@@ -35484,7 +35138,6 @@ proxy-groups:
   - 🇬🇧GB_64|1.4MB/s|M003-260806 [9f25a614f904] {src=node.freeclashnode.com}
   - 🇫🇷FR_278|614KB/s|M003-260806 [9f3bfb21d34a] {src=node.freeclashnode.com}
   - 🇨🇦CA_31|686KB/s|K001-260618 [9f45414d3346] {src=node.freeclashnode.com}
-  - 🇬🇧GB_63|878KB/s|M003-260806 [9f5312c05cb3] {src=node.freeclashnode.com}
   - 🇸🇬SG_45|897KB/s|A004-260618 [9fe74a86c27a] {src=node.freeclashnode.com}
   - 🇩🇪DE_30|3.7MB/s|P002-260618 [a01dd6dcc5e0] {src=node.freeclashnode.com}
   - 🇬🇧GB_20|1.1MB/s|R002-260618 [a03346f0f0a7] {src=node.freeclashnode.com}
@@ -35510,7 +35163,6 @@ proxy-groups:
   - 🇫🇷FR_345|3.7MB/s|M003-260806 [a26b01ae3d5a] {src=node.freeclashnode.com}
   - 🇺🇸US_563|1.6MB/s|S004-260618 [a2b50afe2a9e] {src=node.freeclashnode.com}
   - 🇷🇴RO_19|1.5MB/s|R002-260618 [a322bc46b8c1] {src=node.freeclashnode.com}
-  - 🇺🇸US_426|670KB/s|R002-260618 [a3342904b8ad] {src=node.freeclashnode.com}
   - 🇩🇰DK_2|1.8MB/s|A003-260618 [a34e323e0898] {src=node.freeclashnode.com}
   - 🇫🇷FR_123|576KB/s|C002-260622 [a37c3136b0ed] {src=node.freeclashnode.com}
   - 🇭🇰HK_75|305KB/s|P002-260618 [a3de63191023] {src=node.freeclashnode.com}
@@ -35579,7 +35231,6 @@ proxy-groups:
   - 🇺🇸US_520|319KB/s|M003-260806 [ae8cbf56707f] {src=node.freeclashnode.com}
   - 🇷🇴RO_81|1.3MB/s|R002-260618 [aeb681b279e6] {src=node.freeclashnode.com}
   - 🇳🇱NL_87|6.1MB/s|R002-260618 [aee8d229a5b3] {src=node.freeclashnode.com}
-  - 🇬🇧GB_52|1.3MB/s|F003-260618 [af339b19df98] {src=node.freeclashnode.com}
   - 🇫🇷FR_52|780KB/s|K001-260618 [af44a4a293e5] {src=node.freeclashnode.com}
   - 🇸🇪SE_13|111KB/s|P002-260618 [af4fade4493b] {src=node.freeclashnode.com}
   - 🇳🇱NL_245|744KB/s|M002-260618 [af6a45dd96d6] {src=node.freeclashnode.com}
@@ -35673,15 +35324,12 @@ proxy-groups:
   - 🇩🇪DE_76|1.2MB/s|R002-260618 [bb9e9c40f3de] {src=node.freeclashnode.com}
   - 🇩🇪DE_72|937KB/s|M003-260806 [bba4f0146373] {src=node.freeclashnode.com}
   - 🇺🇸US_475|199KB/s|R002-260618 [bbd4ccc22867] {src=node.freeclashnode.com}
-  - 🇺🇸US_473|865KB/s|C002-260622 [bbf0a2dd23b3] {src=node.freeclashnode.com}
-  - 🇬🇧GB_72|543KB/s|M003-260806 [bbfea92e3fa3] {src=node.freeclashnode.com}
   - 🇩🇪DE_109|1.4MB/s|B004-260618 [bbff64686847] {src=node.freeclashnode.com}
   - 🇷🇴RO_70|1.7MB/s|G001-260618 [bc0c44411289] {src=node.freeclashnode.com}
   - 🇰🇷KR_36|513KB/s|M003-260806 [bc22538aad4f] {src=node.freeclashnode.com}
   - 🇩🇪DE_114|1.3MB/s|M003-260806 [bc62cf071d60] {src=node.freeclashnode.com}
   - 🇳🇱NL_121|4.6MB/s|R002-260618 [bcf20a2004d6] {src=node.freeclashnode.com}
   - 🇳🇱NL_39|3.5MB/s|P002-260618 [bcf3caa2aded] {src=node.freeclashnode.com}
-  - 🇬🇧GB_68|715KB/s|M003-260806 [bd09115e7b62] {src=node.freeclashnode.com}
   - 🇺🇸US_199|1.9MB/s|A004-260618 [bd1e79add0e4] {src=node.freeclashnode.com}
   - 🇫🇷FR_331|1.3MB/s|M003-260806 [bd421d7ca81b] {src=node.freeclashnode.com}
   - 🇩🇪DE_62|1.1MB/s|R002-260618 [bd90fe996d42] {src=node.freeclashnode.com}
@@ -35695,7 +35343,6 @@ proxy-groups:
   - 🇫🇷FR_208|1.7MB/s|B007-260618 [be00fe481823] {src=node.freeclashnode.com}
   - ❓Other_1|278KB/s|R002-260618 [be32b39e85c7] {src=node.freeclashnode.com}
   - 🇫🇷FR_33|98KB/s|R002-260618 [be42dcdcad27] {src=node.freeclashnode.com}
-  - 🇬🇧GB_71|715KB/s|M003-260806 [be5647238b8c] {src=node.freeclashnode.com}
   - 🇫🇷FR_126|1.2MB/s|M003-260806 [beb03a09d4ed] {src=node.freeclashnode.com}
   - 🇫🇮FI_11|787KB/s|B007-260618 [bec781bc4192] {src=node.freeclashnode.com}
   - 🇫🇷FR_184|1.6MB/s|M003-260806 [bef49708e48e] {src=node.freeclashnode.com}
@@ -35814,7 +35461,6 @@ proxy-groups:
   - 🇸🇬SG_127|714KB/s|B007-260618 [cf07e718237a] {src=node.freeclashnode.com}
   - 🇳🇱NL_4|5.3MB/s|R002-260618 [cf19808e163e] {src=node.freeclashnode.com}
   - 🇧🇬BG_8|945KB/s|R002-260618 [cf1ef5ac5124] {src=node.freeclashnode.com}
-  - 🇬🇧GB_54|1.0MB/s|M003-260806 [cf2238ac85fc] {src=node.freeclashnode.com}
   - 🇸🇬SG_129|533KB/s|A004-260618 [cf615d6d5631] {src=node.freeclashnode.com}
   - 🇺🇸US_86|814KB/s [cf879bee4e97] {src=node.freeclashnode.com}
   - 🇺🇸US_146|729KB/s|R002-260618 [cfc8a4e1f4af] {src=node.freeclashnode.com}
@@ -35855,7 +35501,6 @@ proxy-groups:
   - 🇲🇽MX_6|720KB/s|R002-260618 [d602f1d4ef03] {src=node.freeclashnode.com}
   - 🇺🇸US_115|756KB/s|P002-260618 [d6053f38ebec] {src=node.freeclashnode.com}
   - 🇷🇴RO_28|1.5MB/s|R002-260618 [d639d2bb1dd5] {src=node.freeclashnode.com}
-  - 🇬🇧GB_58|879KB/s|M003-260806 [d63ca8511feb] {src=node.freeclashnode.com}
   - 🇰🇷KR_43|175KB/s|B007-260618 [d64b2f750514] {src=node.freeclashnode.com}
   - 🇫🇷FR_393|1.3MB/s|M003-260806 [d6519890557f] {src=node.freeclashnode.com}
   - 🇺🇸US_130|776KB/s|K001-260618 [d6728d75866d] {src=node.freeclashnode.com}
@@ -35908,7 +35553,6 @@ proxy-groups:
   - 🇷🇴RO_17|1.4MB/s|P002-260618 [db7fe7644734] {src=node.freeclashnode.com}
   - 🇫🇷FR_153|1.4MB/s|M003-260806 [db992a3db76e] {src=node.freeclashnode.com}
   - 🇳🇱NL_176|7.8MB/s|T001-260618 [dbae37599e55] {src=node.freeclashnode.com}
-  - 🇬🇧GB_67|739KB/s|M003-260806 [dbdfd37eabc5] {src=node.freeclashnode.com}
   - 🇺🇦UA_1|417KB/s|M003-260806 [dbe4277c5798] {src=node.freeclashnode.com}
   - 🇷🇴RO_74|1.8MB/s|R002-260618 [dbe7c75b0ed4] {src=node.freeclashnode.com}
   - 🇩🇪DE_124|473KB/s|S004-260618 [dc1085168ba7] {src=node.freeclashnode.com}
@@ -35944,6 +35588,7 @@ proxy-groups:
   - 🇺🇸US_56|1.3MB/s|B007-260618 [e01ed6886a32] {src=node.freeclashnode.com}
   - 🇺🇸US_306|476KB/s|B007-260618 [e0202ca673f2] {src=node.freeclashnode.com}
   - 🇯🇵JP_66|360KB/s|M003-260806 [e04e407767c0] {src=node.freeclashnode.com}
+  - 🇫🇮FI_5|1.3MB/s|P002-260618 [e05ffa996447] {src=node.freeclashnode.com}
   - 🇳🇱NL_31|3.1MB/s|A004-260618 [e061c952eee0] {src=node.freeclashnode.com}
   - 🇦🇪AE_2|130KB/s|T001-260618 [e07a1cf06dca] {src=node.freeclashnode.com}
   - 🇺🇸US_152|760KB/s|R002-260618 [e0f37ee6b8b8] {src=node.freeclashnode.com}
@@ -35963,6 +35608,7 @@ proxy-groups:
   - 🇷🇴RO_67|1.7MB/s|R002-260618 [e24efac8b6e9] {src=node.freeclashnode.com}
   - 🇫🇷FR_310|3.2MB/s|M003-260806 [e26d91b2834a] {src=node.freeclashnode.com}
   - 🇺🇸US_565|1012KB/s|M003-260806 [e2db2d0b3580] {src=node.freeclashnode.com}
+  - 🇫🇮FI_9|1.7MB/s|A004-260618 [e33c913c69d0] {src=node.freeclashnode.com}
   - 🇳🇱NL_78|4.3MB/s|K001-260618 [e33fb6223bc5] {src=node.freeclashnode.com}
   - 🇳🇱NL_42|520KB/s|K001-260618 [e3405c0a6209] {src=node.freeclashnode.com}
   - 🇱🇹LT_6|884KB/s|A004-260618 [e34defeaf364] {src=node.freeclashnode.com}
@@ -35976,7 +35622,6 @@ proxy-groups:
   - 🇺🇸US_120|767KB/s|R002-260618 [e54a58212ca7] {src=node.freeclashnode.com}
   - 🇲🇽MX_2|440KB/s|P002-260618 [e54cbc977cc8] {src=node.freeclashnode.com}
   - 🇫🇷FR_282|585KB/s|M003-260806 [e58467524037] {src=node.freeclashnode.com}
-  - 🇬🇧GB_41|1.0MB/s|M003-260806 [e5c582a09cd4] {src=node.freeclashnode.com}
   - 🇺🇸US_55|1.7MB/s|A004-260618 [e5c8993d6cd9] {src=node.freeclashnode.com}
   - 🇫🇷FR_50|1.6MB/s|R002-260618 [e5d47e171534] {src=node.freeclashnode.com}
   - 🇯🇵JP_10|498KB/s|P002-260618 [e5efa8f7a2fb] {src=node.freeclashnode.com}
@@ -36066,7 +35711,6 @@ proxy-groups:
   - 🇩🇪DE_81|1.2MB/s|B007-260618 [f178bdfef244] {src=node.freeclashnode.com}
   - 🇺🇸US_395|424KB/s|R002-260618 [f1932fd78ef6] {src=node.freeclashnode.com}
   - 🇳🇱NL_16|7.3MB/s|A003-260618 [f1a3aba91519] {src=node.freeclashnode.com}
-  - 🇵🇱PL_35|2.6MB/s|M003-260806 [f1d9e4bd8d44] {src=node.freeclashnode.com}
   - 🇪🇸ES_6|2.0MB/s|M001-260618 [f1e39bb8869c] {src=node.freeclashnode.com}
   - 🇧🇬BG_2|2.7MB/s|A004-260618 [f20277a33d0a] {src=node.freeclashnode.com}
   - 🇭🇰HK_98|650KB/s|A001-260618 [f202a695544a] {src=node.freeclashnode.com}
@@ -36135,7 +35779,6 @@ proxy-groups:
   - 🇫🇷FR_55|3.7MB/s|A004-260618 [f9a3d68fb084] {src=node.freeclashnode.com}
   - 🇺🇸US_465|110KB/s|R002-260618 [f9ebf4bb49d2] {src=node.freeclashnode.com}
   - 🇳🇱NL_244|3.8MB/s|R002-260618 [fa52015dee35] {src=node.freeclashnode.com}
-  - 🇳🇱NL_137|739KB/s|R002-260618 [fa57876993ca] {src=node.freeclashnode.com}
   - 🇳🇱NL_74|2.1MB/s [faaf59d2e35f] {src=chengaopan/AutoMergePublicNodes|node.freeclashnode.com|peasoft/NoMoreWalls}
   - 🇩🇪DE_95|1.3MB/s [fb134a6a24ea] {src=node.freeclashnode.com}
   - 🇫🇷FR_10|1.0MB/s|K001-260618 [fb2a86c79033] {src=node.freeclashnode.com}
@@ -36165,7 +35808,6 @@ proxy-groups:
   - 🇯🇵JP_37|491KB/s|T001-260618 [fd21367bf3d6] {src=node.freeclashnode.com}
   - 🇧🇾BY_2|955KB/s|A004-260618 [fd8792080bdf] {src=node.freeclashnode.com}
   - 🇫🇷FR_37|3.8MB/s|M003-260806 [fd8968347ef6] {src=node.freeclashnode.com}
-  - 🇬🇧GB_65|606KB/s|M003-260806 [fdb8af4fe414] {src=node.freeclashnode.com}
   - 🇫🇷FR_192|2.7MB/s|M003-260806 [fde708e92903] {src=node.freeclashnode.com}
   - 🇳🇱NL_193|600KB/s|P002-260618 [fdfaed0d529a] {src=node.freeclashnode.com}
   - 🇩🇪DE_53|5.9MB/s [fe00298482c1] {src=node.freeclashnode.com}
@@ -36177,7 +35819,6 @@ proxy-groups:
   - 🇫🇷FR_385|4.2MB/s|B007-260618 [fe82a167ca60] {src=node.freeclashnode.com}
   - 🇩🇪DE_91|1.2MB/s|F003-260618 [fe8fe33528ad] {src=node.freeclashnode.com}
   - 🇫🇷FR_255|1.2MB/s|M003-260806 [febb7a4cea1f] {src=node.freeclashnode.com}
-  - 🇬🇧GB_69|665KB/s|M003-260806 [fece940a9c53] {src=node.freeclashnode.com}
   - 🇳🇱NL_7|4.7MB/s|A003-260618 [fee053c08ec7] {src=node.freeclashnode.com}
   - 🇫🇷FR_70|2.6MB/s|M003-260806 [ff2cf2ef62e6] {src=node.freeclashnode.com}
   - 🇩🇪DE_47|1.6MB/s|R002-260618 [ff2fb2f0667e] {src=node.freeclashnode.com}
@@ -36283,6 +35924,7 @@ proxy-groups:
   - '🇱🇻[www.v2nodes.com] vless-LV-1... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇳🇱[www.v2nodes.com] vless-NL-1... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇳🇱[www.v2nodes.com] vless-NL-1... #4 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
+  - 🇵🇱 波兰 | POL 2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇵🇱[www.v2nodes.com] vless-PL-1... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇷🇺[www.v2nodes.com] vless-RU-1... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇷🇺[www.v2nodes.com] vless-RU-1... #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
@@ -36338,7 +35980,6 @@ proxy-groups:
   - 🇬🇧[www.v2nodes.com] ss-GB-8004... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇭🇰[www.v2nodes.com] ss-HK-1624... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇭🇰[www.v2nodes.com] ss-HK-1621... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  - '🏳[www.v2nodes.com] ss- #6 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇮🇹[www.v2nodes.com] ss-IT-1597... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇯🇵[www.v2nodes.com] ss-JP-5141... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇯🇵[www.v2nodes.com] ss-JP-1291... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
@@ -36378,7 +36019,9 @@ proxy-groups:
   - '🇳🇱[www.v2nodes.com] trojan-NL-... #3 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇳🇱[www.v2nodes.com] trojan-NL-... #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇭🇰HK_1|2.7MB/s {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
+  - 🇹🇼 台湾2|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇹🇼 🇨🇳 台湾 | TWN {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
+  - 🇹🇼 台湾|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇩🇪DE_4|1.7MB/s {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - BR_speednode_0002 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - US_speednode_0027 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
@@ -36388,7 +36031,6 @@ proxy-groups:
   - GB_speednode_0008 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - NL_speednode_0014 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - NL_speednode_0021 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  - NN_speednode_0023 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇺🇸US_2|1.1MB/s {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇺🇸US_3|2.0MB/s {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇺🇸US_4|3.2MB/s {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
@@ -36442,6 +36084,7 @@ proxy-groups:
   - '🇩🇪 德国 | DEU #4 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇩🇪 德国 | DEU #6 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇩🇪 德国 | DEU #11 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
+  - '🇵🇱 波兰 | POL #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇷🇺 俄罗斯 | RUS #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇷🇺 俄罗斯 | RUS #3 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇷🇺 俄罗斯 | RUS #5 {src=chengaopan/AutoMergePublicNodes}'
@@ -36537,6 +36180,8 @@ proxy-groups:
   url: http://www.apple.com/library/test/success.html
   tolerance: 50
   proxies:
+  - 🇹🇼TW台湾丨yoyapai.com {src=node.freeclashnode.com}
+  - 🇹🇼TW台湾丨yoyapai.com (2) {src=node.freeclashnode.com}
   - TW台湾(mibei77.com 米贝节点分享) (9) {src=node.freeclashnode.com}
   - 🇹🇼TW_49|162KB/s|F003-260618 [2c0ca3c83edd] {src=node.freeclashnode.com}
   - 🇹🇼TW_46|491KB/s|F003-260618 [30f21ef16b54] {src=node.freeclashnode.com}
@@ -36546,7 +36191,9 @@ proxy-groups:
   - 🇹🇼TW_48|419KB/s|F003-260618 [c907f130b99f] {src=node.freeclashnode.com}
   - 🇹🇼TW_45|435KB/s|F003-260618 [e725ff1908ad] {src=node.freeclashnode.com}
   - 🇹🇼TW_47|306KB/s|F003-260618 [fcb86b8774ca] {src=node.freeclashnode.com}
+  - 🇹🇼 台湾2|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇹🇼 🇨🇳 台湾 | TWN {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
+  - 🇹🇼 台湾|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇹🇼 🇨🇳 台湾 | TWN 2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇹🇼 🇨🇳 台湾 | TWN 2 {src=peasoft/NoMoreWalls}
 - name: 新加坡
@@ -36622,6 +36269,8 @@ proxy-groups:
   - 🇸🇬SG_67|430KB/s|F003-260618 [7a8b18436b08] {src=node.freeclashnode.com}
   - 🇸🇬SG_30|654KB/s|A004-260618 [7c6014104469] {src=node.freeclashnode.com}
   - 🇸🇬SG_44|836KB/s|A004-260618 [7c933189c697] {src=node.freeclashnode.com}
+  - 🇸🇬SG_115|589KB/s|A001-260618 [7db89cfcf3b2] {src=node.freeclashnode.com}
+  - 🇸🇬SG_33|171KB/s|R002-260618 [7e6a15927292] {src=node.freeclashnode.com}
   - 🇸🇬SG_46|954KB/s|A004-260618 [7f1746c4ae6d] {src=node.freeclashnode.com}
   - 🇸🇬SG_48|676KB/s|P002-260618 [87ccafdbad5e] {src=node.freeclashnode.com}
   - 🇸🇬SG_14|243KB/s|R002-260618 [89790aba7d69] {src=node.freeclashnode.com}
@@ -36702,6 +36351,7 @@ proxy-groups:
   tolerance: 50
   proxies:
   - 日本(购买账号:shop.tgaaaa.com)_1 {src=clashnodev2ray.github.io}
+  - 日本(购买账号:shop.tgaaaa.com)_2 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_3 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_4 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_5 {src=clashnodev2ray.github.io}
@@ -36776,7 +36426,6 @@ proxy-groups:
   - 日本(购买账号:shop.tgaaaa.com)_76 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_77 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_78 {src=clashnodev2ray.github.io}
-  - 日本(购买账号:shop.tgaaaa.com)_79 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_80 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_81 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_82 {src=clashnodev2ray.github.io}
@@ -36795,6 +36444,7 @@ proxy-groups:
   - 🇯🇵JP_87|99KB/s|M003-260806 [0c26491a87f7] {src=node.freeclashnode.com}
   - 🇯🇵JP_46|344KB/s|A004-260618 [0ce6f264bbc7] {src=node.freeclashnode.com}
   - 🇯🇵JP_35|424KB/s|T001-260618 [11ceed78d4ea] {src=node.freeclashnode.com}
+  - 🇯🇵JP_17|350KB/s|S004-260618 [134e79930b40] {src=node.freeclashnode.com}
   - 🇯🇵JP_78|566KB/s|P002-260618 [157f64b4568e] {src=node.freeclashnode.com}
   - 🇯🇵JP_69|69KB/s|M003-260806 [16faf0f42192] {src=node.freeclashnode.com}
   - 🇯🇵JP_64|443KB/s|T001-260618 [1adb2d334ba4] {src=node.freeclashnode.com}
@@ -36830,6 +36480,7 @@ proxy-groups:
   - 🇯🇵JP_31|374KB/s|M003-260806 [8401b37a3197] {src=node.freeclashnode.com}
   - 🇯🇵JP_41|283KB/s|M003-260806 [841bbc4b44ce] {src=node.freeclashnode.com}
   - 🇯🇵JP_65|366KB/s|M003-260806 [898d067feb41] {src=node.freeclashnode.com}
+  - 🇯🇵JP_9|95KB/s|S004-260618 [89b8b85c813f] {src=node.freeclashnode.com}
   - 🇯🇵JP_61|308KB/s|M003-260806 [8f2aee957369] {src=node.freeclashnode.com}
   - 🇯🇵JP_72|474KB/s|A001-260618 [8fe4886771c6] {src=node.freeclashnode.com}
   - 🇯🇵JP_28|264KB/s|M003-260806 [956da56476d0] {src=node.freeclashnode.com}
@@ -36972,7 +36623,6 @@ proxy-groups:
   - 🇺🇸US_333|763KB/s|P002-260618 [0e9a0b8f1c70] {src=node.freeclashnode.com}
   - 🇺🇸US_361|482KB/s|B007-260618 [0ecd490fc1e7] {src=node.freeclashnode.com}
   - 🇺🇸US_269|1.3MB/s|M003-260806 [0f851a6a1744] {src=node.freeclashnode.com}
-  - 🇺🇸US_478|753KB/s|A004-260618 [100cc4612099] {src=node.freeclashnode.com}
   - 🇺🇸US_79|800KB/s|R002-260618 [10ede39af945] {src=node.freeclashnode.com}
   - 🇺🇸US_480|932KB/s|M003-260806 [112d3ee5d9f2] {src=node.freeclashnode.com}
   - 🇺🇸US_340|400KB/s|R002-260618 [1185d729498d] {src=node.freeclashnode.com}
@@ -37138,7 +36788,6 @@ proxy-groups:
   - 🇺🇸US_26|1.8MB/s|A004-260618 [60a9d50d005d] {src=node.freeclashnode.com}
   - 🇺🇸US_6|1.2MB/s [60b18e513b09] {src=node.freeclashnode.com}
   - 🇺🇸US_515|263KB/s|M003-260806 [61d1fc0fd982] {src=node.freeclashnode.com}
-  - 🇺🇸US_278|561KB/s|M002-260618 [61d455c00f0f] {src=node.freeclashnode.com}
   - 🇺🇸US_456|1.1MB/s|C002-260622 [6239548b0627] {src=node.freeclashnode.com}
   - 🇺🇸US_11|1.1MB/s|A004-260618 [6282f7346bfa] {src=node.freeclashnode.com}
   - 🇺🇸US_64|1.1MB/s|M003-260806 [62b8a8ede465] {src=node.freeclashnode.com}
@@ -37237,11 +36886,11 @@ proxy-groups:
   - 🇺🇸US_176|825KB/s|R002-260618 [9214007d7318] {src=node.freeclashnode.com}
   - 🇺🇸US_412|695KB/s|K001-260618 [92b935ebf005] {src=node.freeclashnode.com}
   - 🇺🇸US_95|787KB/s|P002-260618 [9411ee14b7b3] {src=node.freeclashnode.com}
-  - 🇺🇸US_390|701KB/s|R002-260618 [94e0f1abefe1] {src=node.freeclashnode.com}
   - 🇺🇸US_388|1.1MB/s|B007-260618 [958dcf82a6bb] {src=node.freeclashnode.com}
   - 🇺🇸US_213|1.3MB/s|A004-260618 [959578925c29] {src=node.freeclashnode.com}
   - 🇺🇸US_288|1.1MB/s|M003-260806 [977f13b2be70] {src=node.freeclashnode.com}
   - 🇺🇸US_594|722KB/s|F003-260618 [97e75607fbf4] {src=node.freeclashnode.com}
+  - 🇺🇸US_411|222KB/s|R002-260618 [9862f21df803] {src=node.freeclashnode.com}
   - 🇺🇸US_44|809KB/s|R002-260618 [99f87f2b140a] {src=node.freeclashnode.com}
   - 🇺🇸US_434|1.6MB/s|K001-260618 [9a6932786333] {src=node.freeclashnode.com}
   - 🇺🇸US_30|739KB/s [9ad570cf8a0d] {src=node.freeclashnode.com}
@@ -37254,7 +36903,6 @@ proxy-groups:
   - 🇺🇸US_54|883KB/s|M003-260806 [a04c9a6292d0] {src=node.freeclashnode.com}
   - 🇺🇸US_91|885KB/s|C002-260622 [a26831edf597] {src=node.freeclashnode.com}
   - 🇺🇸US_563|1.6MB/s|S004-260618 [a2b50afe2a9e] {src=node.freeclashnode.com}
-  - 🇺🇸US_426|670KB/s|R002-260618 [a3342904b8ad] {src=node.freeclashnode.com}
   - 🇺🇸US_393|324KB/s|R002-260618 [a4d3572ae220] {src=node.freeclashnode.com}
   - 🇺🇸US_84|636KB/s|M002-260618 [a5344027c441] {src=node.freeclashnode.com}
   - 🇺🇸US_102|762KB/s|R002-260618 [a570d214b4cf] {src=node.freeclashnode.com}
@@ -37296,7 +36944,6 @@ proxy-groups:
   - 🇺🇸US_209|738KB/s|K001-260618 [b9eb473db3a3] {src=node.freeclashnode.com}
   - 🇺🇸US_19|946KB/s|M002-260618 [bb5e2f8cb5d8] {src=node.freeclashnode.com}
   - 🇺🇸US_475|199KB/s|R002-260618 [bbd4ccc22867] {src=node.freeclashnode.com}
-  - 🇺🇸US_473|865KB/s|C002-260622 [bbf0a2dd23b3] {src=node.freeclashnode.com}
   - 🇺🇸US_199|1.9MB/s|A004-260618 [bd1e79add0e4] {src=node.freeclashnode.com}
   - 🇺🇸US_208|774KB/s|K001-260618 [bdb11cbf9b36] {src=node.freeclashnode.com}
   - 🇺🇸US_87|813KB/s|P002-260618 [bdb7323375e8] {src=node.freeclashnode.com}
@@ -37487,6 +37134,7 @@ proxy-groups:
   tolerance: 50
   proxies:
   - 🇰🇷KR韩國丨yoyapai.com {src=node.freeclashnode.com}
+  - 🇰🇷KR韩国 {src=node.freeclashnode.com}
   - KR韩国(mibei77.com 米贝节点分享) {src=node.freeclashnode.com}
   - 🇰🇷KR_14|532KB/s|A001-260618 [03b20b317232] {src=node.freeclashnode.com}
   - 🇰🇷KR_32|389KB/s|R002-260618 [08a8f2288c56] {src=node.freeclashnode.com}
@@ -37535,7 +37183,6 @@ proxy-groups:
   - 🇬🇧GB_76|455KB/s|M003-260806 [0fa66ce75511] {src=node.freeclashnode.com}
   - 🇬🇧GB_49|632KB/s [118defa10cd1] {src=node.freeclashnode.com}
   - 🇬🇧GB_48|839KB/s|M003-260806 [120add97c929] {src=node.freeclashnode.com}
-  - 🇬🇧GB_70|624KB/s|M003-260806 [160234e19001] {src=node.freeclashnode.com}
   - 🇬🇧GB_27|1.4MB/s [1c273bf3b45f] {src=node.freeclashnode.com}
   - 🇬🇧GB_22|640KB/s|R002-260618 [21411fd1be1b] {src=node.freeclashnode.com}
   - 🇬🇧GB_34|954KB/s|R002-260618 [22710ec82aa7] {src=node.freeclashnode.com}
@@ -37551,59 +37198,41 @@ proxy-groups:
   - 🇬🇧GB_74|630KB/s|M003-260806 [3ecd119ce34c] {src=node.freeclashnode.com}
   - 🇬🇧GB_16|1.2MB/s|R002-260618 [4066186afef7] {src=node.freeclashnode.com}
   - 🇬🇧GB_23|1.2MB/s|A004-260618 [425ef4bfb390] {src=node.freeclashnode.com}
-  - 🇬🇧GB_62|1.3MB/s|M003-260806 [4ac907e7cac7] {src=node.freeclashnode.com}
   - 🇬🇧GB_15|2.2MB/s|B007-260618 [4cd4021cb207] {src=node.freeclashnode.com}
   - 🇬🇧GB_46|650KB/s|F003-260618 [577f9e4ceaff] {src=node.freeclashnode.com}
   - 🇬🇧GB_45|725KB/s|M003-260806 [5871f652f3c7] {src=node.freeclashnode.com}
-  - 🇬🇧GB_57|719KB/s|M003-260806 [5f58a1b51a9a] {src=node.freeclashnode.com}
   - 🇬🇧GB_14|817KB/s|P002-260618 [62743adcb6d2] {src=node.freeclashnode.com}
-  - 🇬🇧GB_53|1.2MB/s|F003-260618 [62ec414c6ec4] {src=node.freeclashnode.com}
   - 🇬🇧GB_18|748KB/s|R002-260618 [63fe690335ff] {src=node.freeclashnode.com}
   - 🇬🇧GB_51|878KB/s|A004-260618 [65ace4ca6f66] {src=node.freeclashnode.com}
   - 🇬🇧GB_3|6.7MB/s|A004-260618 [65ca694663d7] {src=node.freeclashnode.com}
   - 🇬🇧GB_30|926KB/s|P002-260618 [6c6ae6cbb379] {src=node.freeclashnode.com}
   - 🇬🇧GB_28|1.0MB/s|R002-260618 [789ca315c621] {src=node.freeclashnode.com}
-  - 🇬🇧GB_59|1.1MB/s|M003-260806 [793a3129c99f] {src=node.freeclashnode.com}
-  - 🇬🇧GB_42|1.1MB/s|M003-260806 [7a771e8841e5] {src=node.freeclashnode.com}
   - 🇬🇧GB_7|2.2MB/s|M003-260806 [7c59e7c0b5d0] {src=node.freeclashnode.com}
   - 🇬🇧GB_4|5.2MB/s|A004-260618 [7ec4db56ed2f] {src=node.freeclashnode.com}
-  - 🇬🇧GB_66|1.1MB/s|M003-260806 [816cf6831c85] {src=node.freeclashnode.com}
   - 🇬🇧GB_17|2.8MB/s|A004-260618 [8950c53841f6] {src=node.freeclashnode.com}
   - 🇬🇧GB_24|750KB/s|P002-260618 [99f970b72f35] {src=node.freeclashnode.com}
   - 🇬🇧GB_77|262KB/s|M003-260806 [9c60f6003085] {src=node.freeclashnode.com}
   - 🇬🇧GB_47|911KB/s|F003-260618 [9c6338c88f11] {src=node.freeclashnode.com}
-  - 🇬🇧GB_60|584KB/s|M003-260806 [9c774a280395] {src=node.freeclashnode.com}
   - 🇬🇧GB_64|1.4MB/s|M003-260806 [9f25a614f904] {src=node.freeclashnode.com}
-  - 🇬🇧GB_63|878KB/s|M003-260806 [9f5312c05cb3] {src=node.freeclashnode.com}
   - 🇬🇧GB_20|1.1MB/s|R002-260618 [a03346f0f0a7] {src=node.freeclashnode.com}
   - 🇬🇧GB_1|3.8MB/s [a1915d230d8e] {src=node.freeclashnode.com}
   - 🇬🇧GB_9|2.9MB/s|M003-260806 [a5dda399995d] {src=node.freeclashnode.com}
   - 🇬🇧GB_61|699KB/s|M003-260806 [a74596bcaaf4] {src=node.freeclashnode.com}
   - 🇬🇧GB_12|1.3MB/s|C002-260622 [aa55d16d53df] {src=node.freeclashnode.com}
-  - 🇬🇧GB_52|1.3MB/s|F003-260618 [af339b19df98] {src=node.freeclashnode.com}
   - 🇬🇧GB_31|1.4MB/s|R002-260618 [b402a03388fc] {src=node.freeclashnode.com}
   - 🇬🇧GB_2|2.9MB/s|A004-260618 [b565fc18d33a] {src=node.freeclashnode.com}
-  - 🇬🇧GB_72|543KB/s|M003-260806 [bbfea92e3fa3] {src=node.freeclashnode.com}
-  - 🇬🇧GB_68|715KB/s|M003-260806 [bd09115e7b62] {src=node.freeclashnode.com}
-  - 🇬🇧GB_71|715KB/s|M003-260806 [be5647238b8c] {src=node.freeclashnode.com}
   - 🇬🇧GB_10|1.1MB/s|P002-260618 [bfd3763bfc45] {src=node.freeclashnode.com}
   - 🇬🇧GB_37|597KB/s|M003-260806 [c5d1de6d0736] {src=node.freeclashnode.com}
   - 🇬🇧GB_73|169KB/s|M003-260806 [ca06c28cb180] {src=node.freeclashnode.com}
   - 🇬🇧GB_29|528KB/s|P002-260618 [cb87658ca4eb] {src=node.freeclashnode.com}
   - 🇬🇧GB_55|847KB/s|M003-260806 [ccb286b56742] {src=node.freeclashnode.com}
-  - 🇬🇧GB_54|1.0MB/s|M003-260806 [cf2238ac85fc] {src=node.freeclashnode.com}
   - 🇬🇧GB_8|5.4MB/s|M003-260806 [cff260c02d81] {src=node.freeclashnode.com}
-  - 🇬🇧GB_58|879KB/s|M003-260806 [d63ca8511feb] {src=node.freeclashnode.com}
   - 🇬🇧GB_39|600KB/s|M003-260806 [d73077c8f977] {src=node.freeclashnode.com}
   - 🇬🇧GB_26|1.3MB/s|B007-260618 [d929da19c781] {src=node.freeclashnode.com}
-  - 🇬🇧GB_67|739KB/s|M003-260806 [dbdfd37eabc5] {src=node.freeclashnode.com}
-  - 🇬🇧GB_41|1.0MB/s|M003-260806 [e5c582a09cd4] {src=node.freeclashnode.com}
   - 🇬🇧GB_75|70KB/s|M003-260806 [e71d4004ef2d] {src=node.freeclashnode.com}
   - 🇬🇧GB_44|637KB/s|F003-260618 [ed6f441ff1be] {src=node.freeclashnode.com}
   - 🇬🇧GB_33|1.6MB/s|M003-260806 [f26edade0ad6] {src=node.freeclashnode.com}
   - 🇬🇧GB_50|1.2MB/s|F003-260618 [f29ca95508a8] {src=node.freeclashnode.com}
-  - 🇬🇧GB_65|606KB/s|M003-260806 [fdb8af4fe414] {src=node.freeclashnode.com}
-  - 🇬🇧GB_69|665KB/s|M003-260806 [fece940a9c53] {src=node.freeclashnode.com}
   - '🇬🇧 英国 | GBR #1 {src=chengaopan/AutoMergePublicNodes}'
   - 🇬🇧[www.v2nodes.com] vless-GB-1... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇬🇧[www.v2nodes.com] vless-GB-1... #5 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
@@ -37625,6 +37254,7 @@ proxy-groups:
   tolerance: 50
   proxies:
   - 日本(购买账号:shop.tgaaaa.com)_1 {src=clashnodev2ray.github.io}
+  - 日本(购买账号:shop.tgaaaa.com)_2 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_3 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_4 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_5 {src=clashnodev2ray.github.io}
@@ -37699,7 +37329,6 @@ proxy-groups:
   - 日本(购买账号:shop.tgaaaa.com)_76 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_77 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_78 {src=clashnodev2ray.github.io}
-  - 日本(购买账号:shop.tgaaaa.com)_79 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_80 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_81 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_82 {src=clashnodev2ray.github.io}
@@ -37715,6 +37344,7 @@ proxy-groups:
   - 德国(购买账号:shop.tgaaaa.com)_1 {src=clashnodev2ray.github.io}
   - 美国(购买账号:shop.tgaaaa.com)_4 {src=clashnodev2ray.github.io}
   - 英国(购买账号:shop.tgaaaa.com)_1 {src=clashnodev2ray.github.io}
+  - 德国(购买账号:shop.tgaaaa.com)_2 {src=clashnodev2ray.github.io|peasoft/NoMoreWalls}
   - 美国(购买账号:shop.tgaaaa.com)_5 {src=clashnodev2ray.github.io}
   - 美国(购买账号:shop.tgaaaa.com)_6 {src=clashnodev2ray.github.io}
   - 意大利(购买账号:shop.tgaaaa.com)_1 {src=chengaopan/AutoMergePublicNodes|clashnodev2ray.github.io|peasoft/NoMoreWalls}
@@ -37780,8 +37410,10 @@ proxy-groups:
   - 南非(购买账号:shop.tgaaaa.com)_2 {src=clashnodev2ray.github.io}
   - 美国(购买账号:shop.tgaaaa.com)_46 {src=clashnodev2ray.github.io}
   - 西班牙(购买账号:shop.tgaaaa.com)_9 {src=clashnodev2ray.github.io}
+  - 🇹🇼TW台湾丨yoyapai.com {src=node.freeclashnode.com}
   - 🇭🇰HK香港丨yoyapai.com {src=node.freeclashnode.com}
   - 🇭🇰HK香港丨yoyapai.com (2) {src=node.freeclashnode.com}
+  - 🇹🇼TW台湾丨yoyapai.com (2) {src=node.freeclashnode.com}
   - ❓未知丨yoyapai.com {src=node.freeclashnode.com}
   - ❓未知丨yoyapai.com (2) {src=node.freeclashnode.com}
   - 🇮🇹IT意大利丨yoyapai.com {src=node.freeclashnode.com}
@@ -37862,6 +37494,7 @@ proxy-groups:
   - 🇨🇦CA加拿大丨yoyapai.com (3) {src=node.freeclashnode.com}
   - 🇦🇪AE阿联酋丨yoyapai.com {src=node.freeclashnode.com}
   - ❓未知丨yoyapai.com (49) {src=node.freeclashnode.com}
+  - 🇰🇷KR韩国 {src=node.freeclashnode.com}
   - ❓未知丨yoyapai.com (51) {src=node.freeclashnode.com}
   - ❓未知丨yoyapai.com (52) {src=node.freeclashnode.com}
   - 🇭🇰HK香港丨yoyapai.com (10) {src=node.freeclashnode.com}
@@ -38033,7 +37666,6 @@ proxy-groups:
   - 🇺🇸US_269|1.3MB/s|M003-260806 [0f851a6a1744] {src=node.freeclashnode.com}
   - 🇬🇧GB_76|455KB/s|M003-260806 [0fa66ce75511] {src=node.freeclashnode.com}
   - 🇫🇷FR_160|749KB/s|M003-260806 [0fce1ce2341d] {src=node.freeclashnode.com}
-  - 🇺🇸US_478|753KB/s|A004-260618 [100cc4612099] {src=node.freeclashnode.com}
   - 🇸🇬SG_101|507KB/s|M003-260806 [101a3ce350fc] {src=node.freeclashnode.com}
   - 🇮🇹IT_16|2.2MB/s|C001-260618 [104fab993820] {src=node.freeclashnode.com}
   - 🇨🇦CA_20|591KB/s|A004-260618 [10726e1af58a] {src=node.freeclashnode.com}
@@ -38060,6 +37692,7 @@ proxy-groups:
   - 🇦🇹AT_1|261KB/s|M003-260806 [12510f5c520a] {src=node.freeclashnode.com}
   - 🇺🇸US_488|139KB/s|A004-260618 [1296da4865bb] {src=node.freeclashnode.com}
   - 🇭🇰HK_54|88KB/s|R002-260618 [132af03e1e90] {src=node.freeclashnode.com}
+  - 🇯🇵JP_17|350KB/s|S004-260618 [134e79930b40] {src=node.freeclashnode.com}
   - 🇵🇹PT_1|821KB/s|R002-260618 [1379b2c67a6d] {src=node.freeclashnode.com}
   - 🇫🇷FR_129|1.0MB/s|F003-260618 [138575740067] {src=node.freeclashnode.com}
   - 🇮🇪IE_1|1.1MB/s|P002-260618 [13f549ce226d] {src=node.freeclashnode.com}
@@ -38075,7 +37708,6 @@ proxy-groups:
   - 🇯🇵JP_78|566KB/s|P002-260618 [157f64b4568e] {src=node.freeclashnode.com}
   - 🇧🇬BG_4|2.7MB/s|A004-260618 [158ce6b774cf] {src=node.freeclashnode.com}
   - 🇸🇬SG_71|380KB/s|F003-260618 [15c0569d710d] {src=node.freeclashnode.com}
-  - 🇬🇧GB_70|624KB/s|M003-260806 [160234e19001] {src=node.freeclashnode.com}
   - 🇭🇷HR_2|1.1MB/s|R002-260618 [1616bd87aa96] {src=node.freeclashnode.com}
   - 🇫🇷FR_212|742KB/s|M003-260806 [16204af4fa08] {src=node.freeclashnode.com}
   - 🇫🇷FR_118|476KB/s|M003-260806 [164ab767de0f] {src=node.freeclashnode.com}
@@ -38315,6 +37947,7 @@ proxy-groups:
   - 🇺🇸US_3|965KB/s|C002-260622 [36581dfe601e] {src=node.freeclashnode.com}
   - 🇫🇷FR_78|2.8MB/s|M003-260806 [36c755082643] {src=node.freeclashnode.com}
   - 🇫🇷FR_149|665KB/s|T001-260618 [3703e0419889] {src=node.freeclashnode.com}
+  - 🇩🇪DE_138|1.2MB/s|M003-260806 [37128866b6d2] {src=node.freeclashnode.com}
   - 🇦🇺AU_4|441KB/s|R002-260618 [3753e49bab80] {src=node.freeclashnode.com}
   - 🇨🇦CA_26|1.2MB/s|A004-260618 [3770023c3c83] {src=node.freeclashnode.com}
   - 🇳🇱NL_120|3.1MB/s|K001-260618 [378b1d5ed2ba] {src=node.freeclashnode.com}
@@ -38455,7 +38088,6 @@ proxy-groups:
   - 🇺🇸US_596|636KB/s|F003-260618 [4abcf940f085] {src=node.freeclashnode.com}
   - 🇷🇴RO_83|1.9MB/s|P002-260618 [4ac2e14c271d] {src=node.freeclashnode.com}
   - 🇺🇸US_143|801KB/s|R002-260618 [4ac5d05f7655] {src=node.freeclashnode.com}
-  - 🇬🇧GB_62|1.3MB/s|M003-260806 [4ac907e7cac7] {src=node.freeclashnode.com}
   - 🇫🇷FR_351|675KB/s|C002-260622 [4ada53905b95] {src=node.freeclashnode.com}
   - 🇸🇬SG_66|443KB/s|A004-260618 [4af08605dda7] {src=node.freeclashnode.com}
   - 🇫🇷FR_76|4.7MB/s|P002-260618 [4b14f18b47a8] {src=node.freeclashnode.com}
@@ -38566,6 +38198,7 @@ proxy-groups:
   - 🇫🇷FR_150|705KB/s|B007-260618 [5986e2ee48df] {src=node.freeclashnode.com}
   - 🇺🇸US_105|730KB/s|R002-260618 [598978da4bbc] {src=node.freeclashnode.com}
   - 🇫🇷FR_176|1.3MB/s|S001-260618 [598996a3b486] {src=node.freeclashnode.com}
+  - 🇮🇹IT_10|2.1MB/s|A004-260618 [59c0745f7204] {src=node.freeclashnode.com}
   - 🇯🇵JP_13|606KB/s|A001-260618 [59de9e59ba13] {src=node.freeclashnode.com}
   - 🇫🇷FR_162|1.1MB/s|M003-260806 [5a0095e09ee8] {src=node.freeclashnode.com}
   - 🇮🇪IE_8|1.3MB/s|R002-260618 [5a0dd59f90fc] {src=node.freeclashnode.com}
@@ -38603,7 +38236,6 @@ proxy-groups:
   - 🇨🇾CY_2|924KB/s [5ebe56d899e9] {src=node.freeclashnode.com}
   - 🇭🇰HK_92|554KB/s|M003-260806 [5f05ff82d7d2] {src=node.freeclashnode.com}
   - 🇳🇱NL_238|3.0MB/s|R002-260618 [5f1b580df16b] {src=node.freeclashnode.com}
-  - 🇬🇧GB_57|719KB/s|M003-260806 [5f58a1b51a9a] {src=node.freeclashnode.com}
   - 🇺🇸US_359|217KB/s|R002-260618 [5f8596a8538f] {src=node.freeclashnode.com}
   - 🇺🇸US_468|292KB/s|R002-260618 [5f9e954fe312] {src=node.freeclashnode.com}
   - 🇯🇵JP_51|348KB/s|M003-260806 [5fed27136f6e] {src=node.freeclashnode.com}
@@ -38620,7 +38252,6 @@ proxy-groups:
   - 🇷🇴RO_63|1.6MB/s|R002-260618 [61c144b57058] {src=node.freeclashnode.com}
   - 🇮🇹IT_24|537KB/s|P002-260618 [61c922c43804] {src=node.freeclashnode.com}
   - 🇺🇸US_515|263KB/s|M003-260806 [61d1fc0fd982] {src=node.freeclashnode.com}
-  - 🇺🇸US_278|561KB/s|M002-260618 [61d455c00f0f] {src=node.freeclashnode.com}
   - 🇸🇬SG_28|689KB/s [61dec4b6ad88] {src=node.freeclashnode.com}
   - 🇸🇬SG_58|489KB/s|M003-260806 [61e8f01e865b] {src=node.freeclashnode.com}
   - 🇺🇸US_456|1.1MB/s|C002-260622 [6239548b0627] {src=node.freeclashnode.com}
@@ -38631,7 +38262,6 @@ proxy-groups:
   - 🇰🇷KR_44|476KB/s|M002-260618 [62beea3b6fba] {src=node.freeclashnode.com}
   - 🇩🇪DE_43|627KB/s|R002-260618 [62cee87d127c] {src=node.freeclashnode.com}
   - 🇫🇷FR_58|654KB/s|M003-260806 [62e47451ba26] {src=node.freeclashnode.com}
-  - 🇬🇧GB_53|1.2MB/s|F003-260618 [62ec414c6ec4] {src=node.freeclashnode.com}
   - 🇨🇦CA_11|1.6MB/s|M002-260618 [633645a129c2] {src=node.freeclashnode.com}
   - 🇺🇸US_483|883KB/s|M003-260806 [6364b2c615d5] {src=node.freeclashnode.com}
   - 🇫🇷FR_154|1.4MB/s|M003-260806 [63666afeb1ba] {src=node.freeclashnode.com}
@@ -38806,7 +38436,6 @@ proxy-groups:
   - 🇵🇱PL_11|2.9MB/s|A004-260618 [78c3eb1ab288] {src=node.freeclashnode.com}
   - 🇷🇴RO_8|1.3MB/s [78cf50768e4f] {src=node.freeclashnode.com}
   - 🇺🇸US_474|87KB/s|R002-260618 [793850fdf18c] {src=node.freeclashnode.com}
-  - 🇬🇧GB_59|1.1MB/s|M003-260806 [793a3129c99f] {src=node.freeclashnode.com}
   - 🇮🇱IL_3|1.5MB/s [7954caa808ec] {src=node.freeclashnode.com}
   - 🇨🇦CA_10|1.6MB/s|C002-260622 [7978d21db4ff] {src=node.freeclashnode.com}
   - 🇩🇪DE_2|1.4MB/s|R002-260618 [797bb01a95ab] {src=node.freeclashnode.com}
@@ -38817,7 +38446,6 @@ proxy-groups:
   - 🇲🇽MX_7|614KB/s|R002-260618 [7a1e93a0ef85] {src=node.freeclashnode.com}
   - 🇫🇷FR_226|1.1MB/s|S004-260618 [7a5197100dab] {src=node.freeclashnode.com}
   - 🇫🇷FR_168|1.3MB/s|T001-260618 [7a71ef06725b] {src=node.freeclashnode.com}
-  - 🇬🇧GB_42|1.1MB/s|M003-260806 [7a771e8841e5] {src=node.freeclashnode.com}
   - 🇸🇬SG_67|430KB/s|F003-260618 [7a8b18436b08] {src=node.freeclashnode.com}
   - 🇯🇵JP_67|328KB/s|M003-260806 [7ab16982e039] {src=node.freeclashnode.com}
   - 🇹🇭TH_19|257KB/s|M003-260806 [7abe3bd68f42] {src=node.freeclashnode.com}
@@ -38839,9 +38467,11 @@ proxy-groups:
   - 🇨🇭CH_13|2.5MB/s|M003-260806 [7d69770a2148] {src=node.freeclashnode.com}
   - 🇺🇸US_430|817KB/s|M003-260806 [7d6eb581864e] {src=node.freeclashnode.com}
   - 🇺🇸US_431|243KB/s|R002-260618 [7d81f74f9a2f] {src=node.freeclashnode.com}
+  - 🇸🇬SG_115|589KB/s|A001-260618 [7db89cfcf3b2] {src=node.freeclashnode.com}
   - 🇺🇸US_267|1.4MB/s|A004-260618 [7dbbd240064f] {src=node.freeclashnode.com}
   - 🇯🇵JP_39|338KB/s|M003-260806 [7ded466b5471] {src=node.freeclashnode.com}
   - 🇳🇱NL_34|8.3MB/s|A004-260618 [7e64756eef68] {src=node.freeclashnode.com}
+  - 🇸🇬SG_33|171KB/s|R002-260618 [7e6a15927292] {src=node.freeclashnode.com}
   - 🇭🇰HK_103|554KB/s [7e918c3248cf] {src=node.freeclashnode.com}
   - 🇭🇰HK_94|208KB/s|C001-260618 [7ea9ee7c0302] {src=node.freeclashnode.com}
   - 🇬🇧GB_4|5.2MB/s|A004-260618 [7ec4db56ed2f] {src=node.freeclashnode.com}
@@ -38865,14 +38495,12 @@ proxy-groups:
   - 🇺🇸US_497|535KB/s|A004-260618 [811c215a4f53] {src=node.freeclashnode.com}
   - 🇷🇴RO_15|1.1MB/s|P002-260618 [8141b07637e3] {src=node.freeclashnode.com}
   - 🇩🇪DE_10|1.2MB/s|S004-260618 [8160cd5103b4] {src=node.freeclashnode.com}
-  - 🇬🇧GB_66|1.1MB/s|M003-260806 [816cf6831c85] {src=node.freeclashnode.com}
   - 🇱🇻LV_4|1.9MB/s|R002-260618 [818b03a8a270] {src=node.freeclashnode.com}
   - 🇫🇷FR_97|1.2MB/s|C002-260622 [81bf1f62f7bd] {src=node.freeclashnode.com}
   - 🇺🇸US_300|1.4MB/s|M003-260806 [81ce358bf8a5] {src=node.freeclashnode.com}
   - 🇫🇷FR_173|4.4MB/s|S004-260618 [81d4ee663566] {src=node.freeclashnode.com}
   - 🇺🇸US_320|1.1MB/s|K001-260618 [81f35f7cd366] {src=node.freeclashnode.com}
   - 🇫🇷FR_137|1.2MB/s|M003-260806 [820a1aacf69d] {src=node.freeclashnode.com}
-  - 🇩🇪DE_171|1.2MB/s|M003-260806 [822de6d330e0] {src=node.freeclashnode.com}
   - 🇳🇱NL_232|1.5MB/s|R002-260618 [8283f01b7654] {src=node.freeclashnode.com}
   - 🇫🇮FI_23|1.5MB/s|B007-260618 [82851b725edc] {src=node.freeclashnode.com}
   - 🇺🇸US_238|753KB/s|R002-260618 [82a1098fb882] {src=node.freeclashnode.com}
@@ -38910,7 +38538,6 @@ proxy-groups:
   - 🇺🇸US_328|230KB/s|R002-260618 [873df955e6ca] {src=node.freeclashnode.com}
   - 🇺🇸US_298|1009KB/s|M003-260806 [8741a1f6093f] {src=node.freeclashnode.com}
   - 🇫🇷FR_174|1.1MB/s|B007-260618 [8749c3b710fe] {src=node.freeclashnode.com}
-  - 🇹🇭TH_6|413KB/s|R002-260618 [875ea96a51cf] {src=node.freeclashnode.com}
   - 🇪🇸ES_25|2.1MB/s|M003-260806 [8779fec6bd9c] {src=node.freeclashnode.com}
   - 🇷🇴RO_32|1.7MB/s|R002-260618 [87903a17917b] {src=node.freeclashnode.com}
   - 🇸🇬SG_48|676KB/s|P002-260618 [87ccafdbad5e] {src=node.freeclashnode.com}
@@ -38929,6 +38556,7 @@ proxy-groups:
   - 🇸🇬SG_14|243KB/s|R002-260618 [89790aba7d69] {src=node.freeclashnode.com}
   - 🇱🇹LT_7|1.6MB/s|K001-260618 [897aab3ca454] {src=node.freeclashnode.com}
   - 🇯🇵JP_65|366KB/s|M003-260806 [898d067feb41] {src=node.freeclashnode.com}
+  - 🇯🇵JP_9|95KB/s|S004-260618 [89b8b85c813f] {src=node.freeclashnode.com}
   - 🇺🇸US_589|1.7MB/s|M003-260806 [89be5d56ad2d] {src=node.freeclashnode.com}
   - 🇷🇴RO_51|1011KB/s|R002-260618 [89c9a614ae47] {src=node.freeclashnode.com}
   - 🇩🇪DE_118|674KB/s|S004-260618 [89f62976421b] {src=node.freeclashnode.com}
@@ -39008,7 +38636,6 @@ proxy-groups:
   - 🇧🇾BY_5|828KB/s|P002-260618 [944f0e8251a7] {src=node.freeclashnode.com}
   - 🇧🇬BG_6|2.7MB/s|A004-260618 [947bcc18d420] {src=node.freeclashnode.com}
   - 🇮🇪IE_2|3.9MB/s|K001-260618 [9484e3e833d4] {src=node.freeclashnode.com}
-  - 🇺🇸US_390|701KB/s|R002-260618 [94e0f1abefe1] {src=node.freeclashnode.com}
   - 🇫🇷FR_96|919KB/s|C002-260622 [94f51bd4dd83] {src=node.freeclashnode.com}
   - 🇨🇭CH_26|1.5MB/s|M003-260806 [954dbeee79e5] {src=node.freeclashnode.com}
   - 🇷🇴RO_61|2.0MB/s|R002-260618 [955230628083] {src=node.freeclashnode.com}
@@ -39038,6 +38665,7 @@ proxy-groups:
   - 🇺🇸US_594|722KB/s|F003-260618 [97e75607fbf4] {src=node.freeclashnode.com}
   - 🇧🇷BR_8|515KB/s|F003-260618 [981216f8cd0d] {src=node.freeclashnode.com}
   - 🇫🇷FR_163|1.2MB/s|M003-260806 [981cad8ac81d] {src=node.freeclashnode.com}
+  - 🇺🇸US_411|222KB/s|R002-260618 [9862f21df803] {src=node.freeclashnode.com}
   - 🇫🇷FR_232|1.2MB/s|M003-260806 [98691a6901f0] {src=node.freeclashnode.com}
   - 🇸🇬SG_31|836KB/s|M003-260806 [986b598b5aeb] {src=node.freeclashnode.com}
   - 🇮🇩ID_5|562KB/s|R002-260618 [98ad7829bea3] {src=node.freeclashnode.com}
@@ -39064,9 +38692,7 @@ proxy-groups:
   - 🇫🇷FR_263|3.1MB/s|M003-260806 [9c631ddc5b8f] {src=node.freeclashnode.com}
   - 🇬🇧GB_47|911KB/s|F003-260618 [9c6338c88f11] {src=node.freeclashnode.com}
   - 🇩🇪DE_78|1.1MB/s|M002-260618 [9c715522ec68] {src=node.freeclashnode.com}
-  - 🇬🇧GB_60|584KB/s|M003-260806 [9c774a280395] {src=node.freeclashnode.com}
   - 🇨🇭CH_15|4.5MB/s|M003-260806 [9c9111fcd0b5] {src=node.freeclashnode.com}
-  - 🇳🇱NL_297|379KB/s|F003-260618 [9c97b037b9db] {src=node.freeclashnode.com}
   - 🇫🇷FR_121|892KB/s|M003-260806 [9c9eb11d04e3] {src=node.freeclashnode.com}
   - 🇫🇷FR_300|725KB/s|B007-260618 [9cf1f395592f] {src=node.freeclashnode.com}
   - 🇫🇷FR_89|668KB/s|M003-260806 [9d1a5a93f275] {src=node.freeclashnode.com}
@@ -39094,7 +38720,6 @@ proxy-groups:
   - 🇬🇧GB_64|1.4MB/s|M003-260806 [9f25a614f904] {src=node.freeclashnode.com}
   - 🇫🇷FR_278|614KB/s|M003-260806 [9f3bfb21d34a] {src=node.freeclashnode.com}
   - 🇨🇦CA_31|686KB/s|K001-260618 [9f45414d3346] {src=node.freeclashnode.com}
-  - 🇬🇧GB_63|878KB/s|M003-260806 [9f5312c05cb3] {src=node.freeclashnode.com}
   - 🇸🇬SG_45|897KB/s|A004-260618 [9fe74a86c27a] {src=node.freeclashnode.com}
   - 🇩🇪DE_30|3.7MB/s|P002-260618 [a01dd6dcc5e0] {src=node.freeclashnode.com}
   - 🇬🇧GB_20|1.1MB/s|R002-260618 [a03346f0f0a7] {src=node.freeclashnode.com}
@@ -39120,7 +38745,6 @@ proxy-groups:
   - 🇫🇷FR_345|3.7MB/s|M003-260806 [a26b01ae3d5a] {src=node.freeclashnode.com}
   - 🇺🇸US_563|1.6MB/s|S004-260618 [a2b50afe2a9e] {src=node.freeclashnode.com}
   - 🇷🇴RO_19|1.5MB/s|R002-260618 [a322bc46b8c1] {src=node.freeclashnode.com}
-  - 🇺🇸US_426|670KB/s|R002-260618 [a3342904b8ad] {src=node.freeclashnode.com}
   - 🇩🇰DK_2|1.8MB/s|A003-260618 [a34e323e0898] {src=node.freeclashnode.com}
   - 🇫🇷FR_123|576KB/s|C002-260622 [a37c3136b0ed] {src=node.freeclashnode.com}
   - 🇭🇰HK_75|305KB/s|P002-260618 [a3de63191023] {src=node.freeclashnode.com}
@@ -39189,7 +38813,6 @@ proxy-groups:
   - 🇺🇸US_520|319KB/s|M003-260806 [ae8cbf56707f] {src=node.freeclashnode.com}
   - 🇷🇴RO_81|1.3MB/s|R002-260618 [aeb681b279e6] {src=node.freeclashnode.com}
   - 🇳🇱NL_87|6.1MB/s|R002-260618 [aee8d229a5b3] {src=node.freeclashnode.com}
-  - 🇬🇧GB_52|1.3MB/s|F003-260618 [af339b19df98] {src=node.freeclashnode.com}
   - 🇫🇷FR_52|780KB/s|K001-260618 [af44a4a293e5] {src=node.freeclashnode.com}
   - 🇸🇪SE_13|111KB/s|P002-260618 [af4fade4493b] {src=node.freeclashnode.com}
   - 🇳🇱NL_245|744KB/s|M002-260618 [af6a45dd96d6] {src=node.freeclashnode.com}
@@ -39283,15 +38906,12 @@ proxy-groups:
   - 🇩🇪DE_76|1.2MB/s|R002-260618 [bb9e9c40f3de] {src=node.freeclashnode.com}
   - 🇩🇪DE_72|937KB/s|M003-260806 [bba4f0146373] {src=node.freeclashnode.com}
   - 🇺🇸US_475|199KB/s|R002-260618 [bbd4ccc22867] {src=node.freeclashnode.com}
-  - 🇺🇸US_473|865KB/s|C002-260622 [bbf0a2dd23b3] {src=node.freeclashnode.com}
-  - 🇬🇧GB_72|543KB/s|M003-260806 [bbfea92e3fa3] {src=node.freeclashnode.com}
   - 🇩🇪DE_109|1.4MB/s|B004-260618 [bbff64686847] {src=node.freeclashnode.com}
   - 🇷🇴RO_70|1.7MB/s|G001-260618 [bc0c44411289] {src=node.freeclashnode.com}
   - 🇰🇷KR_36|513KB/s|M003-260806 [bc22538aad4f] {src=node.freeclashnode.com}
   - 🇩🇪DE_114|1.3MB/s|M003-260806 [bc62cf071d60] {src=node.freeclashnode.com}
   - 🇳🇱NL_121|4.6MB/s|R002-260618 [bcf20a2004d6] {src=node.freeclashnode.com}
   - 🇳🇱NL_39|3.5MB/s|P002-260618 [bcf3caa2aded] {src=node.freeclashnode.com}
-  - 🇬🇧GB_68|715KB/s|M003-260806 [bd09115e7b62] {src=node.freeclashnode.com}
   - 🇺🇸US_199|1.9MB/s|A004-260618 [bd1e79add0e4] {src=node.freeclashnode.com}
   - 🇫🇷FR_331|1.3MB/s|M003-260806 [bd421d7ca81b] {src=node.freeclashnode.com}
   - 🇩🇪DE_62|1.1MB/s|R002-260618 [bd90fe996d42] {src=node.freeclashnode.com}
@@ -39305,7 +38925,6 @@ proxy-groups:
   - 🇫🇷FR_208|1.7MB/s|B007-260618 [be00fe481823] {src=node.freeclashnode.com}
   - ❓Other_1|278KB/s|R002-260618 [be32b39e85c7] {src=node.freeclashnode.com}
   - 🇫🇷FR_33|98KB/s|R002-260618 [be42dcdcad27] {src=node.freeclashnode.com}
-  - 🇬🇧GB_71|715KB/s|M003-260806 [be5647238b8c] {src=node.freeclashnode.com}
   - 🇫🇷FR_126|1.2MB/s|M003-260806 [beb03a09d4ed] {src=node.freeclashnode.com}
   - 🇫🇮FI_11|787KB/s|B007-260618 [bec781bc4192] {src=node.freeclashnode.com}
   - 🇫🇷FR_184|1.6MB/s|M003-260806 [bef49708e48e] {src=node.freeclashnode.com}
@@ -39424,7 +39043,6 @@ proxy-groups:
   - 🇸🇬SG_127|714KB/s|B007-260618 [cf07e718237a] {src=node.freeclashnode.com}
   - 🇳🇱NL_4|5.3MB/s|R002-260618 [cf19808e163e] {src=node.freeclashnode.com}
   - 🇧🇬BG_8|945KB/s|R002-260618 [cf1ef5ac5124] {src=node.freeclashnode.com}
-  - 🇬🇧GB_54|1.0MB/s|M003-260806 [cf2238ac85fc] {src=node.freeclashnode.com}
   - 🇸🇬SG_129|533KB/s|A004-260618 [cf615d6d5631] {src=node.freeclashnode.com}
   - 🇺🇸US_86|814KB/s [cf879bee4e97] {src=node.freeclashnode.com}
   - 🇺🇸US_146|729KB/s|R002-260618 [cfc8a4e1f4af] {src=node.freeclashnode.com}
@@ -39465,7 +39083,6 @@ proxy-groups:
   - 🇲🇽MX_6|720KB/s|R002-260618 [d602f1d4ef03] {src=node.freeclashnode.com}
   - 🇺🇸US_115|756KB/s|P002-260618 [d6053f38ebec] {src=node.freeclashnode.com}
   - 🇷🇴RO_28|1.5MB/s|R002-260618 [d639d2bb1dd5] {src=node.freeclashnode.com}
-  - 🇬🇧GB_58|879KB/s|M003-260806 [d63ca8511feb] {src=node.freeclashnode.com}
   - 🇰🇷KR_43|175KB/s|B007-260618 [d64b2f750514] {src=node.freeclashnode.com}
   - 🇫🇷FR_393|1.3MB/s|M003-260806 [d6519890557f] {src=node.freeclashnode.com}
   - 🇺🇸US_130|776KB/s|K001-260618 [d6728d75866d] {src=node.freeclashnode.com}
@@ -39518,7 +39135,6 @@ proxy-groups:
   - 🇷🇴RO_17|1.4MB/s|P002-260618 [db7fe7644734] {src=node.freeclashnode.com}
   - 🇫🇷FR_153|1.4MB/s|M003-260806 [db992a3db76e] {src=node.freeclashnode.com}
   - 🇳🇱NL_176|7.8MB/s|T001-260618 [dbae37599e55] {src=node.freeclashnode.com}
-  - 🇬🇧GB_67|739KB/s|M003-260806 [dbdfd37eabc5] {src=node.freeclashnode.com}
   - 🇺🇦UA_1|417KB/s|M003-260806 [dbe4277c5798] {src=node.freeclashnode.com}
   - 🇷🇴RO_74|1.8MB/s|R002-260618 [dbe7c75b0ed4] {src=node.freeclashnode.com}
   - 🇩🇪DE_124|473KB/s|S004-260618 [dc1085168ba7] {src=node.freeclashnode.com}
@@ -39554,6 +39170,7 @@ proxy-groups:
   - 🇺🇸US_56|1.3MB/s|B007-260618 [e01ed6886a32] {src=node.freeclashnode.com}
   - 🇺🇸US_306|476KB/s|B007-260618 [e0202ca673f2] {src=node.freeclashnode.com}
   - 🇯🇵JP_66|360KB/s|M003-260806 [e04e407767c0] {src=node.freeclashnode.com}
+  - 🇫🇮FI_5|1.3MB/s|P002-260618 [e05ffa996447] {src=node.freeclashnode.com}
   - 🇳🇱NL_31|3.1MB/s|A004-260618 [e061c952eee0] {src=node.freeclashnode.com}
   - 🇦🇪AE_2|130KB/s|T001-260618 [e07a1cf06dca] {src=node.freeclashnode.com}
   - 🇺🇸US_152|760KB/s|R002-260618 [e0f37ee6b8b8] {src=node.freeclashnode.com}
@@ -39573,6 +39190,7 @@ proxy-groups:
   - 🇷🇴RO_67|1.7MB/s|R002-260618 [e24efac8b6e9] {src=node.freeclashnode.com}
   - 🇫🇷FR_310|3.2MB/s|M003-260806 [e26d91b2834a] {src=node.freeclashnode.com}
   - 🇺🇸US_565|1012KB/s|M003-260806 [e2db2d0b3580] {src=node.freeclashnode.com}
+  - 🇫🇮FI_9|1.7MB/s|A004-260618 [e33c913c69d0] {src=node.freeclashnode.com}
   - 🇳🇱NL_78|4.3MB/s|K001-260618 [e33fb6223bc5] {src=node.freeclashnode.com}
   - 🇳🇱NL_42|520KB/s|K001-260618 [e3405c0a6209] {src=node.freeclashnode.com}
   - 🇱🇹LT_6|884KB/s|A004-260618 [e34defeaf364] {src=node.freeclashnode.com}
@@ -39586,7 +39204,6 @@ proxy-groups:
   - 🇺🇸US_120|767KB/s|R002-260618 [e54a58212ca7] {src=node.freeclashnode.com}
   - 🇲🇽MX_2|440KB/s|P002-260618 [e54cbc977cc8] {src=node.freeclashnode.com}
   - 🇫🇷FR_282|585KB/s|M003-260806 [e58467524037] {src=node.freeclashnode.com}
-  - 🇬🇧GB_41|1.0MB/s|M003-260806 [e5c582a09cd4] {src=node.freeclashnode.com}
   - 🇺🇸US_55|1.7MB/s|A004-260618 [e5c8993d6cd9] {src=node.freeclashnode.com}
   - 🇫🇷FR_50|1.6MB/s|R002-260618 [e5d47e171534] {src=node.freeclashnode.com}
   - 🇯🇵JP_10|498KB/s|P002-260618 [e5efa8f7a2fb] {src=node.freeclashnode.com}
@@ -39676,7 +39293,6 @@ proxy-groups:
   - 🇩🇪DE_81|1.2MB/s|B007-260618 [f178bdfef244] {src=node.freeclashnode.com}
   - 🇺🇸US_395|424KB/s|R002-260618 [f1932fd78ef6] {src=node.freeclashnode.com}
   - 🇳🇱NL_16|7.3MB/s|A003-260618 [f1a3aba91519] {src=node.freeclashnode.com}
-  - 🇵🇱PL_35|2.6MB/s|M003-260806 [f1d9e4bd8d44] {src=node.freeclashnode.com}
   - 🇪🇸ES_6|2.0MB/s|M001-260618 [f1e39bb8869c] {src=node.freeclashnode.com}
   - 🇧🇬BG_2|2.7MB/s|A004-260618 [f20277a33d0a] {src=node.freeclashnode.com}
   - 🇭🇰HK_98|650KB/s|A001-260618 [f202a695544a] {src=node.freeclashnode.com}
@@ -39745,7 +39361,6 @@ proxy-groups:
   - 🇫🇷FR_55|3.7MB/s|A004-260618 [f9a3d68fb084] {src=node.freeclashnode.com}
   - 🇺🇸US_465|110KB/s|R002-260618 [f9ebf4bb49d2] {src=node.freeclashnode.com}
   - 🇳🇱NL_244|3.8MB/s|R002-260618 [fa52015dee35] {src=node.freeclashnode.com}
-  - 🇳🇱NL_137|739KB/s|R002-260618 [fa57876993ca] {src=node.freeclashnode.com}
   - 🇳🇱NL_74|2.1MB/s [faaf59d2e35f] {src=chengaopan/AutoMergePublicNodes|node.freeclashnode.com|peasoft/NoMoreWalls}
   - 🇩🇪DE_95|1.3MB/s [fb134a6a24ea] {src=node.freeclashnode.com}
   - 🇫🇷FR_10|1.0MB/s|K001-260618 [fb2a86c79033] {src=node.freeclashnode.com}
@@ -39775,7 +39390,6 @@ proxy-groups:
   - 🇯🇵JP_37|491KB/s|T001-260618 [fd21367bf3d6] {src=node.freeclashnode.com}
   - 🇧🇾BY_2|955KB/s|A004-260618 [fd8792080bdf] {src=node.freeclashnode.com}
   - 🇫🇷FR_37|3.8MB/s|M003-260806 [fd8968347ef6] {src=node.freeclashnode.com}
-  - 🇬🇧GB_65|606KB/s|M003-260806 [fdb8af4fe414] {src=node.freeclashnode.com}
   - 🇫🇷FR_192|2.7MB/s|M003-260806 [fde708e92903] {src=node.freeclashnode.com}
   - 🇳🇱NL_193|600KB/s|P002-260618 [fdfaed0d529a] {src=node.freeclashnode.com}
   - 🇩🇪DE_53|5.9MB/s [fe00298482c1] {src=node.freeclashnode.com}
@@ -39787,7 +39401,6 @@ proxy-groups:
   - 🇫🇷FR_385|4.2MB/s|B007-260618 [fe82a167ca60] {src=node.freeclashnode.com}
   - 🇩🇪DE_91|1.2MB/s|F003-260618 [fe8fe33528ad] {src=node.freeclashnode.com}
   - 🇫🇷FR_255|1.2MB/s|M003-260806 [febb7a4cea1f] {src=node.freeclashnode.com}
-  - 🇬🇧GB_69|665KB/s|M003-260806 [fece940a9c53] {src=node.freeclashnode.com}
   - 🇳🇱NL_7|4.7MB/s|A003-260618 [fee053c08ec7] {src=node.freeclashnode.com}
   - 🇫🇷FR_70|2.6MB/s|M003-260806 [ff2cf2ef62e6] {src=node.freeclashnode.com}
   - 🇩🇪DE_47|1.6MB/s|R002-260618 [ff2fb2f0667e] {src=node.freeclashnode.com}
@@ -39893,6 +39506,7 @@ proxy-groups:
   - '🇱🇻[www.v2nodes.com] vless-LV-1... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇳🇱[www.v2nodes.com] vless-NL-1... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇳🇱[www.v2nodes.com] vless-NL-1... #4 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
+  - 🇵🇱 波兰 | POL 2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇵🇱[www.v2nodes.com] vless-PL-1... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇷🇺[www.v2nodes.com] vless-RU-1... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇷🇺[www.v2nodes.com] vless-RU-1... #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
@@ -39948,7 +39562,6 @@ proxy-groups:
   - 🇬🇧[www.v2nodes.com] ss-GB-8004... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇭🇰[www.v2nodes.com] ss-HK-1624... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇭🇰[www.v2nodes.com] ss-HK-1621... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  - '🏳[www.v2nodes.com] ss- #6 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇮🇹[www.v2nodes.com] ss-IT-1597... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇯🇵[www.v2nodes.com] ss-JP-5141... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇯🇵[www.v2nodes.com] ss-JP-1291... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
@@ -39988,7 +39601,9 @@ proxy-groups:
   - '🇳🇱[www.v2nodes.com] trojan-NL-... #3 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇳🇱[www.v2nodes.com] trojan-NL-... #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇭🇰HK_1|2.7MB/s {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
+  - 🇹🇼 台湾2|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇹🇼 🇨🇳 台湾 | TWN {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
+  - 🇹🇼 台湾|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇩🇪DE_4|1.7MB/s {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - BR_speednode_0002 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - US_speednode_0027 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
@@ -39998,7 +39613,6 @@ proxy-groups:
   - GB_speednode_0008 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - NL_speednode_0014 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - NL_speednode_0021 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  - NN_speednode_0023 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇺🇸US_2|1.1MB/s {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇺🇸US_3|2.0MB/s {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇺🇸US_4|3.2MB/s {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
@@ -40052,6 +39666,7 @@ proxy-groups:
   - '🇩🇪 德国 | DEU #4 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇩🇪 德国 | DEU #6 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇩🇪 德国 | DEU #11 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
+  - '🇵🇱 波兰 | POL #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇷🇺 俄罗斯 | RUS #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇷🇺 俄罗斯 | RUS #3 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇷🇺 俄罗斯 | RUS #5 {src=chengaopan/AutoMergePublicNodes}'
@@ -40087,8 +39702,10 @@ proxy-groups:
   url: http://www.apple.com/library/test/success.html
   tolerance: 50
   proxies:
+  - 🇹🇼TW台湾丨yoyapai.com {src=node.freeclashnode.com}
   - 🇭🇰HK香港丨yoyapai.com {src=node.freeclashnode.com}
   - 🇭🇰HK香港丨yoyapai.com (2) {src=node.freeclashnode.com}
+  - 🇹🇼TW台湾丨yoyapai.com (2) {src=node.freeclashnode.com}
   - ❓未知丨yoyapai.com {src=node.freeclashnode.com}
   - ❓未知丨yoyapai.com (2) {src=node.freeclashnode.com}
   - 🇮🇹IT意大利丨yoyapai.com {src=node.freeclashnode.com}
@@ -40169,6 +39786,7 @@ proxy-groups:
   - 🇨🇦CA加拿大丨yoyapai.com (3) {src=node.freeclashnode.com}
   - 🇦🇪AE阿联酋丨yoyapai.com {src=node.freeclashnode.com}
   - ❓未知丨yoyapai.com (49) {src=node.freeclashnode.com}
+  - 🇰🇷KR韩国 {src=node.freeclashnode.com}
   - ❓未知丨yoyapai.com (51) {src=node.freeclashnode.com}
   - ❓未知丨yoyapai.com (52) {src=node.freeclashnode.com}
   - 🇭🇰HK香港丨yoyapai.com (10) {src=node.freeclashnode.com}
@@ -40340,7 +39958,6 @@ proxy-groups:
   - 🇺🇸US_269|1.3MB/s|M003-260806 [0f851a6a1744] {src=node.freeclashnode.com}
   - 🇬🇧GB_76|455KB/s|M003-260806 [0fa66ce75511] {src=node.freeclashnode.com}
   - 🇫🇷FR_160|749KB/s|M003-260806 [0fce1ce2341d] {src=node.freeclashnode.com}
-  - 🇺🇸US_478|753KB/s|A004-260618 [100cc4612099] {src=node.freeclashnode.com}
   - 🇸🇬SG_101|507KB/s|M003-260806 [101a3ce350fc] {src=node.freeclashnode.com}
   - 🇮🇹IT_16|2.2MB/s|C001-260618 [104fab993820] {src=node.freeclashnode.com}
   - 🇨🇦CA_20|591KB/s|A004-260618 [10726e1af58a] {src=node.freeclashnode.com}
@@ -40367,6 +39984,7 @@ proxy-groups:
   - 🇦🇹AT_1|261KB/s|M003-260806 [12510f5c520a] {src=node.freeclashnode.com}
   - 🇺🇸US_488|139KB/s|A004-260618 [1296da4865bb] {src=node.freeclashnode.com}
   - 🇭🇰HK_54|88KB/s|R002-260618 [132af03e1e90] {src=node.freeclashnode.com}
+  - 🇯🇵JP_17|350KB/s|S004-260618 [134e79930b40] {src=node.freeclashnode.com}
   - 🇵🇹PT_1|821KB/s|R002-260618 [1379b2c67a6d] {src=node.freeclashnode.com}
   - 🇫🇷FR_129|1.0MB/s|F003-260618 [138575740067] {src=node.freeclashnode.com}
   - 🇮🇪IE_1|1.1MB/s|P002-260618 [13f549ce226d] {src=node.freeclashnode.com}
@@ -40382,7 +40000,6 @@ proxy-groups:
   - 🇯🇵JP_78|566KB/s|P002-260618 [157f64b4568e] {src=node.freeclashnode.com}
   - 🇧🇬BG_4|2.7MB/s|A004-260618 [158ce6b774cf] {src=node.freeclashnode.com}
   - 🇸🇬SG_71|380KB/s|F003-260618 [15c0569d710d] {src=node.freeclashnode.com}
-  - 🇬🇧GB_70|624KB/s|M003-260806 [160234e19001] {src=node.freeclashnode.com}
   - 🇭🇷HR_2|1.1MB/s|R002-260618 [1616bd87aa96] {src=node.freeclashnode.com}
   - 🇫🇷FR_212|742KB/s|M003-260806 [16204af4fa08] {src=node.freeclashnode.com}
   - 🇫🇷FR_118|476KB/s|M003-260806 [164ab767de0f] {src=node.freeclashnode.com}
@@ -40622,6 +40239,7 @@ proxy-groups:
   - 🇺🇸US_3|965KB/s|C002-260622 [36581dfe601e] {src=node.freeclashnode.com}
   - 🇫🇷FR_78|2.8MB/s|M003-260806 [36c755082643] {src=node.freeclashnode.com}
   - 🇫🇷FR_149|665KB/s|T001-260618 [3703e0419889] {src=node.freeclashnode.com}
+  - 🇩🇪DE_138|1.2MB/s|M003-260806 [37128866b6d2] {src=node.freeclashnode.com}
   - 🇦🇺AU_4|441KB/s|R002-260618 [3753e49bab80] {src=node.freeclashnode.com}
   - 🇨🇦CA_26|1.2MB/s|A004-260618 [3770023c3c83] {src=node.freeclashnode.com}
   - 🇳🇱NL_120|3.1MB/s|K001-260618 [378b1d5ed2ba] {src=node.freeclashnode.com}
@@ -40762,7 +40380,6 @@ proxy-groups:
   - 🇺🇸US_596|636KB/s|F003-260618 [4abcf940f085] {src=node.freeclashnode.com}
   - 🇷🇴RO_83|1.9MB/s|P002-260618 [4ac2e14c271d] {src=node.freeclashnode.com}
   - 🇺🇸US_143|801KB/s|R002-260618 [4ac5d05f7655] {src=node.freeclashnode.com}
-  - 🇬🇧GB_62|1.3MB/s|M003-260806 [4ac907e7cac7] {src=node.freeclashnode.com}
   - 🇫🇷FR_351|675KB/s|C002-260622 [4ada53905b95] {src=node.freeclashnode.com}
   - 🇸🇬SG_66|443KB/s|A004-260618 [4af08605dda7] {src=node.freeclashnode.com}
   - 🇫🇷FR_76|4.7MB/s|P002-260618 [4b14f18b47a8] {src=node.freeclashnode.com}
@@ -40873,6 +40490,7 @@ proxy-groups:
   - 🇫🇷FR_150|705KB/s|B007-260618 [5986e2ee48df] {src=node.freeclashnode.com}
   - 🇺🇸US_105|730KB/s|R002-260618 [598978da4bbc] {src=node.freeclashnode.com}
   - 🇫🇷FR_176|1.3MB/s|S001-260618 [598996a3b486] {src=node.freeclashnode.com}
+  - 🇮🇹IT_10|2.1MB/s|A004-260618 [59c0745f7204] {src=node.freeclashnode.com}
   - 🇯🇵JP_13|606KB/s|A001-260618 [59de9e59ba13] {src=node.freeclashnode.com}
   - 🇫🇷FR_162|1.1MB/s|M003-260806 [5a0095e09ee8] {src=node.freeclashnode.com}
   - 🇮🇪IE_8|1.3MB/s|R002-260618 [5a0dd59f90fc] {src=node.freeclashnode.com}
@@ -40910,7 +40528,6 @@ proxy-groups:
   - 🇨🇾CY_2|924KB/s [5ebe56d899e9] {src=node.freeclashnode.com}
   - 🇭🇰HK_92|554KB/s|M003-260806 [5f05ff82d7d2] {src=node.freeclashnode.com}
   - 🇳🇱NL_238|3.0MB/s|R002-260618 [5f1b580df16b] {src=node.freeclashnode.com}
-  - 🇬🇧GB_57|719KB/s|M003-260806 [5f58a1b51a9a] {src=node.freeclashnode.com}
   - 🇺🇸US_359|217KB/s|R002-260618 [5f8596a8538f] {src=node.freeclashnode.com}
   - 🇺🇸US_468|292KB/s|R002-260618 [5f9e954fe312] {src=node.freeclashnode.com}
   - 🇯🇵JP_51|348KB/s|M003-260806 [5fed27136f6e] {src=node.freeclashnode.com}
@@ -40927,7 +40544,6 @@ proxy-groups:
   - 🇷🇴RO_63|1.6MB/s|R002-260618 [61c144b57058] {src=node.freeclashnode.com}
   - 🇮🇹IT_24|537KB/s|P002-260618 [61c922c43804] {src=node.freeclashnode.com}
   - 🇺🇸US_515|263KB/s|M003-260806 [61d1fc0fd982] {src=node.freeclashnode.com}
-  - 🇺🇸US_278|561KB/s|M002-260618 [61d455c00f0f] {src=node.freeclashnode.com}
   - 🇸🇬SG_28|689KB/s [61dec4b6ad88] {src=node.freeclashnode.com}
   - 🇸🇬SG_58|489KB/s|M003-260806 [61e8f01e865b] {src=node.freeclashnode.com}
   - 🇺🇸US_456|1.1MB/s|C002-260622 [6239548b0627] {src=node.freeclashnode.com}
@@ -40938,7 +40554,6 @@ proxy-groups:
   - 🇰🇷KR_44|476KB/s|M002-260618 [62beea3b6fba] {src=node.freeclashnode.com}
   - 🇩🇪DE_43|627KB/s|R002-260618 [62cee87d127c] {src=node.freeclashnode.com}
   - 🇫🇷FR_58|654KB/s|M003-260806 [62e47451ba26] {src=node.freeclashnode.com}
-  - 🇬🇧GB_53|1.2MB/s|F003-260618 [62ec414c6ec4] {src=node.freeclashnode.com}
   - 🇨🇦CA_11|1.6MB/s|M002-260618 [633645a129c2] {src=node.freeclashnode.com}
   - 🇺🇸US_483|883KB/s|M003-260806 [6364b2c615d5] {src=node.freeclashnode.com}
   - 🇫🇷FR_154|1.4MB/s|M003-260806 [63666afeb1ba] {src=node.freeclashnode.com}
@@ -41113,7 +40728,6 @@ proxy-groups:
   - 🇵🇱PL_11|2.9MB/s|A004-260618 [78c3eb1ab288] {src=node.freeclashnode.com}
   - 🇷🇴RO_8|1.3MB/s [78cf50768e4f] {src=node.freeclashnode.com}
   - 🇺🇸US_474|87KB/s|R002-260618 [793850fdf18c] {src=node.freeclashnode.com}
-  - 🇬🇧GB_59|1.1MB/s|M003-260806 [793a3129c99f] {src=node.freeclashnode.com}
   - 🇮🇱IL_3|1.5MB/s [7954caa808ec] {src=node.freeclashnode.com}
   - 🇨🇦CA_10|1.6MB/s|C002-260622 [7978d21db4ff] {src=node.freeclashnode.com}
   - 🇩🇪DE_2|1.4MB/s|R002-260618 [797bb01a95ab] {src=node.freeclashnode.com}
@@ -41124,7 +40738,6 @@ proxy-groups:
   - 🇲🇽MX_7|614KB/s|R002-260618 [7a1e93a0ef85] {src=node.freeclashnode.com}
   - 🇫🇷FR_226|1.1MB/s|S004-260618 [7a5197100dab] {src=node.freeclashnode.com}
   - 🇫🇷FR_168|1.3MB/s|T001-260618 [7a71ef06725b] {src=node.freeclashnode.com}
-  - 🇬🇧GB_42|1.1MB/s|M003-260806 [7a771e8841e5] {src=node.freeclashnode.com}
   - 🇸🇬SG_67|430KB/s|F003-260618 [7a8b18436b08] {src=node.freeclashnode.com}
   - 🇯🇵JP_67|328KB/s|M003-260806 [7ab16982e039] {src=node.freeclashnode.com}
   - 🇹🇭TH_19|257KB/s|M003-260806 [7abe3bd68f42] {src=node.freeclashnode.com}
@@ -41146,9 +40759,11 @@ proxy-groups:
   - 🇨🇭CH_13|2.5MB/s|M003-260806 [7d69770a2148] {src=node.freeclashnode.com}
   - 🇺🇸US_430|817KB/s|M003-260806 [7d6eb581864e] {src=node.freeclashnode.com}
   - 🇺🇸US_431|243KB/s|R002-260618 [7d81f74f9a2f] {src=node.freeclashnode.com}
+  - 🇸🇬SG_115|589KB/s|A001-260618 [7db89cfcf3b2] {src=node.freeclashnode.com}
   - 🇺🇸US_267|1.4MB/s|A004-260618 [7dbbd240064f] {src=node.freeclashnode.com}
   - 🇯🇵JP_39|338KB/s|M003-260806 [7ded466b5471] {src=node.freeclashnode.com}
   - 🇳🇱NL_34|8.3MB/s|A004-260618 [7e64756eef68] {src=node.freeclashnode.com}
+  - 🇸🇬SG_33|171KB/s|R002-260618 [7e6a15927292] {src=node.freeclashnode.com}
   - 🇭🇰HK_103|554KB/s [7e918c3248cf] {src=node.freeclashnode.com}
   - 🇭🇰HK_94|208KB/s|C001-260618 [7ea9ee7c0302] {src=node.freeclashnode.com}
   - 🇬🇧GB_4|5.2MB/s|A004-260618 [7ec4db56ed2f] {src=node.freeclashnode.com}
@@ -41172,14 +40787,12 @@ proxy-groups:
   - 🇺🇸US_497|535KB/s|A004-260618 [811c215a4f53] {src=node.freeclashnode.com}
   - 🇷🇴RO_15|1.1MB/s|P002-260618 [8141b07637e3] {src=node.freeclashnode.com}
   - 🇩🇪DE_10|1.2MB/s|S004-260618 [8160cd5103b4] {src=node.freeclashnode.com}
-  - 🇬🇧GB_66|1.1MB/s|M003-260806 [816cf6831c85] {src=node.freeclashnode.com}
   - 🇱🇻LV_4|1.9MB/s|R002-260618 [818b03a8a270] {src=node.freeclashnode.com}
   - 🇫🇷FR_97|1.2MB/s|C002-260622 [81bf1f62f7bd] {src=node.freeclashnode.com}
   - 🇺🇸US_300|1.4MB/s|M003-260806 [81ce358bf8a5] {src=node.freeclashnode.com}
   - 🇫🇷FR_173|4.4MB/s|S004-260618 [81d4ee663566] {src=node.freeclashnode.com}
   - 🇺🇸US_320|1.1MB/s|K001-260618 [81f35f7cd366] {src=node.freeclashnode.com}
   - 🇫🇷FR_137|1.2MB/s|M003-260806 [820a1aacf69d] {src=node.freeclashnode.com}
-  - 🇩🇪DE_171|1.2MB/s|M003-260806 [822de6d330e0] {src=node.freeclashnode.com}
   - 🇳🇱NL_232|1.5MB/s|R002-260618 [8283f01b7654] {src=node.freeclashnode.com}
   - 🇫🇮FI_23|1.5MB/s|B007-260618 [82851b725edc] {src=node.freeclashnode.com}
   - 🇺🇸US_238|753KB/s|R002-260618 [82a1098fb882] {src=node.freeclashnode.com}
@@ -41217,7 +40830,6 @@ proxy-groups:
   - 🇺🇸US_328|230KB/s|R002-260618 [873df955e6ca] {src=node.freeclashnode.com}
   - 🇺🇸US_298|1009KB/s|M003-260806 [8741a1f6093f] {src=node.freeclashnode.com}
   - 🇫🇷FR_174|1.1MB/s|B007-260618 [8749c3b710fe] {src=node.freeclashnode.com}
-  - 🇹🇭TH_6|413KB/s|R002-260618 [875ea96a51cf] {src=node.freeclashnode.com}
   - 🇪🇸ES_25|2.1MB/s|M003-260806 [8779fec6bd9c] {src=node.freeclashnode.com}
   - 🇷🇴RO_32|1.7MB/s|R002-260618 [87903a17917b] {src=node.freeclashnode.com}
   - 🇸🇬SG_48|676KB/s|P002-260618 [87ccafdbad5e] {src=node.freeclashnode.com}
@@ -41236,6 +40848,7 @@ proxy-groups:
   - 🇸🇬SG_14|243KB/s|R002-260618 [89790aba7d69] {src=node.freeclashnode.com}
   - 🇱🇹LT_7|1.6MB/s|K001-260618 [897aab3ca454] {src=node.freeclashnode.com}
   - 🇯🇵JP_65|366KB/s|M003-260806 [898d067feb41] {src=node.freeclashnode.com}
+  - 🇯🇵JP_9|95KB/s|S004-260618 [89b8b85c813f] {src=node.freeclashnode.com}
   - 🇺🇸US_589|1.7MB/s|M003-260806 [89be5d56ad2d] {src=node.freeclashnode.com}
   - 🇷🇴RO_51|1011KB/s|R002-260618 [89c9a614ae47] {src=node.freeclashnode.com}
   - 🇩🇪DE_118|674KB/s|S004-260618 [89f62976421b] {src=node.freeclashnode.com}
@@ -41315,7 +40928,6 @@ proxy-groups:
   - 🇧🇾BY_5|828KB/s|P002-260618 [944f0e8251a7] {src=node.freeclashnode.com}
   - 🇧🇬BG_6|2.7MB/s|A004-260618 [947bcc18d420] {src=node.freeclashnode.com}
   - 🇮🇪IE_2|3.9MB/s|K001-260618 [9484e3e833d4] {src=node.freeclashnode.com}
-  - 🇺🇸US_390|701KB/s|R002-260618 [94e0f1abefe1] {src=node.freeclashnode.com}
   - 🇫🇷FR_96|919KB/s|C002-260622 [94f51bd4dd83] {src=node.freeclashnode.com}
   - 🇨🇭CH_26|1.5MB/s|M003-260806 [954dbeee79e5] {src=node.freeclashnode.com}
   - 🇷🇴RO_61|2.0MB/s|R002-260618 [955230628083] {src=node.freeclashnode.com}
@@ -41345,6 +40957,7 @@ proxy-groups:
   - 🇺🇸US_594|722KB/s|F003-260618 [97e75607fbf4] {src=node.freeclashnode.com}
   - 🇧🇷BR_8|515KB/s|F003-260618 [981216f8cd0d] {src=node.freeclashnode.com}
   - 🇫🇷FR_163|1.2MB/s|M003-260806 [981cad8ac81d] {src=node.freeclashnode.com}
+  - 🇺🇸US_411|222KB/s|R002-260618 [9862f21df803] {src=node.freeclashnode.com}
   - 🇫🇷FR_232|1.2MB/s|M003-260806 [98691a6901f0] {src=node.freeclashnode.com}
   - 🇸🇬SG_31|836KB/s|M003-260806 [986b598b5aeb] {src=node.freeclashnode.com}
   - 🇮🇩ID_5|562KB/s|R002-260618 [98ad7829bea3] {src=node.freeclashnode.com}
@@ -41371,9 +40984,7 @@ proxy-groups:
   - 🇫🇷FR_263|3.1MB/s|M003-260806 [9c631ddc5b8f] {src=node.freeclashnode.com}
   - 🇬🇧GB_47|911KB/s|F003-260618 [9c6338c88f11] {src=node.freeclashnode.com}
   - 🇩🇪DE_78|1.1MB/s|M002-260618 [9c715522ec68] {src=node.freeclashnode.com}
-  - 🇬🇧GB_60|584KB/s|M003-260806 [9c774a280395] {src=node.freeclashnode.com}
   - 🇨🇭CH_15|4.5MB/s|M003-260806 [9c9111fcd0b5] {src=node.freeclashnode.com}
-  - 🇳🇱NL_297|379KB/s|F003-260618 [9c97b037b9db] {src=node.freeclashnode.com}
   - 🇫🇷FR_121|892KB/s|M003-260806 [9c9eb11d04e3] {src=node.freeclashnode.com}
   - 🇫🇷FR_300|725KB/s|B007-260618 [9cf1f395592f] {src=node.freeclashnode.com}
   - 🇫🇷FR_89|668KB/s|M003-260806 [9d1a5a93f275] {src=node.freeclashnode.com}
@@ -41401,7 +41012,6 @@ proxy-groups:
   - 🇬🇧GB_64|1.4MB/s|M003-260806 [9f25a614f904] {src=node.freeclashnode.com}
   - 🇫🇷FR_278|614KB/s|M003-260806 [9f3bfb21d34a] {src=node.freeclashnode.com}
   - 🇨🇦CA_31|686KB/s|K001-260618 [9f45414d3346] {src=node.freeclashnode.com}
-  - 🇬🇧GB_63|878KB/s|M003-260806 [9f5312c05cb3] {src=node.freeclashnode.com}
   - 🇸🇬SG_45|897KB/s|A004-260618 [9fe74a86c27a] {src=node.freeclashnode.com}
   - 🇩🇪DE_30|3.7MB/s|P002-260618 [a01dd6dcc5e0] {src=node.freeclashnode.com}
   - 🇬🇧GB_20|1.1MB/s|R002-260618 [a03346f0f0a7] {src=node.freeclashnode.com}
@@ -41427,7 +41037,6 @@ proxy-groups:
   - 🇫🇷FR_345|3.7MB/s|M003-260806 [a26b01ae3d5a] {src=node.freeclashnode.com}
   - 🇺🇸US_563|1.6MB/s|S004-260618 [a2b50afe2a9e] {src=node.freeclashnode.com}
   - 🇷🇴RO_19|1.5MB/s|R002-260618 [a322bc46b8c1] {src=node.freeclashnode.com}
-  - 🇺🇸US_426|670KB/s|R002-260618 [a3342904b8ad] {src=node.freeclashnode.com}
   - 🇩🇰DK_2|1.8MB/s|A003-260618 [a34e323e0898] {src=node.freeclashnode.com}
   - 🇫🇷FR_123|576KB/s|C002-260622 [a37c3136b0ed] {src=node.freeclashnode.com}
   - 🇭🇰HK_75|305KB/s|P002-260618 [a3de63191023] {src=node.freeclashnode.com}
@@ -41496,7 +41105,6 @@ proxy-groups:
   - 🇺🇸US_520|319KB/s|M003-260806 [ae8cbf56707f] {src=node.freeclashnode.com}
   - 🇷🇴RO_81|1.3MB/s|R002-260618 [aeb681b279e6] {src=node.freeclashnode.com}
   - 🇳🇱NL_87|6.1MB/s|R002-260618 [aee8d229a5b3] {src=node.freeclashnode.com}
-  - 🇬🇧GB_52|1.3MB/s|F003-260618 [af339b19df98] {src=node.freeclashnode.com}
   - 🇫🇷FR_52|780KB/s|K001-260618 [af44a4a293e5] {src=node.freeclashnode.com}
   - 🇸🇪SE_13|111KB/s|P002-260618 [af4fade4493b] {src=node.freeclashnode.com}
   - 🇳🇱NL_245|744KB/s|M002-260618 [af6a45dd96d6] {src=node.freeclashnode.com}
@@ -41590,15 +41198,12 @@ proxy-groups:
   - 🇩🇪DE_76|1.2MB/s|R002-260618 [bb9e9c40f3de] {src=node.freeclashnode.com}
   - 🇩🇪DE_72|937KB/s|M003-260806 [bba4f0146373] {src=node.freeclashnode.com}
   - 🇺🇸US_475|199KB/s|R002-260618 [bbd4ccc22867] {src=node.freeclashnode.com}
-  - 🇺🇸US_473|865KB/s|C002-260622 [bbf0a2dd23b3] {src=node.freeclashnode.com}
-  - 🇬🇧GB_72|543KB/s|M003-260806 [bbfea92e3fa3] {src=node.freeclashnode.com}
   - 🇩🇪DE_109|1.4MB/s|B004-260618 [bbff64686847] {src=node.freeclashnode.com}
   - 🇷🇴RO_70|1.7MB/s|G001-260618 [bc0c44411289] {src=node.freeclashnode.com}
   - 🇰🇷KR_36|513KB/s|M003-260806 [bc22538aad4f] {src=node.freeclashnode.com}
   - 🇩🇪DE_114|1.3MB/s|M003-260806 [bc62cf071d60] {src=node.freeclashnode.com}
   - 🇳🇱NL_121|4.6MB/s|R002-260618 [bcf20a2004d6] {src=node.freeclashnode.com}
   - 🇳🇱NL_39|3.5MB/s|P002-260618 [bcf3caa2aded] {src=node.freeclashnode.com}
-  - 🇬🇧GB_68|715KB/s|M003-260806 [bd09115e7b62] {src=node.freeclashnode.com}
   - 🇺🇸US_199|1.9MB/s|A004-260618 [bd1e79add0e4] {src=node.freeclashnode.com}
   - 🇫🇷FR_331|1.3MB/s|M003-260806 [bd421d7ca81b] {src=node.freeclashnode.com}
   - 🇩🇪DE_62|1.1MB/s|R002-260618 [bd90fe996d42] {src=node.freeclashnode.com}
@@ -41612,7 +41217,6 @@ proxy-groups:
   - 🇫🇷FR_208|1.7MB/s|B007-260618 [be00fe481823] {src=node.freeclashnode.com}
   - ❓Other_1|278KB/s|R002-260618 [be32b39e85c7] {src=node.freeclashnode.com}
   - 🇫🇷FR_33|98KB/s|R002-260618 [be42dcdcad27] {src=node.freeclashnode.com}
-  - 🇬🇧GB_71|715KB/s|M003-260806 [be5647238b8c] {src=node.freeclashnode.com}
   - 🇫🇷FR_126|1.2MB/s|M003-260806 [beb03a09d4ed] {src=node.freeclashnode.com}
   - 🇫🇮FI_11|787KB/s|B007-260618 [bec781bc4192] {src=node.freeclashnode.com}
   - 🇫🇷FR_184|1.6MB/s|M003-260806 [bef49708e48e] {src=node.freeclashnode.com}
@@ -41731,7 +41335,6 @@ proxy-groups:
   - 🇸🇬SG_127|714KB/s|B007-260618 [cf07e718237a] {src=node.freeclashnode.com}
   - 🇳🇱NL_4|5.3MB/s|R002-260618 [cf19808e163e] {src=node.freeclashnode.com}
   - 🇧🇬BG_8|945KB/s|R002-260618 [cf1ef5ac5124] {src=node.freeclashnode.com}
-  - 🇬🇧GB_54|1.0MB/s|M003-260806 [cf2238ac85fc] {src=node.freeclashnode.com}
   - 🇸🇬SG_129|533KB/s|A004-260618 [cf615d6d5631] {src=node.freeclashnode.com}
   - 🇺🇸US_86|814KB/s [cf879bee4e97] {src=node.freeclashnode.com}
   - 🇺🇸US_146|729KB/s|R002-260618 [cfc8a4e1f4af] {src=node.freeclashnode.com}
@@ -41772,7 +41375,6 @@ proxy-groups:
   - 🇲🇽MX_6|720KB/s|R002-260618 [d602f1d4ef03] {src=node.freeclashnode.com}
   - 🇺🇸US_115|756KB/s|P002-260618 [d6053f38ebec] {src=node.freeclashnode.com}
   - 🇷🇴RO_28|1.5MB/s|R002-260618 [d639d2bb1dd5] {src=node.freeclashnode.com}
-  - 🇬🇧GB_58|879KB/s|M003-260806 [d63ca8511feb] {src=node.freeclashnode.com}
   - 🇰🇷KR_43|175KB/s|B007-260618 [d64b2f750514] {src=node.freeclashnode.com}
   - 🇫🇷FR_393|1.3MB/s|M003-260806 [d6519890557f] {src=node.freeclashnode.com}
   - 🇺🇸US_130|776KB/s|K001-260618 [d6728d75866d] {src=node.freeclashnode.com}
@@ -41825,7 +41427,6 @@ proxy-groups:
   - 🇷🇴RO_17|1.4MB/s|P002-260618 [db7fe7644734] {src=node.freeclashnode.com}
   - 🇫🇷FR_153|1.4MB/s|M003-260806 [db992a3db76e] {src=node.freeclashnode.com}
   - 🇳🇱NL_176|7.8MB/s|T001-260618 [dbae37599e55] {src=node.freeclashnode.com}
-  - 🇬🇧GB_67|739KB/s|M003-260806 [dbdfd37eabc5] {src=node.freeclashnode.com}
   - 🇺🇦UA_1|417KB/s|M003-260806 [dbe4277c5798] {src=node.freeclashnode.com}
   - 🇷🇴RO_74|1.8MB/s|R002-260618 [dbe7c75b0ed4] {src=node.freeclashnode.com}
   - 🇩🇪DE_124|473KB/s|S004-260618 [dc1085168ba7] {src=node.freeclashnode.com}
@@ -41861,6 +41462,7 @@ proxy-groups:
   - 🇺🇸US_56|1.3MB/s|B007-260618 [e01ed6886a32] {src=node.freeclashnode.com}
   - 🇺🇸US_306|476KB/s|B007-260618 [e0202ca673f2] {src=node.freeclashnode.com}
   - 🇯🇵JP_66|360KB/s|M003-260806 [e04e407767c0] {src=node.freeclashnode.com}
+  - 🇫🇮FI_5|1.3MB/s|P002-260618 [e05ffa996447] {src=node.freeclashnode.com}
   - 🇳🇱NL_31|3.1MB/s|A004-260618 [e061c952eee0] {src=node.freeclashnode.com}
   - 🇦🇪AE_2|130KB/s|T001-260618 [e07a1cf06dca] {src=node.freeclashnode.com}
   - 🇺🇸US_152|760KB/s|R002-260618 [e0f37ee6b8b8] {src=node.freeclashnode.com}
@@ -41880,6 +41482,7 @@ proxy-groups:
   - 🇷🇴RO_67|1.7MB/s|R002-260618 [e24efac8b6e9] {src=node.freeclashnode.com}
   - 🇫🇷FR_310|3.2MB/s|M003-260806 [e26d91b2834a] {src=node.freeclashnode.com}
   - 🇺🇸US_565|1012KB/s|M003-260806 [e2db2d0b3580] {src=node.freeclashnode.com}
+  - 🇫🇮FI_9|1.7MB/s|A004-260618 [e33c913c69d0] {src=node.freeclashnode.com}
   - 🇳🇱NL_78|4.3MB/s|K001-260618 [e33fb6223bc5] {src=node.freeclashnode.com}
   - 🇳🇱NL_42|520KB/s|K001-260618 [e3405c0a6209] {src=node.freeclashnode.com}
   - 🇱🇹LT_6|884KB/s|A004-260618 [e34defeaf364] {src=node.freeclashnode.com}
@@ -41893,7 +41496,6 @@ proxy-groups:
   - 🇺🇸US_120|767KB/s|R002-260618 [e54a58212ca7] {src=node.freeclashnode.com}
   - 🇲🇽MX_2|440KB/s|P002-260618 [e54cbc977cc8] {src=node.freeclashnode.com}
   - 🇫🇷FR_282|585KB/s|M003-260806 [e58467524037] {src=node.freeclashnode.com}
-  - 🇬🇧GB_41|1.0MB/s|M003-260806 [e5c582a09cd4] {src=node.freeclashnode.com}
   - 🇺🇸US_55|1.7MB/s|A004-260618 [e5c8993d6cd9] {src=node.freeclashnode.com}
   - 🇫🇷FR_50|1.6MB/s|R002-260618 [e5d47e171534] {src=node.freeclashnode.com}
   - 🇯🇵JP_10|498KB/s|P002-260618 [e5efa8f7a2fb] {src=node.freeclashnode.com}
@@ -41983,7 +41585,6 @@ proxy-groups:
   - 🇩🇪DE_81|1.2MB/s|B007-260618 [f178bdfef244] {src=node.freeclashnode.com}
   - 🇺🇸US_395|424KB/s|R002-260618 [f1932fd78ef6] {src=node.freeclashnode.com}
   - 🇳🇱NL_16|7.3MB/s|A003-260618 [f1a3aba91519] {src=node.freeclashnode.com}
-  - 🇵🇱PL_35|2.6MB/s|M003-260806 [f1d9e4bd8d44] {src=node.freeclashnode.com}
   - 🇪🇸ES_6|2.0MB/s|M001-260618 [f1e39bb8869c] {src=node.freeclashnode.com}
   - 🇧🇬BG_2|2.7MB/s|A004-260618 [f20277a33d0a] {src=node.freeclashnode.com}
   - 🇭🇰HK_98|650KB/s|A001-260618 [f202a695544a] {src=node.freeclashnode.com}
@@ -42052,7 +41653,6 @@ proxy-groups:
   - 🇫🇷FR_55|3.7MB/s|A004-260618 [f9a3d68fb084] {src=node.freeclashnode.com}
   - 🇺🇸US_465|110KB/s|R002-260618 [f9ebf4bb49d2] {src=node.freeclashnode.com}
   - 🇳🇱NL_244|3.8MB/s|R002-260618 [fa52015dee35] {src=node.freeclashnode.com}
-  - 🇳🇱NL_137|739KB/s|R002-260618 [fa57876993ca] {src=node.freeclashnode.com}
   - 🇳🇱NL_74|2.1MB/s [faaf59d2e35f] {src=chengaopan/AutoMergePublicNodes|node.freeclashnode.com|peasoft/NoMoreWalls}
   - 🇩🇪DE_95|1.3MB/s [fb134a6a24ea] {src=node.freeclashnode.com}
   - 🇫🇷FR_10|1.0MB/s|K001-260618 [fb2a86c79033] {src=node.freeclashnode.com}
@@ -42082,7 +41682,6 @@ proxy-groups:
   - 🇯🇵JP_37|491KB/s|T001-260618 [fd21367bf3d6] {src=node.freeclashnode.com}
   - 🇧🇾BY_2|955KB/s|A004-260618 [fd8792080bdf] {src=node.freeclashnode.com}
   - 🇫🇷FR_37|3.8MB/s|M003-260806 [fd8968347ef6] {src=node.freeclashnode.com}
-  - 🇬🇧GB_65|606KB/s|M003-260806 [fdb8af4fe414] {src=node.freeclashnode.com}
   - 🇫🇷FR_192|2.7MB/s|M003-260806 [fde708e92903] {src=node.freeclashnode.com}
   - 🇳🇱NL_193|600KB/s|P002-260618 [fdfaed0d529a] {src=node.freeclashnode.com}
   - 🇩🇪DE_53|5.9MB/s [fe00298482c1] {src=node.freeclashnode.com}
@@ -42094,7 +41693,6 @@ proxy-groups:
   - 🇫🇷FR_385|4.2MB/s|B007-260618 [fe82a167ca60] {src=node.freeclashnode.com}
   - 🇩🇪DE_91|1.2MB/s|F003-260618 [fe8fe33528ad] {src=node.freeclashnode.com}
   - 🇫🇷FR_255|1.2MB/s|M003-260806 [febb7a4cea1f] {src=node.freeclashnode.com}
-  - 🇬🇧GB_69|665KB/s|M003-260806 [fece940a9c53] {src=node.freeclashnode.com}
   - 🇳🇱NL_7|4.7MB/s|A003-260618 [fee053c08ec7] {src=node.freeclashnode.com}
   - 🇫🇷FR_70|2.6MB/s|M003-260806 [ff2cf2ef62e6] {src=node.freeclashnode.com}
   - 🇩🇪DE_47|1.6MB/s|R002-260618 [ff2fb2f0667e] {src=node.freeclashnode.com}
@@ -42179,7 +41777,6 @@ proxy-groups:
   - 🇯🇵JP_16|417KB/s|P002-260618 [43c1eca10f42] {src=node.freeclashnode.com}
   - 🇷🇺RU_3|1.6MB/s|R002-260618 [48eeca537cae] {src=node.freeclashnode.com}
   - 🇫🇷FR_320|815KB/s|M003-260806 [4a93f4cae266] {src=node.freeclashnode.com}
-  - 🇬🇧GB_62|1.3MB/s|M003-260806 [4ac907e7cac7] {src=node.freeclashnode.com}
   - 🇫🇷FR_138|4.5MB/s|M003-260806 [4c3ddca66888] {src=node.freeclashnode.com}
   - 🇨🇦CA_22|586KB/s|R002-260618 [521d0072ceff] {src=node.freeclashnode.com}
   - 🇨🇦CA_35|257KB/s|M003-260806 [55bcedcbdd53] {src=node.freeclashnode.com}
@@ -42249,7 +41846,6 @@ proxy-groups:
   - 🇺🇸US_533|438KB/s|M003-260806 [cdec97e4fca6] {src=node.freeclashnode.com}
   - 🇺🇸US_347|324KB/s|R002-260618 [d009de3a35ca] {src=node.freeclashnode.com}
   - 🇨🇦CA_9|1.0MB/s|B007-260618 [d3142b0724b0] {src=node.freeclashnode.com}
-  - 🇬🇧GB_58|879KB/s|M003-260806 [d63ca8511feb] {src=node.freeclashnode.com}
   - 🇨🇦CA_28|643KB/s|P002-260618 [d74c861daa54] {src=node.freeclashnode.com}
   - 🇨🇦CA_30|797KB/s|R002-260618 [d7e68d88476d] {src=node.freeclashnode.com}
   - 🇨🇦CA_34|674KB/s|K001-260618 [d96644a2188f] {src=node.freeclashnode.com}
@@ -42262,7 +41858,6 @@ proxy-groups:
   - 🇬🇧GB_50|1.2MB/s|F003-260618 [f29ca95508a8] {src=node.freeclashnode.com}
   - 🇨🇦CA_5|1.5MB/s|C002-260622 [f49b109084ce] {src=node.freeclashnode.com}
   - 🇺🇸US_406|162KB/s|R002-260618 [f4caa26d30c3] {src=node.freeclashnode.com}
-  - 🇳🇱NL_137|739KB/s|R002-260618 [fa57876993ca] {src=node.freeclashnode.com}
   - 🇨🇦CA_19|299KB/s|B007-260618 [fc458e3dc081] {src=node.freeclashnode.com}
   - 🇹🇼TW_47|306KB/s|F003-260618 [fcb86b8774ca] {src=node.freeclashnode.com}
   - 🇫🇷FR_385|4.2MB/s|B007-260618 [fe82a167ca60] {src=node.freeclashnode.com}
@@ -42386,6 +41981,7 @@ proxy-groups:
   - '🇱🇻[www.v2nodes.com] vless-LV-1... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇳🇱[www.v2nodes.com] vless-NL-1... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇳🇱[www.v2nodes.com] vless-NL-1... #4 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
+  - 🇵🇱 波兰 | POL 2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇵🇱[www.v2nodes.com] vless-PL-1... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇷🇺[www.v2nodes.com] vless-RU-1... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇷🇺[www.v2nodes.com] vless-RU-1... #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
@@ -42441,7 +42037,6 @@ proxy-groups:
   - 🇬🇧[www.v2nodes.com] ss-GB-8004... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇭🇰[www.v2nodes.com] ss-HK-1624... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇭🇰[www.v2nodes.com] ss-HK-1621... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  - '🏳[www.v2nodes.com] ss- #6 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇮🇹[www.v2nodes.com] ss-IT-1597... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇯🇵[www.v2nodes.com] ss-JP-5141... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇯🇵[www.v2nodes.com] ss-JP-1291... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
@@ -42481,7 +42076,9 @@ proxy-groups:
   - '🇳🇱[www.v2nodes.com] trojan-NL-... #3 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇳🇱[www.v2nodes.com] trojan-NL-... #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇭🇰HK_1|2.7MB/s {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
+  - 🇹🇼 台湾2|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇹🇼 🇨🇳 台湾 | TWN {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
+  - 🇹🇼 台湾|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇩🇪DE_4|1.7MB/s {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - BR_speednode_0002 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - US_speednode_0027 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
@@ -42491,7 +42088,6 @@ proxy-groups:
   - GB_speednode_0008 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - NL_speednode_0014 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - NL_speednode_0021 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  - NN_speednode_0023 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇺🇸US_2|1.1MB/s {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇺🇸US_3|2.0MB/s {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇺🇸US_4|3.2MB/s {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
@@ -42545,6 +42141,7 @@ proxy-groups:
   - '🇩🇪 德国 | DEU #4 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇩🇪 德国 | DEU #6 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇩🇪 德国 | DEU #11 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
+  - '🇵🇱 波兰 | POL #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇷🇺 俄罗斯 | RUS #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇷🇺 俄罗斯 | RUS #3 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇷🇺 俄罗斯 | RUS #5 {src=chengaopan/AutoMergePublicNodes}'
