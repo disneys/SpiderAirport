@@ -1,10 +1,10 @@
-# generated_at: 2026-12-06T23:30:48+08:00
+# generated_at: 2026-12-06T23:40:46+08:00
 # source_file: embedded_sources
 # reference_date: 2026-12-06
 # effective_date: 2026-12-06
 # rules_source: https://raw.githubusercontent.com/disneys/Mihomo-Dynamic-Overseer/refs/heads/main/main.js
 # rules_mode: remote-main-js-executed
-# success_sources: clashnodev2ray.github.io 153/197 200, clashmetagithub.github.io -/- -, freev2rayclash.github.io -/- -, stashgithub.github.io -/- -, windowsclashnode.github.io -/- -, clashnode.github.io -/- -, clashvergerev.github.io -/- -, clash-verge.github.io -/- -, vlessgithub.github.io -/- -, node.freeclashnode.com 304/515 200, yoyapai.com 0/0 404, mibei77.com 0/0 404, chengaopan/AutoMergePublicNodes 265/288 200, peasoft/NoMoreWalls 264/278 200
+# success_sources: clashnodev2ray.github.io 153/197 200, clashmetagithub.github.io -/- -, freev2rayclash.github.io -/- -, stashgithub.github.io -/- -, windowsclashnode.github.io -/- -, clashnode.github.io -/- -, clashvergerev.github.io -/- -, clash-verge.github.io -/- -, vlessgithub.github.io -/- -, node.freeclashnode.com 300/515 200, yoyapai.com 0/0 404, mibei77.com 0/0 404, chengaopan/AutoMergePublicNodes 259/288 200, peasoft/NoMoreWalls 262/278 200
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -307,6 +307,13 @@ proxies:
   name: 日本(购买账号:shop.tgaaaa.com)_42 {src=clashnodev2ray.github.io}
   server: 8.216.17.189
   port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- type: ss
+  name: 日本(购买账号:shop.tgaaaa.com)_44 {src=clashnodev2ray.github.io}
+  server: 8.216.17.86
+  port: 6666
   cipher: aes-256-gcm
   password: '123456'
   udp: true
@@ -673,20 +680,6 @@ proxies:
   skip-cert-verify: true
   sni: hk.catxstar.com
   network: tcp
-- type: vless
-  name: 英国(购买账号:shop.tgaaaa.com)_1 {src=clashnodev2ray.github.io}
-  server: 178.104.77.229
-  port: 8443
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
-  skip-cert-verify: true
-  udp: true
-  tls: true
-  network: ws
-  servername: senflarelink-node-m3bfbn.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      host: senflarelink-node-m3bfbn.pages.dev
 - type: ss
   name: 德国(购买账号:shop.tgaaaa.com)_2 {src=clashnodev2ray.github.io}
   server: 47.254.167.157
@@ -1385,6 +1378,16 @@ proxies:
   sni: docs.microsoft.com
   skip-cert-verify: false
   client-fingerprint: chrome
+- type: anytls
+  name: 🇹🇼TW台湾丨yoyapai.com (2) {src=node.freeclashnode.com}
+  server: rtifgjdr.df6h451rh.xin
+  port: 443
+  password: 2902c46c8493
+  udp: true
+  tls: true
+  servername: docs.microsoft.com
+  sni: docs.microsoft.com
+  skip-cert-verify: false
 - type: ss
   name: ❓未知丨yoyapai.com {src=node.freeclashnode.com}
   server: 202.50.253.36
@@ -1496,20 +1499,6 @@ proxies:
   sni: docs.microsoft.com
   skip-cert-verify: false
   client-fingerprint: chrome
-- type: vless
-  name: 🇪🇸ES西班牙丨yoyapai.com {src=node.freeclashnode.com}
-  server: 196.196.148.85
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  servername: 5d0319t.nl7.h1clayd.click
-  sni: 5d0319t.nl7.h1clayd.click
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
 - type: vless
   name: FR法國丨yoyapai.com {src=node.freeclashnode.com}
   server: yx.cloudflare.182682.xyz
@@ -2365,22 +2354,6 @@ proxies:
     headers:
       Host: spring-sound-8d8e.36-9ff.workers.dev
 - type: vless
-  name: 🇸🇬SG新加坡丨yoyapai.com {src=node.freeclashnode.com}
-  server: 103.25.202.102
-  port: 443
-  uuid: a853e120-3570-462b-aec1-e8f3d4f92d24
-  udp: true
-  tls: true
-  servername: asia.csmaster.site
-  sni: asia.csmaster.site
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: asia.csmaster.site
-- type: vless
   name: 🇻🇳VN越南丨yoyapai.com {src=node.freeclashnode.com}
   server: 104.27.0.121
   port: 443
@@ -2540,6 +2513,21 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: Aparat-stream
+- type: vmess
+  name: 🇰🇷KR韩国 {src=node.freeclashnode.com}
+  server: dp8yk.xiaoyan.io
+  port: 16616
+  uuid: 904f0569-8695-466f-97cf-0de2face1b46
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com
 - type: vless
   name: ❓未知丨yoyapai.com (51) {src=node.freeclashnode.com}
   server: 104.17.136.102
@@ -2649,15 +2637,6 @@ proxies:
     path: /
     headers:
       Host: wallweb8.pages.dev
-- type: ss
-  name: US美国(mibei77.com 米贝节点分享) (3) {src=node.freeclashnode.com}
-  server: 47.254.171.1
-  port: 443
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  cipher: 2022-blake3-chacha20-poly1305
-  udp: true
-  tls: false
-  skip-cert-verify: false
 - type: ss
   name: US美国(mibei77.com 米贝节点分享) (4) {src=node.freeclashnode.com}
   server: 47.254.143.169
@@ -3439,20 +3418,6 @@ proxies:
     public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
     short-id: 0b7a02ad3ef5b4e3
 - type: vless
-  name: NL荷兰(mibei77.com 米贝节点分享) (6) {src=node.freeclashnode.com}
-  server: 55661dt.nl9.hopnode.icu
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  udp: true
-  tls: true
-  servername: 55661dt.nl9.hopnode.icu
-  sni: 55661dt.nl9.hopnode.icu
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-    short-id: e1fe01eaac657173
-- type: vless
   name: KR韩国(mibei77.com 米贝节点分享) {src=node.freeclashnode.com}
   server: kd1.kr.fastline0927.com
   port: 443
@@ -4018,6 +3983,21 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: a66a7ab7623a8868
+- type: vless
+  name: 巴西(mibei77.com 米贝节点分享) {src=node.freeclashnode.com}
+  server: 191.223.39.104
+  port: 443
+  uuid: 55a1bc37-588f-44df-8cdb-a99800062343
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.17173.com
+  sni: www.17173.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
+    short-id: c6b71ca78e0b8edf
 - type: vless
   name: 阿拉伯(mibei77.com 米贝节点分享) {src=node.freeclashnode.com}
   server: 217.60.56.76
@@ -4717,20 +4697,6 @@ proxies:
     max-early-data: 2048
   xudp: true
   packet-encoding: xudp
-- name: ❓Other_2|102KB/s|C002-260622 [7978d21db4ff] {src=node.freeclashnode.com}
-  alterId: '0'
-  cipher: auto
-  network: raw
-  port: 18000
-  server: 134.195.196.211
-  skip-cert-verify: false
-  sub_tag: C002-260622
-  tls: false
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  xudp: true
-  packet-encoding: xudp
 - name: 🇸🇬SG_1|165KB/s|A004-260618 [7f1746c4ae6d] {src=node.freeclashnode.com}
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
@@ -4993,21 +4959,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇨🇦CA_1|206KB/s|M003-260806 [9ad3c9bdc598] {src=node.freeclashnode.com}
-  alterId: '0'
-  cipher: auto
-  network: tcp
-  port: 18000
-  server: 134.195.196.211
-  skip-cert-verify: false
-  sub_tag: M003-260806
-  tls: false
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  xudp: true
-  packet-encoding: xudp
-  servername: '@VPNine1'
 - name: 🇯🇵JP_1|159KB/s|K001-260618 [9b3e2b1e02b8] {src=node.freeclashnode.com}
   cipher: chacha20-ietf-poly1305
   password: wZMrP9NAAYp7RVDmqUjnEg
@@ -5134,23 +5085,6 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: pmpmppm.pages.dev
-- name: 🇩🇪DE_8|931KB/s|B007-260618 [b370e2cc9f15] {src=node.freeclashnode.com}
-  encryption: none
-  network: ws
-  port: 80
-  server: OV-Germany1.09vpn.com
-  sub_tag: B007-260618
-  type: vless
-  udp: true
-  uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
-  ws-opts:
-    headers:
-      Host: OV-Germany1.09vpn.com
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/53.0.2785.143 Safari/537.36
-    path: /vless/
-  xudp: true
-  packet-encoding: xudp
 - name: 🇺🇸US_14|176KB/s|M003-260806 [b43658395d77] {src=node.freeclashnode.com}
   cipher: aes-256-gcm
   password: itzvpn@321
@@ -6227,19 +6161,6 @@ proxies:
       Host: 95.174.68.188
     path: /vless
   udp: true
-- name: '🇦🇪[www.v2nodes.com] vless-AE-1... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
-  network: ws
-  port: 22573
-  server: 84.235.244.108
-  servername: uae.unixzone.us
-  tls: false
-  type: vless
-  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-  ws-opts:
-    headers:
-      Host: uae.unixzone.us
-    path: /
-  udp: true
 - name: 🇧🇾[www.v2nodes.com] vless-BY-1... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   network: ws
   port: 14430
@@ -6405,18 +6326,6 @@ proxies:
   tls: false
   type: vless
   uuid: 855c7aaa-e7d6-463e-971e-d36032744428
-  udp: true
-- name: 🇩🇪[www.v2nodes.com] vless-DE-6... {src=chengaopan/AutoMergePublicNodes}
-  network: ws
-  port: 80
-  server: 57.129.41.216
-  tls: false
-  type: vless
-  uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
-  ws-opts:
-    headers:
-      Host: ov-germany1.09vpn.com
-    path: /vless/
   udp: true
 - name: '🇸🇬[www.v2nodes.com] vless-SG-1... #4 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   network: ws
@@ -6949,13 +6858,6 @@ proxies:
   server: 141.98.101.181
   type: ss
   udp: true
-- cipher: aes-128-gcm
-  name: 🇬🇧[www.v2nodes.com] ss-GB-8004... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  password: shadowsocks
-  port: 443
-  server: 141.98.101.178
-  type: ss
-  udp: true
 - cipher: aes-256-gcm
   name: 🇮🇹[www.v2nodes.com] ss-IT-1597... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -6968,13 +6870,6 @@ proxies:
   password: 3eOFeNssde7PYYMv
   port: 80
   server: 84.247.155.196
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇰🇷[www.v2nodes.com] ss-KR-1624... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  password: qpowi_vip_tunnel_2026_secure
-  port: 8388
-  server: 211.233.33.228
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
@@ -7147,6 +7042,19 @@ proxies:
   tls: true
   type: trojan
   udp: true
+- name: 🇬🇧[www.v2nodes.com] trojan-GB-... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 77.239.98.161
+  skip-cert-verify: true
+  sni: 0o3vr2n5k2.bpuk2026.top
+  type: trojan
+  ws-opts:
+    headers:
+      Host: 0o3vr2n5k2.bpuk2026.top
+    path: /images
+  udp: true
 - name: 🇭🇰[www.v2nodes.com] trojan-HK-... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
@@ -7300,18 +7208,6 @@ proxies:
   tls: false
   type: hysteria2
   udp: true
-- alterId: 1
-  cipher: auto
-  name: 🇯🇵JP_1|4.9MB/s {src=chengaopan/AutoMergePublicNodes}
-  network: tcp
-  port: 28787
-  server: uwz9g-g05.jp07-1f28-vm0.entry.fr0307a.art
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  udp: true
-  uuid: d4b889ad-dd2e-39ee-ba1a-05821751bb3a
-  xudp: true
 - name: 🇫🇷FR_1|2.7MB/s {src=chengaopan/AutoMergePublicNodes}
   password: dongtaiwang.com
   port: 23550
@@ -7608,14 +7504,6 @@ proxies:
     headers:
       Host: v7-e4v.pages.dev
     path: /
-- name: 🇹🇼 🇨🇳 台湾 | TWN {src=chengaopan/AutoMergePublicNodes}
-  password: 4c5cde65-1d74-4657-9813-85fa09d0107f
-  port: 443
-  server: theme.lovehk.xyz
-  skip-cert-verify: true
-  sni: theme.lovehk.xyz
-  type: anytls
-  udp: true
 - alterId: 0
   cipher: auto
   http-opts:
@@ -7714,14 +7602,6 @@ proxies:
   type: vless
   udp: true
   uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-- name: 🇺🇸 美国 | USA 11 {src=chengaopan/AutoMergePublicNodes}
-  password: 2f21df75-07dd-4205-a040-d2a56fe82be2
-  port: 443
-  server: signal.lovehk.xyz
-  skip-cert-verify: true
-  sni: signal.lovehk.xyz
-  type: anytls
-  udp: true
 - alpn:
   - h2
   client-fingerprint: chrome
@@ -8759,7 +8639,7 @@ dns:
     geosite:cn: https://dns.alidns.com/dns-query
     domain:sub.datapipe.top,suc-store.usuc.cc,sub-aylz.koyeb.app: 119.29.29.29
 proxy-groups:
-- name: 配置生成于：2026-12-06 23：30：48
+- name: 配置生成于：2026-12-06 23：40：46
   type: select
   proxies:
   - DIRECT
@@ -8832,6 +8712,7 @@ proxy-groups:
   - 日本(购买账号:shop.tgaaaa.com)_40 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_41 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_42 {src=clashnodev2ray.github.io}
+  - 日本(购买账号:shop.tgaaaa.com)_44 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_45 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_46 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_47 {src=clashnodev2ray.github.io}
@@ -8880,7 +8761,6 @@ proxy-groups:
   - 新加坡(购买账号:shop.tgaaaa.com)_2 {src=clashnodev2ray.github.io}
   - 德国(购买账号:shop.tgaaaa.com)_1 {src=chengaopan/AutoMergePublicNodes|clashnodev2ray.github.io|peasoft/NoMoreWalls}
   - 美国(购买账号:shop.tgaaaa.com)_4 {src=clashnodev2ray.github.io}
-  - 英国(购买账号:shop.tgaaaa.com)_1 {src=clashnodev2ray.github.io}
   - 德国(购买账号:shop.tgaaaa.com)_2 {src=clashnodev2ray.github.io}
   - 美国(购买账号:shop.tgaaaa.com)_5 {src=clashnodev2ray.github.io}
   - 美国(购买账号:shop.tgaaaa.com)_6 {src=clashnodev2ray.github.io}
@@ -8944,6 +8824,7 @@ proxy-groups:
   - 美国(购买账号:shop.tgaaaa.com)_46 {src=clashnodev2ray.github.io}
   - 西班牙(购买账号:shop.tgaaaa.com)_9 {src=clashnodev2ray.github.io}
   - 🇹🇼TW台湾丨yoyapai.com {src=node.freeclashnode.com}
+  - 🇹🇼TW台湾丨yoyapai.com (2) {src=node.freeclashnode.com}
   - ❓未知丨yoyapai.com {src=node.freeclashnode.com}
   - 🇮🇹IT意大利丨yoyapai.com {src=node.freeclashnode.com}
   - 🇮🇹IT意大利丨yoyapai.com (2) {src=node.freeclashnode.com}
@@ -8956,7 +8837,6 @@ proxy-groups:
   - 🇮🇹IT意大利丨yoyapai.com (7) {src=node.freeclashnode.com}
   - 🇮🇹IT意大利丨yoyapai.com (11) {src=node.freeclashnode.com}
   - 🇭🇰HK香港丨yoyapai.com (2) {src=node.freeclashnode.com}
-  - 🇪🇸ES西班牙丨yoyapai.com {src=node.freeclashnode.com}
   - FR法國丨yoyapai.com {src=node.freeclashnode.com}
   - FR法國丨yoyapai.com (2) {src=node.freeclashnode.com}
   - FR法國丨yoyapai.com (3) {src=node.freeclashnode.com}
@@ -9016,7 +8896,6 @@ proxy-groups:
   - 🇹🇭TH泰国丨yoyapai.com (2) {src=node.freeclashnode.com}
   - 🇨🇦CA加拿大丨yoyapai.com (5) {src=node.freeclashnode.com}
   - 🇰🇷KR韩國丨yoyapai.com {src=node.freeclashnode.com}
-  - 🇸🇬SG新加坡丨yoyapai.com {src=node.freeclashnode.com}
   - 🇻🇳VN越南丨yoyapai.com {src=node.freeclashnode.com}
   - 🇸🇬SG新加坡丨yoyapai.com (2) {src=node.freeclashnode.com}
   - 🇨🇦CA加拿大 {src=node.freeclashnode.com}
@@ -9027,6 +8906,7 @@ proxy-groups:
   - 🇮🇱IL以色列丨yoyapai.com {src=node.freeclashnode.com}
   - 🇨🇦CA加拿大丨yoyapai.com (6) {src=node.freeclashnode.com}
   - 🇦🇪AE阿联酋丨yoyapai.com {src=node.freeclashnode.com}
+  - 🇰🇷KR韩国 {src=node.freeclashnode.com}
   - ❓未知丨yoyapai.com (51) {src=node.freeclashnode.com}
   - ❓未知丨yoyapai.com (52) {src=node.freeclashnode.com}
   - 🇭🇰HK香港丨yoyapai.com (9) {src=node.freeclashnode.com}
@@ -9035,7 +8915,6 @@ proxy-groups:
   - 🇪🇸ES西班牙丨yoyapai.com (2) {src=node.freeclashnode.com}
   - ❓未知丨yoyapai.com (54) {src=node.freeclashnode.com}
   - US美国(mibei77.com 米贝节点分享) (2) {src=node.freeclashnode.com}
-  - US美国(mibei77.com 米贝节点分享) (3) {src=node.freeclashnode.com}
   - US美国(mibei77.com 米贝节点分享) (4) {src=node.freeclashnode.com}
   - US美国(mibei77.com 米贝节点分享) (5) {src=node.freeclashnode.com}
   - US美国(mibei77.com 米贝节点分享) (7) {src=node.freeclashnode.com}
@@ -9090,7 +8969,6 @@ proxy-groups:
   - NL荷兰(mibei77.com 米贝节点分享) (2) {src=node.freeclashnode.com}
   - NL荷兰(mibei77.com 米贝节点分享) (3) {src=node.freeclashnode.com}
   - NL荷兰(mibei77.com 米贝节点分享) (4) {src=node.freeclashnode.com}
-  - NL荷兰(mibei77.com 米贝节点分享) (6) {src=node.freeclashnode.com}
   - KR韩国(mibei77.com 米贝节点分享) {src=node.freeclashnode.com}
   - JP日本(mibei77.com 米贝节点分享) {src=node.freeclashnode.com}
   - JP日本(mibei77.com 米贝节点分享) (2) {src=node.freeclashnode.com}
@@ -9132,6 +9010,7 @@ proxy-groups:
   - 芬兰(mibei77.com 米贝节点分享) (2) {src=node.freeclashnode.com}
   - 芬兰(mibei77.com 米贝节点分享) (3) {src=node.freeclashnode.com}
   - 比利时(mibei77.com 米贝节点分享) {src=node.freeclashnode.com}
+  - 巴西(mibei77.com 米贝节点分享) {src=node.freeclashnode.com}
   - 阿拉伯(mibei77.com 米贝节点分享) {src=node.freeclashnode.com}
   - 🇫🇷FR_3|91KB/s|M003-260806 [017bcc751c01] {src=node.freeclashnode.com}
   - 🇳🇱NL_15|233KB/s|A003-260618 [041f865582a1] {src=node.freeclashnode.com}
@@ -9183,7 +9062,6 @@ proxy-groups:
   - 🇺🇸US_1|229KB/s|A004-260618 [60a9d50d005d] {src=node.freeclashnode.com}
   - ❓Other_6|208KB/s|A004-260618 [646eca787816] {src=node.freeclashnode.com}
   - 🇫🇷FR_5|718KB/s [683a77341b76] {src=node.freeclashnode.com}
-  - ❓Other_2|102KB/s|C002-260622 [7978d21db4ff] {src=node.freeclashnode.com}
   - 🇸🇬SG_1|165KB/s|A004-260618 [7f1746c4ae6d] {src=node.freeclashnode.com}
   - 🇫🇷FR_4|734KB/s|M003-260806 [820a1aacf69d] {src=node.freeclashnode.com}
   - 🇳🇱NL_14|1.3MB/s|R002-260618 [8283f01b7654] {src=node.freeclashnode.com}
@@ -9205,7 +9083,6 @@ proxy-groups:
   - 🇫🇷FR_29|193KB/s|S004-260618 [971fa001fd81] {src=node.freeclashnode.com}
   - 🇫🇷FR_30|2.8MB/s|B007-260618 [97f912ac1699] {src=node.freeclashnode.com}
   - 🇷🇴RO_3|123KB/s|P002-260618 [9abd31395353] {src=node.freeclashnode.com}
-  - 🇨🇦CA_1|206KB/s|M003-260806 [9ad3c9bdc598] {src=node.freeclashnode.com}
   - 🇯🇵JP_1|159KB/s|K001-260618 [9b3e2b1e02b8] {src=node.freeclashnode.com}
   - 🇫🇷FR_9|382KB/s|M003-260806 [9df4991382ec] {src=node.freeclashnode.com}
   - 🇸🇬SG_2|113KB/s|B007-260618 [9e55b74cbec0] {src=node.freeclashnode.com}
@@ -9215,7 +9092,6 @@ proxy-groups:
   - 🇫🇷FR_25|271KB/s|M003-260806 [a643982d36b9] {src=node.freeclashnode.com}
   - ❓Other_14|206KB/s|M003-260806 [aa94814c6e65] {src=node.freeclashnode.com}
   - 🇫🇷FR_21|247KB/s|M003-260806 [b16229bf84df] {src=node.freeclashnode.com}
-  - 🇩🇪DE_8|931KB/s|B007-260618 [b370e2cc9f15] {src=node.freeclashnode.com}
   - 🇺🇸US_14|176KB/s|M003-260806 [b43658395d77] {src=node.freeclashnode.com}
   - 🇫🇷FR_19|74KB/s|M003-260806 [b87f5b2fdcc3] {src=node.freeclashnode.com}
   - 🇺🇸US_12|284KB/s|R002-260618 [b8a3c5c15c6f] {src=node.freeclashnode.com}
@@ -9314,7 +9190,6 @@ proxy-groups:
   - 'Telegram@vpnjey #15 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 'Telegram@vpnjey #16 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇦🇪[www.v2nodes.com] vless-AE-1... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  - '🇦🇪[www.v2nodes.com] vless-AE-1... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇧🇾[www.v2nodes.com] vless-BY-1... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇧🇾[www.v2nodes.com] vless-BY-1... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇧🇾[www.v2nodes.com] vless-BY-1... #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
@@ -9329,7 +9204,6 @@ proxy-groups:
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #4 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #6 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #8 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
-  - 🇩🇪[www.v2nodes.com] vless-DE-6... {src=chengaopan/AutoMergePublicNodes}
   - '🇸🇬[www.v2nodes.com] vless-SG-1... #4 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇫🇮[www.v2nodes.com] vless-FI-1... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇫🇮[www.v2nodes.com] vless-FI-1... #1 {src=chengaopan/AutoMergePublicNodes}'
@@ -9387,10 +9261,8 @@ proxy-groups:
   - 🇬🇧[www.v2nodes.com] ss-GB-1602... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇬🇧[www.v2nodes.com] ss-GB-1247... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇬🇧[www.v2nodes.com] ss-GB-9184... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  - 🇬🇧[www.v2nodes.com] ss-GB-8004... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇮🇹[www.v2nodes.com] ss-IT-1597... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇯🇵[www.v2nodes.com] ss-JP-1544... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  - 🇰🇷[www.v2nodes.com] ss-KR-1624... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇳🇱[www.v2nodes.com] ss-NL-1625... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇳🇱[www.v2nodes.com] ss-NL-1618... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇳🇱[www.v2nodes.com] ss-NL-1614... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
@@ -9413,6 +9285,7 @@ proxy-groups:
   - 🏳[www.v2nodes.com] trojan- {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🏳[www.v2nodes.com] trojan- #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇩🇪DE_2|1.8MB/s {src=chengaopan/AutoMergePublicNodes}
+  - 🇬🇧[www.v2nodes.com] trojan-GB-... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇭🇰[www.v2nodes.com] trojan-HK-... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇲🇾[www.v2nodes.com] trojan-MY-... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇲🇾[www.v2nodes.com] trojan-MY-... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
@@ -9428,7 +9301,6 @@ proxy-groups:
   - 美国2|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 马来西亚2|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇰🇷 韩国 | KOR #3 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
-  - 🇯🇵JP_1|4.9MB/s {src=chengaopan/AutoMergePublicNodes}
   - 🇫🇷FR_1|2.7MB/s {src=chengaopan/AutoMergePublicNodes}
   - 🇩🇪DE_3|3.4MB/s {src=chengaopan/AutoMergePublicNodes}
   - 🇵🇱PL_1|1.2MB/s {src=chengaopan/AutoMergePublicNodes}
@@ -9453,14 +9325,12 @@ proxy-groups:
   - '🇷🇺 俄罗斯 | RUS #1 {src=chengaopan/AutoMergePublicNodes}'
   - '🇸🇬 新加坡 | SGP #1 {src=chengaopan/AutoMergePublicNodes}'
   - '🇸🇬 新加坡 | SGP #2 {src=chengaopan/AutoMergePublicNodes}'
-  - 🇹🇼 🇨🇳 台湾 | TWN {src=chengaopan/AutoMergePublicNodes}
   - '🇺🇸 美国 | USA #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇺🇸 美国 | USA 3 {src=chengaopan/AutoMergePublicNodes}
   - '🇺🇸 美国 | USA #6 {src=chengaopan/AutoMergePublicNodes}'
   - 🇺🇸 美国 | USA 7 {src=chengaopan/AutoMergePublicNodes}
   - 🇺🇸 美国 | USA 8 {src=chengaopan/AutoMergePublicNodes}
   - 🇺🇸 美国 | USA 9 {src=chengaopan/AutoMergePublicNodes}
-  - 🇺🇸 美国 | USA 11 {src=chengaopan/AutoMergePublicNodes}
   - '🇺🇸 美国 | USA #11 {src=chengaopan/AutoMergePublicNodes}'
   - 🇺🇸 美国 | USA 13 {src=chengaopan/AutoMergePublicNodes}
   - '🇺🇸 美国 | USA #12 {src=chengaopan/AutoMergePublicNodes}'
@@ -9604,6 +9474,7 @@ proxy-groups:
   - 日本(购买账号:shop.tgaaaa.com)_40 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_41 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_42 {src=clashnodev2ray.github.io}
+  - 日本(购买账号:shop.tgaaaa.com)_44 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_45 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_46 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_47 {src=clashnodev2ray.github.io}
@@ -9652,7 +9523,6 @@ proxy-groups:
   - 新加坡(购买账号:shop.tgaaaa.com)_2 {src=clashnodev2ray.github.io}
   - 德国(购买账号:shop.tgaaaa.com)_1 {src=chengaopan/AutoMergePublicNodes|clashnodev2ray.github.io|peasoft/NoMoreWalls}
   - 美国(购买账号:shop.tgaaaa.com)_4 {src=clashnodev2ray.github.io}
-  - 英国(购买账号:shop.tgaaaa.com)_1 {src=clashnodev2ray.github.io}
   - 德国(购买账号:shop.tgaaaa.com)_2 {src=clashnodev2ray.github.io}
   - 美国(购买账号:shop.tgaaaa.com)_5 {src=clashnodev2ray.github.io}
   - 美国(购买账号:shop.tgaaaa.com)_6 {src=clashnodev2ray.github.io}
@@ -9716,6 +9586,7 @@ proxy-groups:
   - 美国(购买账号:shop.tgaaaa.com)_46 {src=clashnodev2ray.github.io}
   - 西班牙(购买账号:shop.tgaaaa.com)_9 {src=clashnodev2ray.github.io}
   - 🇹🇼TW台湾丨yoyapai.com {src=node.freeclashnode.com}
+  - 🇹🇼TW台湾丨yoyapai.com (2) {src=node.freeclashnode.com}
   - ❓未知丨yoyapai.com {src=node.freeclashnode.com}
   - 🇮🇹IT意大利丨yoyapai.com {src=node.freeclashnode.com}
   - 🇮🇹IT意大利丨yoyapai.com (2) {src=node.freeclashnode.com}
@@ -9728,7 +9599,6 @@ proxy-groups:
   - 🇮🇹IT意大利丨yoyapai.com (7) {src=node.freeclashnode.com}
   - 🇮🇹IT意大利丨yoyapai.com (11) {src=node.freeclashnode.com}
   - 🇭🇰HK香港丨yoyapai.com (2) {src=node.freeclashnode.com}
-  - 🇪🇸ES西班牙丨yoyapai.com {src=node.freeclashnode.com}
   - FR法國丨yoyapai.com {src=node.freeclashnode.com}
   - FR法國丨yoyapai.com (2) {src=node.freeclashnode.com}
   - FR法國丨yoyapai.com (3) {src=node.freeclashnode.com}
@@ -9788,7 +9658,6 @@ proxy-groups:
   - 🇹🇭TH泰国丨yoyapai.com (2) {src=node.freeclashnode.com}
   - 🇨🇦CA加拿大丨yoyapai.com (5) {src=node.freeclashnode.com}
   - 🇰🇷KR韩國丨yoyapai.com {src=node.freeclashnode.com}
-  - 🇸🇬SG新加坡丨yoyapai.com {src=node.freeclashnode.com}
   - 🇻🇳VN越南丨yoyapai.com {src=node.freeclashnode.com}
   - 🇸🇬SG新加坡丨yoyapai.com (2) {src=node.freeclashnode.com}
   - 🇨🇦CA加拿大 {src=node.freeclashnode.com}
@@ -9799,6 +9668,7 @@ proxy-groups:
   - 🇮🇱IL以色列丨yoyapai.com {src=node.freeclashnode.com}
   - 🇨🇦CA加拿大丨yoyapai.com (6) {src=node.freeclashnode.com}
   - 🇦🇪AE阿联酋丨yoyapai.com {src=node.freeclashnode.com}
+  - 🇰🇷KR韩国 {src=node.freeclashnode.com}
   - ❓未知丨yoyapai.com (51) {src=node.freeclashnode.com}
   - ❓未知丨yoyapai.com (52) {src=node.freeclashnode.com}
   - 🇭🇰HK香港丨yoyapai.com (9) {src=node.freeclashnode.com}
@@ -9807,7 +9677,6 @@ proxy-groups:
   - 🇪🇸ES西班牙丨yoyapai.com (2) {src=node.freeclashnode.com}
   - ❓未知丨yoyapai.com (54) {src=node.freeclashnode.com}
   - US美国(mibei77.com 米贝节点分享) (2) {src=node.freeclashnode.com}
-  - US美国(mibei77.com 米贝节点分享) (3) {src=node.freeclashnode.com}
   - US美国(mibei77.com 米贝节点分享) (4) {src=node.freeclashnode.com}
   - US美国(mibei77.com 米贝节点分享) (5) {src=node.freeclashnode.com}
   - US美国(mibei77.com 米贝节点分享) (7) {src=node.freeclashnode.com}
@@ -9862,7 +9731,6 @@ proxy-groups:
   - NL荷兰(mibei77.com 米贝节点分享) (2) {src=node.freeclashnode.com}
   - NL荷兰(mibei77.com 米贝节点分享) (3) {src=node.freeclashnode.com}
   - NL荷兰(mibei77.com 米贝节点分享) (4) {src=node.freeclashnode.com}
-  - NL荷兰(mibei77.com 米贝节点分享) (6) {src=node.freeclashnode.com}
   - KR韩国(mibei77.com 米贝节点分享) {src=node.freeclashnode.com}
   - JP日本(mibei77.com 米贝节点分享) {src=node.freeclashnode.com}
   - JP日本(mibei77.com 米贝节点分享) (2) {src=node.freeclashnode.com}
@@ -9904,6 +9772,7 @@ proxy-groups:
   - 芬兰(mibei77.com 米贝节点分享) (2) {src=node.freeclashnode.com}
   - 芬兰(mibei77.com 米贝节点分享) (3) {src=node.freeclashnode.com}
   - 比利时(mibei77.com 米贝节点分享) {src=node.freeclashnode.com}
+  - 巴西(mibei77.com 米贝节点分享) {src=node.freeclashnode.com}
   - 阿拉伯(mibei77.com 米贝节点分享) {src=node.freeclashnode.com}
   - 🇫🇷FR_3|91KB/s|M003-260806 [017bcc751c01] {src=node.freeclashnode.com}
   - 🇳🇱NL_15|233KB/s|A003-260618 [041f865582a1] {src=node.freeclashnode.com}
@@ -9955,7 +9824,6 @@ proxy-groups:
   - 🇺🇸US_1|229KB/s|A004-260618 [60a9d50d005d] {src=node.freeclashnode.com}
   - ❓Other_6|208KB/s|A004-260618 [646eca787816] {src=node.freeclashnode.com}
   - 🇫🇷FR_5|718KB/s [683a77341b76] {src=node.freeclashnode.com}
-  - ❓Other_2|102KB/s|C002-260622 [7978d21db4ff] {src=node.freeclashnode.com}
   - 🇸🇬SG_1|165KB/s|A004-260618 [7f1746c4ae6d] {src=node.freeclashnode.com}
   - 🇫🇷FR_4|734KB/s|M003-260806 [820a1aacf69d] {src=node.freeclashnode.com}
   - 🇳🇱NL_14|1.3MB/s|R002-260618 [8283f01b7654] {src=node.freeclashnode.com}
@@ -9977,7 +9845,6 @@ proxy-groups:
   - 🇫🇷FR_29|193KB/s|S004-260618 [971fa001fd81] {src=node.freeclashnode.com}
   - 🇫🇷FR_30|2.8MB/s|B007-260618 [97f912ac1699] {src=node.freeclashnode.com}
   - 🇷🇴RO_3|123KB/s|P002-260618 [9abd31395353] {src=node.freeclashnode.com}
-  - 🇨🇦CA_1|206KB/s|M003-260806 [9ad3c9bdc598] {src=node.freeclashnode.com}
   - 🇯🇵JP_1|159KB/s|K001-260618 [9b3e2b1e02b8] {src=node.freeclashnode.com}
   - 🇫🇷FR_9|382KB/s|M003-260806 [9df4991382ec] {src=node.freeclashnode.com}
   - 🇸🇬SG_2|113KB/s|B007-260618 [9e55b74cbec0] {src=node.freeclashnode.com}
@@ -9987,7 +9854,6 @@ proxy-groups:
   - 🇫🇷FR_25|271KB/s|M003-260806 [a643982d36b9] {src=node.freeclashnode.com}
   - ❓Other_14|206KB/s|M003-260806 [aa94814c6e65] {src=node.freeclashnode.com}
   - 🇫🇷FR_21|247KB/s|M003-260806 [b16229bf84df] {src=node.freeclashnode.com}
-  - 🇩🇪DE_8|931KB/s|B007-260618 [b370e2cc9f15] {src=node.freeclashnode.com}
   - 🇺🇸US_14|176KB/s|M003-260806 [b43658395d77] {src=node.freeclashnode.com}
   - 🇫🇷FR_19|74KB/s|M003-260806 [b87f5b2fdcc3] {src=node.freeclashnode.com}
   - 🇺🇸US_12|284KB/s|R002-260618 [b8a3c5c15c6f] {src=node.freeclashnode.com}
@@ -10086,7 +9952,6 @@ proxy-groups:
   - 'Telegram@vpnjey #15 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 'Telegram@vpnjey #16 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇦🇪[www.v2nodes.com] vless-AE-1... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  - '🇦🇪[www.v2nodes.com] vless-AE-1... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇧🇾[www.v2nodes.com] vless-BY-1... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇧🇾[www.v2nodes.com] vless-BY-1... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇧🇾[www.v2nodes.com] vless-BY-1... #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
@@ -10101,7 +9966,6 @@ proxy-groups:
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #4 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #6 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #8 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
-  - 🇩🇪[www.v2nodes.com] vless-DE-6... {src=chengaopan/AutoMergePublicNodes}
   - '🇸🇬[www.v2nodes.com] vless-SG-1... #4 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇫🇮[www.v2nodes.com] vless-FI-1... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇫🇮[www.v2nodes.com] vless-FI-1... #1 {src=chengaopan/AutoMergePublicNodes}'
@@ -10159,10 +10023,8 @@ proxy-groups:
   - 🇬🇧[www.v2nodes.com] ss-GB-1602... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇬🇧[www.v2nodes.com] ss-GB-1247... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇬🇧[www.v2nodes.com] ss-GB-9184... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  - 🇬🇧[www.v2nodes.com] ss-GB-8004... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇮🇹[www.v2nodes.com] ss-IT-1597... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇯🇵[www.v2nodes.com] ss-JP-1544... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  - 🇰🇷[www.v2nodes.com] ss-KR-1624... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇳🇱[www.v2nodes.com] ss-NL-1625... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇳🇱[www.v2nodes.com] ss-NL-1618... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇳🇱[www.v2nodes.com] ss-NL-1614... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
@@ -10185,6 +10047,7 @@ proxy-groups:
   - 🏳[www.v2nodes.com] trojan- {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🏳[www.v2nodes.com] trojan- #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇩🇪DE_2|1.8MB/s {src=chengaopan/AutoMergePublicNodes}
+  - 🇬🇧[www.v2nodes.com] trojan-GB-... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇭🇰[www.v2nodes.com] trojan-HK-... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇲🇾[www.v2nodes.com] trojan-MY-... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇲🇾[www.v2nodes.com] trojan-MY-... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
@@ -10200,7 +10063,6 @@ proxy-groups:
   - 美国2|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 马来西亚2|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇰🇷 韩国 | KOR #3 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
-  - 🇯🇵JP_1|4.9MB/s {src=chengaopan/AutoMergePublicNodes}
   - 🇫🇷FR_1|2.7MB/s {src=chengaopan/AutoMergePublicNodes}
   - 🇩🇪DE_3|3.4MB/s {src=chengaopan/AutoMergePublicNodes}
   - 🇵🇱PL_1|1.2MB/s {src=chengaopan/AutoMergePublicNodes}
@@ -10225,14 +10087,12 @@ proxy-groups:
   - '🇷🇺 俄罗斯 | RUS #1 {src=chengaopan/AutoMergePublicNodes}'
   - '🇸🇬 新加坡 | SGP #1 {src=chengaopan/AutoMergePublicNodes}'
   - '🇸🇬 新加坡 | SGP #2 {src=chengaopan/AutoMergePublicNodes}'
-  - 🇹🇼 🇨🇳 台湾 | TWN {src=chengaopan/AutoMergePublicNodes}
   - '🇺🇸 美国 | USA #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇺🇸 美国 | USA 3 {src=chengaopan/AutoMergePublicNodes}
   - '🇺🇸 美国 | USA #6 {src=chengaopan/AutoMergePublicNodes}'
   - 🇺🇸 美国 | USA 7 {src=chengaopan/AutoMergePublicNodes}
   - 🇺🇸 美国 | USA 8 {src=chengaopan/AutoMergePublicNodes}
   - 🇺🇸 美国 | USA 9 {src=chengaopan/AutoMergePublicNodes}
-  - 🇺🇸 美国 | USA 11 {src=chengaopan/AutoMergePublicNodes}
   - '🇺🇸 美国 | USA #11 {src=chengaopan/AutoMergePublicNodes}'
   - 🇺🇸 美国 | USA 13 {src=chengaopan/AutoMergePublicNodes}
   - '🇺🇸 美国 | USA #12 {src=chengaopan/AutoMergePublicNodes}'
@@ -10361,6 +10221,7 @@ proxy-groups:
   tolerance: 50
   proxies:
   - 🇹🇼TW台湾丨yoyapai.com {src=node.freeclashnode.com}
+  - 🇹🇼TW台湾丨yoyapai.com (2) {src=node.freeclashnode.com}
   - TW台湾(mibei77.com 米贝节点分享) (2) {src=node.freeclashnode.com}
   - TW台湾(mibei77.com 米贝节点分享) (3) {src=node.freeclashnode.com}
   - TW台湾(mibei77.com 米贝节点分享) (4) {src=node.freeclashnode.com}
@@ -10372,7 +10233,6 @@ proxy-groups:
   - 台湾4|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 台湾7|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 台湾9|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  - 🇹🇼 🇨🇳 台湾 | TWN {src=chengaopan/AutoMergePublicNodes}
   - '🇹🇼 🇨🇳 台湾 | TWN #1 {src=peasoft/NoMoreWalls}'
 - name: 新加坡
   type: url-test
@@ -10382,7 +10242,6 @@ proxy-groups:
   tolerance: 50
   proxies:
   - 新加坡(购买账号:shop.tgaaaa.com)_2 {src=clashnodev2ray.github.io}
-  - 🇸🇬SG新加坡丨yoyapai.com {src=node.freeclashnode.com}
   - 🇸🇬SG新加坡丨yoyapai.com (2) {src=node.freeclashnode.com}
   - SG新加坡(mibei77.com 米贝节点分享) {src=node.freeclashnode.com}
   - SG新加坡(mibei77.com 米贝节点分享) (2) {src=node.freeclashnode.com}
@@ -10458,6 +10317,7 @@ proxy-groups:
   - 日本(购买账号:shop.tgaaaa.com)_40 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_41 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_42 {src=clashnodev2ray.github.io}
+  - 日本(购买账号:shop.tgaaaa.com)_44 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_45 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_46 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_47 {src=clashnodev2ray.github.io}
@@ -10509,7 +10369,6 @@ proxy-groups:
   - 🇯🇵[www.v2nodes.com] vless-JP-1... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇯🇵[www.v2nodes.com] vless-JP-1... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇯🇵[www.v2nodes.com] ss-JP-1544... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  - 🇯🇵JP_1|4.9MB/s {src=chengaopan/AutoMergePublicNodes}
   - '🇯🇵 日本 | JPN #1 {src=chengaopan/AutoMergePublicNodes}'
   - '🇯🇵 日本 | JPN #1 {src=peasoft/NoMoreWalls}'
   - '🇯🇵 日本 | JPN #2 {src=peasoft/NoMoreWalls}'
@@ -10577,7 +10436,6 @@ proxy-groups:
   - 🇺🇸US美國丨yoyapai.com (12) {src=node.freeclashnode.com}
   - 🇺🇸US美國丨yoyapai.com (13) {src=node.freeclashnode.com}
   - US美国(mibei77.com 米贝节点分享) (2) {src=node.freeclashnode.com}
-  - US美国(mibei77.com 米贝节点分享) (3) {src=node.freeclashnode.com}
   - US美国(mibei77.com 米贝节点分享) (4) {src=node.freeclashnode.com}
   - US美国(mibei77.com 米贝节点分享) (5) {src=node.freeclashnode.com}
   - US美国(mibei77.com 米贝节点分享) (7) {src=node.freeclashnode.com}
@@ -10645,7 +10503,6 @@ proxy-groups:
   - 🇺🇸 美国 | USA 7 {src=chengaopan/AutoMergePublicNodes}
   - 🇺🇸 美国 | USA 8 {src=chengaopan/AutoMergePublicNodes}
   - 🇺🇸 美国 | USA 9 {src=chengaopan/AutoMergePublicNodes}
-  - 🇺🇸 美国 | USA 11 {src=chengaopan/AutoMergePublicNodes}
   - '🇺🇸 美国 | USA #11 {src=chengaopan/AutoMergePublicNodes}'
   - 🇺🇸 美国 | USA 13 {src=chengaopan/AutoMergePublicNodes}
   - '🇺🇸 美国 | USA #12 {src=chengaopan/AutoMergePublicNodes}'
@@ -10681,9 +10538,9 @@ proxy-groups:
   tolerance: 50
   proxies:
   - 🇰🇷KR韩國丨yoyapai.com {src=node.freeclashnode.com}
+  - 🇰🇷KR韩国 {src=node.freeclashnode.com}
   - KR韩国(mibei77.com 米贝节点分享) {src=node.freeclashnode.com}
   - 🇰🇷[www.v2nodes.com] vless-KR-1... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  - 🇰🇷[www.v2nodes.com] ss-KR-1624... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇰🇷 韩国 | KOR #3 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇰🇷 韩国 | KOR #1 {src=chengaopan/AutoMergePublicNodes}'
   - '🇰🇷 韩国 | KOR #1 {src=peasoft/NoMoreWalls}'
@@ -10695,7 +10552,6 @@ proxy-groups:
   url: http://www.apple.com/library/test/success.html
   tolerance: 50
   proxies:
-  - 英国(购买账号:shop.tgaaaa.com)_1 {src=clashnodev2ray.github.io}
   - 英国(购买账号:shop.tgaaaa.com)_3 {src=clashnodev2ray.github.io}
   - 🇬🇧GB_1|383KB/s|M003-260806 [a5dda399995d] {src=node.freeclashnode.com}
   - '🇬🇧[www.v2nodes.com] vless-GB-1... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
@@ -10706,7 +10562,7 @@ proxy-groups:
   - 🇬🇧[www.v2nodes.com] ss-GB-1602... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇬🇧[www.v2nodes.com] ss-GB-1247... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇬🇧[www.v2nodes.com] ss-GB-9184... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  - 🇬🇧[www.v2nodes.com] ss-GB-8004... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
+  - 🇬🇧[www.v2nodes.com] trojan-GB-... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇬🇧 英国 | GBR {src=chengaopan/AutoMergePublicNodes}
   - '🇬🇧 英国 | GBR #1 {src=chengaopan/AutoMergePublicNodes}'
   - '🇬🇧 英国 | GBR #1 {src=peasoft/NoMoreWalls}'
@@ -10760,6 +10616,7 @@ proxy-groups:
   - 日本(购买账号:shop.tgaaaa.com)_40 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_41 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_42 {src=clashnodev2ray.github.io}
+  - 日本(购买账号:shop.tgaaaa.com)_44 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_45 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_46 {src=clashnodev2ray.github.io}
   - 日本(购买账号:shop.tgaaaa.com)_47 {src=clashnodev2ray.github.io}
@@ -10808,7 +10665,6 @@ proxy-groups:
   - 新加坡(购买账号:shop.tgaaaa.com)_2 {src=clashnodev2ray.github.io}
   - 德国(购买账号:shop.tgaaaa.com)_1 {src=chengaopan/AutoMergePublicNodes|clashnodev2ray.github.io|peasoft/NoMoreWalls}
   - 美国(购买账号:shop.tgaaaa.com)_4 {src=clashnodev2ray.github.io}
-  - 英国(购买账号:shop.tgaaaa.com)_1 {src=clashnodev2ray.github.io}
   - 德国(购买账号:shop.tgaaaa.com)_2 {src=clashnodev2ray.github.io}
   - 美国(购买账号:shop.tgaaaa.com)_5 {src=clashnodev2ray.github.io}
   - 美国(购买账号:shop.tgaaaa.com)_6 {src=clashnodev2ray.github.io}
@@ -10872,6 +10728,7 @@ proxy-groups:
   - 美国(购买账号:shop.tgaaaa.com)_46 {src=clashnodev2ray.github.io}
   - 西班牙(购买账号:shop.tgaaaa.com)_9 {src=clashnodev2ray.github.io}
   - 🇹🇼TW台湾丨yoyapai.com {src=node.freeclashnode.com}
+  - 🇹🇼TW台湾丨yoyapai.com (2) {src=node.freeclashnode.com}
   - ❓未知丨yoyapai.com {src=node.freeclashnode.com}
   - 🇮🇹IT意大利丨yoyapai.com {src=node.freeclashnode.com}
   - 🇮🇹IT意大利丨yoyapai.com (2) {src=node.freeclashnode.com}
@@ -10884,7 +10741,6 @@ proxy-groups:
   - 🇮🇹IT意大利丨yoyapai.com (7) {src=node.freeclashnode.com}
   - 🇮🇹IT意大利丨yoyapai.com (11) {src=node.freeclashnode.com}
   - 🇭🇰HK香港丨yoyapai.com (2) {src=node.freeclashnode.com}
-  - 🇪🇸ES西班牙丨yoyapai.com {src=node.freeclashnode.com}
   - FR法國丨yoyapai.com {src=node.freeclashnode.com}
   - FR法國丨yoyapai.com (2) {src=node.freeclashnode.com}
   - FR法國丨yoyapai.com (3) {src=node.freeclashnode.com}
@@ -10944,7 +10800,6 @@ proxy-groups:
   - 🇹🇭TH泰国丨yoyapai.com (2) {src=node.freeclashnode.com}
   - 🇨🇦CA加拿大丨yoyapai.com (5) {src=node.freeclashnode.com}
   - 🇰🇷KR韩國丨yoyapai.com {src=node.freeclashnode.com}
-  - 🇸🇬SG新加坡丨yoyapai.com {src=node.freeclashnode.com}
   - 🇻🇳VN越南丨yoyapai.com {src=node.freeclashnode.com}
   - 🇸🇬SG新加坡丨yoyapai.com (2) {src=node.freeclashnode.com}
   - 🇨🇦CA加拿大 {src=node.freeclashnode.com}
@@ -10955,6 +10810,7 @@ proxy-groups:
   - 🇮🇱IL以色列丨yoyapai.com {src=node.freeclashnode.com}
   - 🇨🇦CA加拿大丨yoyapai.com (6) {src=node.freeclashnode.com}
   - 🇦🇪AE阿联酋丨yoyapai.com {src=node.freeclashnode.com}
+  - 🇰🇷KR韩国 {src=node.freeclashnode.com}
   - ❓未知丨yoyapai.com (51) {src=node.freeclashnode.com}
   - ❓未知丨yoyapai.com (52) {src=node.freeclashnode.com}
   - 🇭🇰HK香港丨yoyapai.com (9) {src=node.freeclashnode.com}
@@ -10963,7 +10819,6 @@ proxy-groups:
   - 🇪🇸ES西班牙丨yoyapai.com (2) {src=node.freeclashnode.com}
   - ❓未知丨yoyapai.com (54) {src=node.freeclashnode.com}
   - US美国(mibei77.com 米贝节点分享) (2) {src=node.freeclashnode.com}
-  - US美国(mibei77.com 米贝节点分享) (3) {src=node.freeclashnode.com}
   - US美国(mibei77.com 米贝节点分享) (4) {src=node.freeclashnode.com}
   - US美国(mibei77.com 米贝节点分享) (5) {src=node.freeclashnode.com}
   - US美国(mibei77.com 米贝节点分享) (7) {src=node.freeclashnode.com}
@@ -11018,7 +10873,6 @@ proxy-groups:
   - NL荷兰(mibei77.com 米贝节点分享) (2) {src=node.freeclashnode.com}
   - NL荷兰(mibei77.com 米贝节点分享) (3) {src=node.freeclashnode.com}
   - NL荷兰(mibei77.com 米贝节点分享) (4) {src=node.freeclashnode.com}
-  - NL荷兰(mibei77.com 米贝节点分享) (6) {src=node.freeclashnode.com}
   - KR韩国(mibei77.com 米贝节点分享) {src=node.freeclashnode.com}
   - JP日本(mibei77.com 米贝节点分享) {src=node.freeclashnode.com}
   - JP日本(mibei77.com 米贝节点分享) (2) {src=node.freeclashnode.com}
@@ -11060,6 +10914,7 @@ proxy-groups:
   - 芬兰(mibei77.com 米贝节点分享) (2) {src=node.freeclashnode.com}
   - 芬兰(mibei77.com 米贝节点分享) (3) {src=node.freeclashnode.com}
   - 比利时(mibei77.com 米贝节点分享) {src=node.freeclashnode.com}
+  - 巴西(mibei77.com 米贝节点分享) {src=node.freeclashnode.com}
   - 阿拉伯(mibei77.com 米贝节点分享) {src=node.freeclashnode.com}
   - 🇫🇷FR_3|91KB/s|M003-260806 [017bcc751c01] {src=node.freeclashnode.com}
   - 🇳🇱NL_15|233KB/s|A003-260618 [041f865582a1] {src=node.freeclashnode.com}
@@ -11111,7 +10966,6 @@ proxy-groups:
   - 🇺🇸US_1|229KB/s|A004-260618 [60a9d50d005d] {src=node.freeclashnode.com}
   - ❓Other_6|208KB/s|A004-260618 [646eca787816] {src=node.freeclashnode.com}
   - 🇫🇷FR_5|718KB/s [683a77341b76] {src=node.freeclashnode.com}
-  - ❓Other_2|102KB/s|C002-260622 [7978d21db4ff] {src=node.freeclashnode.com}
   - 🇸🇬SG_1|165KB/s|A004-260618 [7f1746c4ae6d] {src=node.freeclashnode.com}
   - 🇫🇷FR_4|734KB/s|M003-260806 [820a1aacf69d] {src=node.freeclashnode.com}
   - 🇳🇱NL_14|1.3MB/s|R002-260618 [8283f01b7654] {src=node.freeclashnode.com}
@@ -11133,7 +10987,6 @@ proxy-groups:
   - 🇫🇷FR_29|193KB/s|S004-260618 [971fa001fd81] {src=node.freeclashnode.com}
   - 🇫🇷FR_30|2.8MB/s|B007-260618 [97f912ac1699] {src=node.freeclashnode.com}
   - 🇷🇴RO_3|123KB/s|P002-260618 [9abd31395353] {src=node.freeclashnode.com}
-  - 🇨🇦CA_1|206KB/s|M003-260806 [9ad3c9bdc598] {src=node.freeclashnode.com}
   - 🇯🇵JP_1|159KB/s|K001-260618 [9b3e2b1e02b8] {src=node.freeclashnode.com}
   - 🇫🇷FR_9|382KB/s|M003-260806 [9df4991382ec] {src=node.freeclashnode.com}
   - 🇸🇬SG_2|113KB/s|B007-260618 [9e55b74cbec0] {src=node.freeclashnode.com}
@@ -11143,7 +10996,6 @@ proxy-groups:
   - 🇫🇷FR_25|271KB/s|M003-260806 [a643982d36b9] {src=node.freeclashnode.com}
   - ❓Other_14|206KB/s|M003-260806 [aa94814c6e65] {src=node.freeclashnode.com}
   - 🇫🇷FR_21|247KB/s|M003-260806 [b16229bf84df] {src=node.freeclashnode.com}
-  - 🇩🇪DE_8|931KB/s|B007-260618 [b370e2cc9f15] {src=node.freeclashnode.com}
   - 🇺🇸US_14|176KB/s|M003-260806 [b43658395d77] {src=node.freeclashnode.com}
   - 🇫🇷FR_19|74KB/s|M003-260806 [b87f5b2fdcc3] {src=node.freeclashnode.com}
   - 🇺🇸US_12|284KB/s|R002-260618 [b8a3c5c15c6f] {src=node.freeclashnode.com}
@@ -11242,7 +11094,6 @@ proxy-groups:
   - 'Telegram@vpnjey #15 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 'Telegram@vpnjey #16 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇦🇪[www.v2nodes.com] vless-AE-1... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  - '🇦🇪[www.v2nodes.com] vless-AE-1... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇧🇾[www.v2nodes.com] vless-BY-1... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇧🇾[www.v2nodes.com] vless-BY-1... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇧🇾[www.v2nodes.com] vless-BY-1... #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
@@ -11257,7 +11108,6 @@ proxy-groups:
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #4 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #6 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #8 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
-  - 🇩🇪[www.v2nodes.com] vless-DE-6... {src=chengaopan/AutoMergePublicNodes}
   - '🇸🇬[www.v2nodes.com] vless-SG-1... #4 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇫🇮[www.v2nodes.com] vless-FI-1... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇫🇮[www.v2nodes.com] vless-FI-1... #1 {src=chengaopan/AutoMergePublicNodes}'
@@ -11315,10 +11165,8 @@ proxy-groups:
   - 🇬🇧[www.v2nodes.com] ss-GB-1602... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇬🇧[www.v2nodes.com] ss-GB-1247... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇬🇧[www.v2nodes.com] ss-GB-9184... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  - 🇬🇧[www.v2nodes.com] ss-GB-8004... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇮🇹[www.v2nodes.com] ss-IT-1597... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇯🇵[www.v2nodes.com] ss-JP-1544... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  - 🇰🇷[www.v2nodes.com] ss-KR-1624... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇳🇱[www.v2nodes.com] ss-NL-1625... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇳🇱[www.v2nodes.com] ss-NL-1618... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇳🇱[www.v2nodes.com] ss-NL-1614... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
@@ -11341,6 +11189,7 @@ proxy-groups:
   - 🏳[www.v2nodes.com] trojan- {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🏳[www.v2nodes.com] trojan- #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇩🇪DE_2|1.8MB/s {src=chengaopan/AutoMergePublicNodes}
+  - 🇬🇧[www.v2nodes.com] trojan-GB-... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇭🇰[www.v2nodes.com] trojan-HK-... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇲🇾[www.v2nodes.com] trojan-MY-... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇲🇾[www.v2nodes.com] trojan-MY-... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
@@ -11356,7 +11205,6 @@ proxy-groups:
   - 美国2|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 马来西亚2|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇰🇷 韩国 | KOR #3 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
-  - 🇯🇵JP_1|4.9MB/s {src=chengaopan/AutoMergePublicNodes}
   - 🇫🇷FR_1|2.7MB/s {src=chengaopan/AutoMergePublicNodes}
   - 🇩🇪DE_3|3.4MB/s {src=chengaopan/AutoMergePublicNodes}
   - 🇵🇱PL_1|1.2MB/s {src=chengaopan/AutoMergePublicNodes}
@@ -11381,14 +11229,12 @@ proxy-groups:
   - '🇷🇺 俄罗斯 | RUS #1 {src=chengaopan/AutoMergePublicNodes}'
   - '🇸🇬 新加坡 | SGP #1 {src=chengaopan/AutoMergePublicNodes}'
   - '🇸🇬 新加坡 | SGP #2 {src=chengaopan/AutoMergePublicNodes}'
-  - 🇹🇼 🇨🇳 台湾 | TWN {src=chengaopan/AutoMergePublicNodes}
   - '🇺🇸 美国 | USA #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇺🇸 美国 | USA 3 {src=chengaopan/AutoMergePublicNodes}
   - '🇺🇸 美国 | USA #6 {src=chengaopan/AutoMergePublicNodes}'
   - 🇺🇸 美国 | USA 7 {src=chengaopan/AutoMergePublicNodes}
   - 🇺🇸 美国 | USA 8 {src=chengaopan/AutoMergePublicNodes}
   - 🇺🇸 美国 | USA 9 {src=chengaopan/AutoMergePublicNodes}
-  - 🇺🇸 美国 | USA 11 {src=chengaopan/AutoMergePublicNodes}
   - '🇺🇸 美国 | USA #11 {src=chengaopan/AutoMergePublicNodes}'
   - 🇺🇸 美国 | USA 13 {src=chengaopan/AutoMergePublicNodes}
   - '🇺🇸 美国 | USA #12 {src=chengaopan/AutoMergePublicNodes}'
@@ -11446,6 +11292,7 @@ proxy-groups:
   tolerance: 50
   proxies:
   - 🇹🇼TW台湾丨yoyapai.com {src=node.freeclashnode.com}
+  - 🇹🇼TW台湾丨yoyapai.com (2) {src=node.freeclashnode.com}
   - ❓未知丨yoyapai.com {src=node.freeclashnode.com}
   - 🇮🇹IT意大利丨yoyapai.com {src=node.freeclashnode.com}
   - 🇮🇹IT意大利丨yoyapai.com (2) {src=node.freeclashnode.com}
@@ -11458,7 +11305,6 @@ proxy-groups:
   - 🇮🇹IT意大利丨yoyapai.com (7) {src=node.freeclashnode.com}
   - 🇮🇹IT意大利丨yoyapai.com (11) {src=node.freeclashnode.com}
   - 🇭🇰HK香港丨yoyapai.com (2) {src=node.freeclashnode.com}
-  - 🇪🇸ES西班牙丨yoyapai.com {src=node.freeclashnode.com}
   - FR法國丨yoyapai.com {src=node.freeclashnode.com}
   - FR法國丨yoyapai.com (2) {src=node.freeclashnode.com}
   - FR法國丨yoyapai.com (3) {src=node.freeclashnode.com}
@@ -11518,7 +11364,6 @@ proxy-groups:
   - 🇹🇭TH泰国丨yoyapai.com (2) {src=node.freeclashnode.com}
   - 🇨🇦CA加拿大丨yoyapai.com (5) {src=node.freeclashnode.com}
   - 🇰🇷KR韩國丨yoyapai.com {src=node.freeclashnode.com}
-  - 🇸🇬SG新加坡丨yoyapai.com {src=node.freeclashnode.com}
   - 🇻🇳VN越南丨yoyapai.com {src=node.freeclashnode.com}
   - 🇸🇬SG新加坡丨yoyapai.com (2) {src=node.freeclashnode.com}
   - 🇨🇦CA加拿大 {src=node.freeclashnode.com}
@@ -11529,6 +11374,7 @@ proxy-groups:
   - 🇮🇱IL以色列丨yoyapai.com {src=node.freeclashnode.com}
   - 🇨🇦CA加拿大丨yoyapai.com (6) {src=node.freeclashnode.com}
   - 🇦🇪AE阿联酋丨yoyapai.com {src=node.freeclashnode.com}
+  - 🇰🇷KR韩国 {src=node.freeclashnode.com}
   - ❓未知丨yoyapai.com (51) {src=node.freeclashnode.com}
   - ❓未知丨yoyapai.com (52) {src=node.freeclashnode.com}
   - 🇭🇰HK香港丨yoyapai.com (9) {src=node.freeclashnode.com}
@@ -11537,7 +11383,6 @@ proxy-groups:
   - 🇪🇸ES西班牙丨yoyapai.com (2) {src=node.freeclashnode.com}
   - ❓未知丨yoyapai.com (54) {src=node.freeclashnode.com}
   - US美国(mibei77.com 米贝节点分享) (2) {src=node.freeclashnode.com}
-  - US美国(mibei77.com 米贝节点分享) (3) {src=node.freeclashnode.com}
   - US美国(mibei77.com 米贝节点分享) (4) {src=node.freeclashnode.com}
   - US美国(mibei77.com 米贝节点分享) (5) {src=node.freeclashnode.com}
   - US美国(mibei77.com 米贝节点分享) (7) {src=node.freeclashnode.com}
@@ -11592,7 +11437,6 @@ proxy-groups:
   - NL荷兰(mibei77.com 米贝节点分享) (2) {src=node.freeclashnode.com}
   - NL荷兰(mibei77.com 米贝节点分享) (3) {src=node.freeclashnode.com}
   - NL荷兰(mibei77.com 米贝节点分享) (4) {src=node.freeclashnode.com}
-  - NL荷兰(mibei77.com 米贝节点分享) (6) {src=node.freeclashnode.com}
   - KR韩国(mibei77.com 米贝节点分享) {src=node.freeclashnode.com}
   - JP日本(mibei77.com 米贝节点分享) {src=node.freeclashnode.com}
   - JP日本(mibei77.com 米贝节点分享) (2) {src=node.freeclashnode.com}
@@ -11634,6 +11478,7 @@ proxy-groups:
   - 芬兰(mibei77.com 米贝节点分享) (2) {src=node.freeclashnode.com}
   - 芬兰(mibei77.com 米贝节点分享) (3) {src=node.freeclashnode.com}
   - 比利时(mibei77.com 米贝节点分享) {src=node.freeclashnode.com}
+  - 巴西(mibei77.com 米贝节点分享) {src=node.freeclashnode.com}
   - 阿拉伯(mibei77.com 米贝节点分享) {src=node.freeclashnode.com}
   - 🇫🇷FR_3|91KB/s|M003-260806 [017bcc751c01] {src=node.freeclashnode.com}
   - 🇳🇱NL_15|233KB/s|A003-260618 [041f865582a1] {src=node.freeclashnode.com}
@@ -11685,7 +11530,6 @@ proxy-groups:
   - 🇺🇸US_1|229KB/s|A004-260618 [60a9d50d005d] {src=node.freeclashnode.com}
   - ❓Other_6|208KB/s|A004-260618 [646eca787816] {src=node.freeclashnode.com}
   - 🇫🇷FR_5|718KB/s [683a77341b76] {src=node.freeclashnode.com}
-  - ❓Other_2|102KB/s|C002-260622 [7978d21db4ff] {src=node.freeclashnode.com}
   - 🇸🇬SG_1|165KB/s|A004-260618 [7f1746c4ae6d] {src=node.freeclashnode.com}
   - 🇫🇷FR_4|734KB/s|M003-260806 [820a1aacf69d] {src=node.freeclashnode.com}
   - 🇳🇱NL_14|1.3MB/s|R002-260618 [8283f01b7654] {src=node.freeclashnode.com}
@@ -11707,7 +11551,6 @@ proxy-groups:
   - 🇫🇷FR_29|193KB/s|S004-260618 [971fa001fd81] {src=node.freeclashnode.com}
   - 🇫🇷FR_30|2.8MB/s|B007-260618 [97f912ac1699] {src=node.freeclashnode.com}
   - 🇷🇴RO_3|123KB/s|P002-260618 [9abd31395353] {src=node.freeclashnode.com}
-  - 🇨🇦CA_1|206KB/s|M003-260806 [9ad3c9bdc598] {src=node.freeclashnode.com}
   - 🇯🇵JP_1|159KB/s|K001-260618 [9b3e2b1e02b8] {src=node.freeclashnode.com}
   - 🇫🇷FR_9|382KB/s|M003-260806 [9df4991382ec] {src=node.freeclashnode.com}
   - 🇸🇬SG_2|113KB/s|B007-260618 [9e55b74cbec0] {src=node.freeclashnode.com}
@@ -11717,7 +11560,6 @@ proxy-groups:
   - 🇫🇷FR_25|271KB/s|M003-260806 [a643982d36b9] {src=node.freeclashnode.com}
   - ❓Other_14|206KB/s|M003-260806 [aa94814c6e65] {src=node.freeclashnode.com}
   - 🇫🇷FR_21|247KB/s|M003-260806 [b16229bf84df] {src=node.freeclashnode.com}
-  - 🇩🇪DE_8|931KB/s|B007-260618 [b370e2cc9f15] {src=node.freeclashnode.com}
   - 🇺🇸US_14|176KB/s|M003-260806 [b43658395d77] {src=node.freeclashnode.com}
   - 🇫🇷FR_19|74KB/s|M003-260806 [b87f5b2fdcc3] {src=node.freeclashnode.com}
   - 🇺🇸US_12|284KB/s|R002-260618 [b8a3c5c15c6f] {src=node.freeclashnode.com}
@@ -11792,7 +11634,6 @@ proxy-groups:
   - 🇨🇦CA_2|214KB/s|A004-260618 [8fa0a25685d9] {src=node.freeclashnode.com}
   - 🇨🇦CA_3|278KB/s|B007-260618 [901ef66a7fa3] {src=node.freeclashnode.com}
   - 🇱🇹LT_1|249KB/s|C002-260622 [903b7eca0f0e] {src=node.freeclashnode.com}
-  - 🇨🇦CA_1|206KB/s|M003-260806 [9ad3c9bdc598] {src=node.freeclashnode.com}
   - 🇨🇦[www.v2nodes.com] ss-CA-1559... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇨🇦[www.v2nodes.com] ss-CA-1559... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇨🇦[www.v2nodes.com] ss-CA-1557... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
@@ -11887,7 +11728,6 @@ proxy-groups:
   - 'Telegram@vpnjey #15 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 'Telegram@vpnjey #16 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇦🇪[www.v2nodes.com] vless-AE-1... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  - '🇦🇪[www.v2nodes.com] vless-AE-1... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇧🇾[www.v2nodes.com] vless-BY-1... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇧🇾[www.v2nodes.com] vless-BY-1... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇧🇾[www.v2nodes.com] vless-BY-1... #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
@@ -11902,7 +11742,6 @@ proxy-groups:
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #4 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #6 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #8 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
-  - 🇩🇪[www.v2nodes.com] vless-DE-6... {src=chengaopan/AutoMergePublicNodes}
   - '🇸🇬[www.v2nodes.com] vless-SG-1... #4 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇫🇮[www.v2nodes.com] vless-FI-1... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇫🇮[www.v2nodes.com] vless-FI-1... #1 {src=chengaopan/AutoMergePublicNodes}'
@@ -11960,10 +11799,8 @@ proxy-groups:
   - 🇬🇧[www.v2nodes.com] ss-GB-1602... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇬🇧[www.v2nodes.com] ss-GB-1247... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇬🇧[www.v2nodes.com] ss-GB-9184... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  - 🇬🇧[www.v2nodes.com] ss-GB-8004... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇮🇹[www.v2nodes.com] ss-IT-1597... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇯🇵[www.v2nodes.com] ss-JP-1544... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  - 🇰🇷[www.v2nodes.com] ss-KR-1624... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇳🇱[www.v2nodes.com] ss-NL-1625... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇳🇱[www.v2nodes.com] ss-NL-1618... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇳🇱[www.v2nodes.com] ss-NL-1614... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
@@ -11986,6 +11823,7 @@ proxy-groups:
   - 🏳[www.v2nodes.com] trojan- {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🏳[www.v2nodes.com] trojan- #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇩🇪DE_2|1.8MB/s {src=chengaopan/AutoMergePublicNodes}
+  - 🇬🇧[www.v2nodes.com] trojan-GB-... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇭🇰[www.v2nodes.com] trojan-HK-... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇲🇾[www.v2nodes.com] trojan-MY-... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇲🇾[www.v2nodes.com] trojan-MY-... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
@@ -12001,7 +11839,6 @@ proxy-groups:
   - 美国2|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 马来西亚2|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇰🇷 韩国 | KOR #3 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
-  - 🇯🇵JP_1|4.9MB/s {src=chengaopan/AutoMergePublicNodes}
   - 🇫🇷FR_1|2.7MB/s {src=chengaopan/AutoMergePublicNodes}
   - 🇩🇪DE_3|3.4MB/s {src=chengaopan/AutoMergePublicNodes}
   - 🇵🇱PL_1|1.2MB/s {src=chengaopan/AutoMergePublicNodes}
@@ -12026,14 +11863,12 @@ proxy-groups:
   - '🇷🇺 俄罗斯 | RUS #1 {src=chengaopan/AutoMergePublicNodes}'
   - '🇸🇬 新加坡 | SGP #1 {src=chengaopan/AutoMergePublicNodes}'
   - '🇸🇬 新加坡 | SGP #2 {src=chengaopan/AutoMergePublicNodes}'
-  - 🇹🇼 🇨🇳 台湾 | TWN {src=chengaopan/AutoMergePublicNodes}
   - '🇺🇸 美国 | USA #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇺🇸 美国 | USA 3 {src=chengaopan/AutoMergePublicNodes}
   - '🇺🇸 美国 | USA #6 {src=chengaopan/AutoMergePublicNodes}'
   - 🇺🇸 美国 | USA 7 {src=chengaopan/AutoMergePublicNodes}
   - 🇺🇸 美国 | USA 8 {src=chengaopan/AutoMergePublicNodes}
   - 🇺🇸 美国 | USA 9 {src=chengaopan/AutoMergePublicNodes}
-  - 🇺🇸 美国 | USA 11 {src=chengaopan/AutoMergePublicNodes}
   - '🇺🇸 美国 | USA #11 {src=chengaopan/AutoMergePublicNodes}'
   - 🇺🇸 美国 | USA 13 {src=chengaopan/AutoMergePublicNodes}
   - '🇺🇸 美国 | USA #12 {src=chengaopan/AutoMergePublicNodes}'
@@ -12135,6 +11970,7 @@ proxy-groups:
   proxies:
   - 🏳[www.v2nodes.com] trojan- {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🏳[www.v2nodes.com] trojan- #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
+  - 🇬🇧[www.v2nodes.com] trojan-GB-... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇭🇰[www.v2nodes.com] trojan-HK-... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇲🇾[www.v2nodes.com] trojan-MY-... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇲🇾[www.v2nodes.com] trojan-MY-... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
@@ -12147,6 +11983,7 @@ proxy-groups:
   url: http://www.apple.com/library/test/success.html
   tolerance: 50
   proxies:
+  - 巴西(mibei77.com 米贝节点分享) {src=node.freeclashnode.com}
   - '🇧🇷 巴西 | BRA #1 {src=peasoft/NoMoreWalls}'
 - name: 其他
   type: url-test
