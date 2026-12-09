@@ -1,10 +1,10 @@
-# generated_at: 2026-12-10T01:40:44+08:00
+# generated_at: 2026-12-10T01:50:44+08:00
 # source_file: embedded_sources
 # reference_date: 2026-12-10
 # effective_date: 2026-12-10
 # rules_source: https://raw.githubusercontent.com/disneys/Mihomo-Dynamic-Overseer/refs/heads/main/main.js
 # rules_mode: remote-main-js-executed
-# success_sources: clashnodev2ray.github.io 151/197 200, clashmetagithub.github.io -/- -, freev2rayclash.github.io -/- -, stashgithub.github.io -/- -, windowsclashnode.github.io -/- -, clashnode.github.io -/- -, clashvergerev.github.io -/- -, clash-verge.github.io -/- -, vlessgithub.github.io -/- -, node.freeclashnode.com 10/11 200, yoyapai.com 0/0 404, mibei77.com 0/0 404, chengaopan/AutoMergePublicNodes 255/272 200, peasoft/NoMoreWalls 256/273 200
+# success_sources: clashnodev2ray.github.io 153/197 200, clashmetagithub.github.io -/- -, freev2rayclash.github.io -/- -, stashgithub.github.io -/- -, windowsclashnode.github.io -/- -, clashnode.github.io -/- -, clashvergerev.github.io -/- -, clash-verge.github.io -/- -, vlessgithub.github.io -/- -, node.freeclashnode.com 10/11 200, yoyapai.com 0/0 404, mibei77.com 0/0 404, chengaopan/AutoMergePublicNodes 251/272 200, peasoft/NoMoreWalls 252/273 200
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -680,6 +680,27 @@ proxies:
   skip-cert-verify: true
   sni: hk.catxstar.com
   network: tcp
+- type: vless
+  name: 英国(购买账号:shop.tgaaaa.com)_1 {src=clashnodev2ray.github.io}
+  server: 178.104.77.229
+  port: 8443
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
+  skip-cert-verify: true
+  udp: true
+  tls: true
+  network: ws
+  servername: senflarelink-node-m3bfbn.pages.dev
+  ws-opts:
+    path: /
+    headers:
+      host: senflarelink-node-m3bfbn.pages.dev
+- type: ss
+  name: 德国(购买账号:shop.tgaaaa.com)_2 {src=clashnodev2ray.github.io}
+  server: 47.254.167.157
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
 - type: vless
   name: 美国(购买账号:shop.tgaaaa.com)_5 {src=clashnodev2ray.github.io}
   server: 179.255.137.204
@@ -2130,19 +2151,6 @@ proxies:
       Host: 95.174.68.188
     path: /vless
   udp: true
-- name: '🇦🇪[www.v2nodes.com] vless-AE-1... #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
-  network: ws
-  port: 22573
-  server: 84.235.244.108
-  servername: uae.unixzone.us
-  tls: false
-  type: vless
-  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-  ws-opts:
-    headers:
-      Host: uae.unixzone.us
-    path: /
-  udp: true
 - name: 🇧🇾[www.v2nodes.com] vless-BY-1... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   network: ws
   port: 14430
@@ -2308,6 +2316,18 @@ proxies:
   tls: false
   type: vless
   uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+  udp: true
+- name: 🇩🇪[www.v2nodes.com] vless-DE-6... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
+  network: ws
+  port: 80
+  server: 57.129.41.216
+  tls: false
+  type: vless
+  uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
+  ws-opts:
+    headers:
+      Host: ov-germany1.09vpn.com
+    path: /vless/
   udp: true
 - alpn:
   - http/1.1
@@ -2660,6 +2680,13 @@ proxies:
   server: 47.254.149.216
   type: ss
   udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1622... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 47.254.149.88
+  type: ss
+  udp: true
 - cipher: chacha20-ietf-poly1305
   name: '🏳[www.v2nodes.com] ss- #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   password: NcAXc0UZI6yQJE1p8QmOv8
@@ -2777,13 +2804,6 @@ proxies:
   password: shadowsocks
   port: 443
   server: 141.98.101.181
-  type: ss
-  udp: true
-- cipher: aes-128-gcm
-  name: 🇬🇧[www.v2nodes.com] ss-GB-8004... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  password: shadowsocks
-  port: 443
-  server: 141.98.101.178
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -3078,23 +3098,6 @@ proxies:
   sni: px.ads.linkedin.com
   type: anytls
   udp: true
-- client-fingerprint: chrome
-  name: 🇹🇼 台湾|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  password: 0324fbc29561
-  port: 443
-  server: mfjh645drfj1dr6j5.df6h451rh.xin
-  skip-cert-verify: true
-  sni: px.ads.linkedin.com
-  type: anytls
-  udp: true
-- name: 🇩🇪 德国|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  port: 443
-  server: de004.fjolskylduoryggisverndar.com
-  skip-cert-verify: true
-  sni: de004.fjolskylduoryggisverndar.com
-  type: anytls
-  udp: true
 - name: 台湾1|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   network: tcp
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
@@ -3386,31 +3389,6 @@ proxies:
   sni: top8hs.online
   tls: false
   type: hysteria2
-  udp: true
-- client-fingerprint: chrome
-  name: '🇳🇱 荷兰 | NLD #6 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
-  network: xhttp
-  port: 443
-  server: 201.34.142.108
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  xhttp-opts:
-    mode: auto
-    path: /assets/nlrelay01/
-- client-fingerprint: chrome
-  name: '🇵🇱 波兰 | POL #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
-  network: xhttp
-  port: 443
-  server: 151.245.92.73
-  servername: mama542.baklajann.ru
-  tls: true
-  type: vless
-  uuid: 3d0ae1b0-0baf-49f7-b616-1e22cde6f2ec
-  xhttp-opts:
-    host: mama542.baklajann.ru
-    path: /
   udp: true
 - alpn:
   - h2
@@ -4191,7 +4169,7 @@ dns:
     geosite:cn: https://dns.alidns.com/dns-query
     domain:sub.datapipe.top,suc-store.usuc.cc,sub-aylz.koyeb.app: 119.29.29.29
 proxy-groups:
-- name: 配置生成于：2026-12-10 01：40：44
+- name: 配置生成于：2026-12-10 01：50：44
   type: select
   proxies:
   - DIRECT
@@ -4312,6 +4290,8 @@ proxy-groups:
   - 新加坡(购买账号:shop.tgaaaa.com)_2 {src=clashnodev2ray.github.io}
   - 德国(购买账号:shop.tgaaaa.com)_1 {src=chengaopan/AutoMergePublicNodes|clashnodev2ray.github.io|peasoft/NoMoreWalls}
   - 美国(购买账号:shop.tgaaaa.com)_4 {src=clashnodev2ray.github.io}
+  - 英国(购买账号:shop.tgaaaa.com)_1 {src=clashnodev2ray.github.io}
+  - 德国(购买账号:shop.tgaaaa.com)_2 {src=clashnodev2ray.github.io}
   - 美国(购买账号:shop.tgaaaa.com)_5 {src=clashnodev2ray.github.io}
   - 美国(购买账号:shop.tgaaaa.com)_6 {src=clashnodev2ray.github.io}
   - 意大利(购买账号:shop.tgaaaa.com)_1 {src=chengaopan/AutoMergePublicNodes|clashnodev2ray.github.io|peasoft/NoMoreWalls}
@@ -4446,7 +4426,6 @@ proxy-groups:
   - 'Telegram@vpnjey #17 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 'Telegram@vpnjey #18 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇦🇪[www.v2nodes.com] vless-AE-1... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
-  - '🇦🇪[www.v2nodes.com] vless-AE-1... #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇧🇾[www.v2nodes.com] vless-BY-1... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇧🇾[www.v2nodes.com] vless-BY-1... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇧🇾[www.v2nodes.com] vless-BY-1... #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
@@ -4461,6 +4440,7 @@ proxy-groups:
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #4 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #6 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #8 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
+  - 🇩🇪[www.v2nodes.com] vless-DE-6... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇫🇷[www.v2nodes.com] vless-FR-1... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇫🇷[www.v2nodes.com] vless-FR-1... #4 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇬🇧[www.v2nodes.com] vless-GB-1... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
@@ -4495,6 +4475,7 @@ proxy-groups:
   - 🇨🇭[www.v2nodes.com] ss-CH-1615... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇨🇭[www.v2nodes.com] ss-CH-1615... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🏳[www.v2nodes.com] ss- #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
+  - 🇩🇪[www.v2nodes.com] ss-DE-1622... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🏳[www.v2nodes.com] ss- #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇩🇪[www.v2nodes.com] ss-DE-1247... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇪🇸[www.v2nodes.com] ss-ES-1443... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
@@ -4512,7 +4493,6 @@ proxy-groups:
   - 🇬🇧[www.v2nodes.com] ss-GB-1602... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇬🇧[www.v2nodes.com] ss-GB-1247... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇬🇧[www.v2nodes.com] ss-GB-9184... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  - 🇬🇧[www.v2nodes.com] ss-GB-8004... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇮🇹[www.v2nodes.com] ss-IT-1597... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇯🇵[www.v2nodes.com] ss-JP-1544... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇰🇷[www.v2nodes.com] ss-KR-1624... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
@@ -4549,8 +4529,6 @@ proxy-groups:
   - 🇭🇰 香港2|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇹🇼 🇨🇳 台湾 | TWN 2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇹🇼 台湾3|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  - 🇹🇼 台湾|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  - 🇩🇪 德国|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 台湾1|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇭🇰HK_1|5.1MB/s {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇭🇰 香港 | HKG {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
@@ -4574,8 +4552,6 @@ proxy-groups:
   - '🇳🇱 荷兰 | NLD #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇳🇱 荷兰 | NLD #4 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇳🇱 荷兰 | NLD #5 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
-  - '🇳🇱 荷兰 | NLD #6 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
-  - '🇵🇱 波兰 | POL #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇷🇺 俄罗斯 | RUS #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇸🇪 瑞典 | SWE #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇸🇬 新加坡 | SGP #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
@@ -4730,6 +4706,8 @@ proxy-groups:
   - 新加坡(购买账号:shop.tgaaaa.com)_2 {src=clashnodev2ray.github.io}
   - 德国(购买账号:shop.tgaaaa.com)_1 {src=chengaopan/AutoMergePublicNodes|clashnodev2ray.github.io|peasoft/NoMoreWalls}
   - 美国(购买账号:shop.tgaaaa.com)_4 {src=clashnodev2ray.github.io}
+  - 英国(购买账号:shop.tgaaaa.com)_1 {src=clashnodev2ray.github.io}
+  - 德国(购买账号:shop.tgaaaa.com)_2 {src=clashnodev2ray.github.io}
   - 美国(购买账号:shop.tgaaaa.com)_5 {src=clashnodev2ray.github.io}
   - 美国(购买账号:shop.tgaaaa.com)_6 {src=clashnodev2ray.github.io}
   - 意大利(购买账号:shop.tgaaaa.com)_1 {src=chengaopan/AutoMergePublicNodes|clashnodev2ray.github.io|peasoft/NoMoreWalls}
@@ -4864,7 +4842,6 @@ proxy-groups:
   - 'Telegram@vpnjey #17 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 'Telegram@vpnjey #18 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇦🇪[www.v2nodes.com] vless-AE-1... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
-  - '🇦🇪[www.v2nodes.com] vless-AE-1... #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇧🇾[www.v2nodes.com] vless-BY-1... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇧🇾[www.v2nodes.com] vless-BY-1... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇧🇾[www.v2nodes.com] vless-BY-1... #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
@@ -4879,6 +4856,7 @@ proxy-groups:
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #4 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #6 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #8 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
+  - 🇩🇪[www.v2nodes.com] vless-DE-6... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇫🇷[www.v2nodes.com] vless-FR-1... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇫🇷[www.v2nodes.com] vless-FR-1... #4 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇬🇧[www.v2nodes.com] vless-GB-1... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
@@ -4913,6 +4891,7 @@ proxy-groups:
   - 🇨🇭[www.v2nodes.com] ss-CH-1615... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇨🇭[www.v2nodes.com] ss-CH-1615... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🏳[www.v2nodes.com] ss- #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
+  - 🇩🇪[www.v2nodes.com] ss-DE-1622... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🏳[www.v2nodes.com] ss- #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇩🇪[www.v2nodes.com] ss-DE-1247... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇪🇸[www.v2nodes.com] ss-ES-1443... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
@@ -4930,7 +4909,6 @@ proxy-groups:
   - 🇬🇧[www.v2nodes.com] ss-GB-1602... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇬🇧[www.v2nodes.com] ss-GB-1247... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇬🇧[www.v2nodes.com] ss-GB-9184... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  - 🇬🇧[www.v2nodes.com] ss-GB-8004... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇮🇹[www.v2nodes.com] ss-IT-1597... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇯🇵[www.v2nodes.com] ss-JP-1544... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇰🇷[www.v2nodes.com] ss-KR-1624... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
@@ -4967,8 +4945,6 @@ proxy-groups:
   - 🇭🇰 香港2|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇹🇼 🇨🇳 台湾 | TWN 2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇹🇼 台湾3|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  - 🇹🇼 台湾|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  - 🇩🇪 德国|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 台湾1|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇭🇰HK_1|5.1MB/s {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇭🇰 香港 | HKG {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
@@ -4992,8 +4968,6 @@ proxy-groups:
   - '🇳🇱 荷兰 | NLD #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇳🇱 荷兰 | NLD #4 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇳🇱 荷兰 | NLD #5 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
-  - '🇳🇱 荷兰 | NLD #6 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
-  - '🇵🇱 波兰 | POL #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇷🇺 俄罗斯 | RUS #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇸🇪 瑞典 | SWE #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇸🇬 新加坡 | SGP #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
@@ -5074,7 +5048,6 @@ proxy-groups:
   proxies:
   - 🇹🇼 🇨🇳 台湾 | TWN 2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇹🇼 台湾3|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  - 🇹🇼 台湾|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 台湾1|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇹🇼TW_1|1.2MB/s {src=chengaopan/AutoMergePublicNodes}
   - 🇹🇼 🇨🇳 台湾 | TWN {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
@@ -5291,6 +5264,7 @@ proxy-groups:
   url: http://www.apple.com/library/test/success.html
   tolerance: 50
   proxies:
+  - 英国(购买账号:shop.tgaaaa.com)_1 {src=clashnodev2ray.github.io}
   - 英国(购买账号:shop.tgaaaa.com)_3 {src=clashnodev2ray.github.io}
   - 🇬🇧[www.v2nodes.com] vless-GB-1... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇬🇧[www.v2nodes.com] vless-GB-1... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
@@ -5301,7 +5275,6 @@ proxy-groups:
   - 🇬🇧[www.v2nodes.com] ss-GB-1602... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇬🇧[www.v2nodes.com] ss-GB-1247... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇬🇧[www.v2nodes.com] ss-GB-9184... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  - 🇬🇧[www.v2nodes.com] ss-GB-8004... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇬🇧[www.v2nodes.com] trojan-GB-... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
 - name: 德国
   type: url-test
@@ -5401,6 +5374,8 @@ proxy-groups:
   - 新加坡(购买账号:shop.tgaaaa.com)_2 {src=clashnodev2ray.github.io}
   - 德国(购买账号:shop.tgaaaa.com)_1 {src=chengaopan/AutoMergePublicNodes|clashnodev2ray.github.io|peasoft/NoMoreWalls}
   - 美国(购买账号:shop.tgaaaa.com)_4 {src=clashnodev2ray.github.io}
+  - 英国(购买账号:shop.tgaaaa.com)_1 {src=clashnodev2ray.github.io}
+  - 德国(购买账号:shop.tgaaaa.com)_2 {src=clashnodev2ray.github.io}
   - 美国(购买账号:shop.tgaaaa.com)_5 {src=clashnodev2ray.github.io}
   - 美国(购买账号:shop.tgaaaa.com)_6 {src=clashnodev2ray.github.io}
   - 意大利(购买账号:shop.tgaaaa.com)_1 {src=chengaopan/AutoMergePublicNodes|clashnodev2ray.github.io|peasoft/NoMoreWalls}
@@ -5535,7 +5510,6 @@ proxy-groups:
   - 'Telegram@vpnjey #17 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 'Telegram@vpnjey #18 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇦🇪[www.v2nodes.com] vless-AE-1... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
-  - '🇦🇪[www.v2nodes.com] vless-AE-1... #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇧🇾[www.v2nodes.com] vless-BY-1... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇧🇾[www.v2nodes.com] vless-BY-1... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇧🇾[www.v2nodes.com] vless-BY-1... #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
@@ -5550,6 +5524,7 @@ proxy-groups:
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #4 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #6 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #8 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
+  - 🇩🇪[www.v2nodes.com] vless-DE-6... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇫🇷[www.v2nodes.com] vless-FR-1... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇫🇷[www.v2nodes.com] vless-FR-1... #4 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇬🇧[www.v2nodes.com] vless-GB-1... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
@@ -5584,6 +5559,7 @@ proxy-groups:
   - 🇨🇭[www.v2nodes.com] ss-CH-1615... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇨🇭[www.v2nodes.com] ss-CH-1615... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🏳[www.v2nodes.com] ss- #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
+  - 🇩🇪[www.v2nodes.com] ss-DE-1622... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🏳[www.v2nodes.com] ss- #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇩🇪[www.v2nodes.com] ss-DE-1247... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇪🇸[www.v2nodes.com] ss-ES-1443... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
@@ -5601,7 +5577,6 @@ proxy-groups:
   - 🇬🇧[www.v2nodes.com] ss-GB-1602... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇬🇧[www.v2nodes.com] ss-GB-1247... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇬🇧[www.v2nodes.com] ss-GB-9184... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  - 🇬🇧[www.v2nodes.com] ss-GB-8004... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇮🇹[www.v2nodes.com] ss-IT-1597... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇯🇵[www.v2nodes.com] ss-JP-1544... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇰🇷[www.v2nodes.com] ss-KR-1624... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
@@ -5638,8 +5613,6 @@ proxy-groups:
   - 🇭🇰 香港2|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇹🇼 🇨🇳 台湾 | TWN 2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇹🇼 台湾3|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  - 🇹🇼 台湾|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  - 🇩🇪 德国|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 台湾1|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇭🇰HK_1|5.1MB/s {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇭🇰 香港 | HKG {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
@@ -5663,8 +5636,6 @@ proxy-groups:
   - '🇳🇱 荷兰 | NLD #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇳🇱 荷兰 | NLD #4 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇳🇱 荷兰 | NLD #5 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
-  - '🇳🇱 荷兰 | NLD #6 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
-  - '🇵🇱 波兰 | POL #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇷🇺 俄罗斯 | RUS #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇸🇪 瑞典 | SWE #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇸🇬 新加坡 | SGP #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
@@ -5844,7 +5815,6 @@ proxy-groups:
   - 'Telegram@vpnjey #17 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 'Telegram@vpnjey #18 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇦🇪[www.v2nodes.com] vless-AE-1... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
-  - '🇦🇪[www.v2nodes.com] vless-AE-1... #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇧🇾[www.v2nodes.com] vless-BY-1... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇧🇾[www.v2nodes.com] vless-BY-1... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇧🇾[www.v2nodes.com] vless-BY-1... #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
@@ -5859,6 +5829,7 @@ proxy-groups:
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #4 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #6 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #8 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
+  - 🇩🇪[www.v2nodes.com] vless-DE-6... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇫🇷[www.v2nodes.com] vless-FR-1... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇫🇷[www.v2nodes.com] vless-FR-1... #4 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇬🇧[www.v2nodes.com] vless-GB-1... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
@@ -5893,6 +5864,7 @@ proxy-groups:
   - 🇨🇭[www.v2nodes.com] ss-CH-1615... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🇨🇭[www.v2nodes.com] ss-CH-1615... #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🏳[www.v2nodes.com] ss- #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
+  - 🇩🇪[www.v2nodes.com] ss-DE-1622... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - '🏳[www.v2nodes.com] ss- #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - 🇩🇪[www.v2nodes.com] ss-DE-1247... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇪🇸[www.v2nodes.com] ss-ES-1443... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
@@ -5910,7 +5882,6 @@ proxy-groups:
   - 🇬🇧[www.v2nodes.com] ss-GB-1602... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇬🇧[www.v2nodes.com] ss-GB-1247... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇬🇧[www.v2nodes.com] ss-GB-9184... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  - 🇬🇧[www.v2nodes.com] ss-GB-8004... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇮🇹[www.v2nodes.com] ss-IT-1597... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇯🇵[www.v2nodes.com] ss-JP-1544... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇰🇷[www.v2nodes.com] ss-KR-1624... {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
@@ -5947,8 +5918,6 @@ proxy-groups:
   - 🇭🇰 香港2|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇹🇼 🇨🇳 台湾 | TWN 2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇹🇼 台湾3|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  - 🇹🇼 台湾|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
-  - 🇩🇪 德国|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 台湾1|@ripaojiedian {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇭🇰HK_1|5.1MB/s {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
   - 🇭🇰 香港 | HKG {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}
@@ -5972,8 +5941,6 @@ proxy-groups:
   - '🇳🇱 荷兰 | NLD #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇳🇱 荷兰 | NLD #4 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇳🇱 荷兰 | NLD #5 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
-  - '🇳🇱 荷兰 | NLD #6 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
-  - '🇵🇱 波兰 | POL #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇷🇺 俄罗斯 | RUS #1 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇸🇪 瑞典 | SWE #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
   - '🇸🇬 新加坡 | SGP #2 {src=chengaopan/AutoMergePublicNodes|peasoft/NoMoreWalls}'
